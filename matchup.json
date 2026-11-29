@@ -463,11 +463,11 @@
     "dec": 0,
     "bills": {
      "v": 30,
-     "rank": 4
+     "rank": 5
     },
     "opp": {
      "v": 22,
-     "rank": 16
+     "rank": 19
     }
    },
    {
@@ -480,7 +480,7 @@
     },
     "opp": {
      "v": 24,
-     "rank": 18
+     "rank": 16
     }
    },
    {
@@ -2114,11 +2114,11 @@
     "pros": [
      "Cleared 1+ in 10 of 11 games.",
      "11 touchdowns in 11 games.",
-     "Cleared it in each of his last 10 games.",
-     "The Patriots rank 18th of 32 in points allowed, allowing 24 points a game."
+     "Cleared it in each of his last 10 games."
     ],
     "cons": [
-     "Missed in Week 1 vs HOU (0)."
+     "Missed in Week 1 vs HOU (0).",
+     "The Patriots rank 16th of 32 in points allowed, allowing 24 points a game."
     ],
     "status": ""
    },
@@ -2216,17 +2216,9 @@
     "status": ""
    }
   ],
-  "weather": {
-   "indoor": false,
-   "temp": 33,
-   "wind": 4,
-   "gust": 8,
-   "rain": 0,
-   "snow": 0,
-   "pop": 6
-  },
+  "weather": null,
   "conditions": [
-   "Game-day forecast at kickoff: 33°F, wind 4 mph (gusts 8), 6% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast: not available right now (it's checked every hour during game week for outdoor stadiums).",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2268,22 +2260,22 @@
     {
      "abbr": "NYJ",
      "nick": "Jets",
-     "rec": "3-8",
-     "gb": "7",
-     "div": "0-3",
-     "strk": "W1",
-     "pf": 221,
-     "pa": 278
+     "rec": "4-8",
+     "gb": "6.5",
+     "div": "1-3",
+     "strk": "W2",
+     "pf": 244,
+     "pa": 290
     },
     {
      "abbr": "MIA",
      "nick": "Dolphins",
-     "rec": "1-9",
-     "gb": "8.5",
-     "div": "1-2",
-     "strk": "L4",
-     "pf": 157,
-     "pa": 250
+     "rec": "1-10",
+     "gb": "9",
+     "div": "1-3",
+     "strk": "L5",
+     "pf": 169,
+     "pa": 273
     }
    ]
   },
@@ -2313,58 +2305,27 @@
     {
      "abbr": "NYJ",
      "nick": "Jets",
-     "rec": "3-8",
-     "gb": "7",
-     "div": "0-3",
-     "strk": "W1",
-     "pf": 221,
-     "pa": 278
+     "rec": "4-8",
+     "gb": "6.5",
+     "div": "1-3",
+     "strk": "W2",
+     "pf": 244,
+     "pa": 290
     },
     {
      "abbr": "MIA",
      "nick": "Dolphins",
-     "rec": "1-9",
-     "gb": "8.5",
-     "div": "1-2",
-     "strk": "L4",
-     "pf": 157,
-     "pa": 250
+     "rec": "1-10",
+     "gb": "9",
+     "div": "1-3",
+     "strk": "L5",
+     "pf": 169,
+     "pa": 273
     }
    ]
   },
   "billsPlace": "1st in the AFC East, 4.5 games ahead",
   "oppPlace": "2nd in the AFC East, 4.5 games back"
- },
- "lines": {
-  "gameId": "2026_13_BUF_NE",
-  "book": "DraftKings",
-  "cur": {
-   "spread": -12.5,
-   "total": 44.5,
-   "ml": -790.0,
-   "oppMl": 554.0
-  },
-  "open": {
-   "spread": 1.5,
-   "total": 48.5,
-   "ml": -105.0,
-   "oppMl": -115.0
-  },
-  "history": [
-   {
-    "t": null,
-    "spread": 1.5,
-    "total": 48.5,
-    "ml": -105.0,
-    "open": true
-   },
-   {
-    "t": "2026-11-27T15:24Z",
-    "spread": -12.5,
-    "total": 44.5,
-    "ml": -790.0
-   }
-  ]
  },
  "playoffs": {
   "odds": {
@@ -2374,29 +2335,29 @@
     "loss": 100.0
    },
    "division": {
-    "now": 99.9,
+    "now": 99.8,
     "win": 100.0,
     "loss": 99.4
    },
    "seed1": {
-    "now": 84.1,
-    "win": 87.3,
-    "loss": 65.0
+    "now": 78.7,
+    "win": 86.8,
+    "loss": 63.2
    },
    "conf": {
-    "now": 37.0,
-    "win": 38.1,
-    "loss": 30.9
+    "now": 35.5,
+    "win": 36.8,
+    "loss": 33.0
    },
    "sb": {
-    "now": 20.5,
-    "win": 21.0,
-    "loss": 17.5
+    "now": 19.9,
+    "win": 20.7,
+    "loss": 18.5
    }
   },
-  "winProb": 85.3,
+  "winProb": 65.5,
   "sims": 10000,
-  "asOf": "through the games of Nov. 27, 2026"
+  "asOf": "through the games of Nov. 29, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 11-1, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5.5 games over the Patriots.",
@@ -2408,6 +2369,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 65% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 63% with a loss."
  }
 }
