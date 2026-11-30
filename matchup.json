@@ -493,7 +493,7 @@
     },
     "opp": {
      "v": 242,
-     "rank": 13
+     "rank": 14
     }
    },
    {
@@ -541,7 +541,7 @@
     "dec": 0,
     "bills": {
      "v": 23,
-     "rank": 11
+     "rank": 10
     },
     "opp": {
      "v": 27,
@@ -2250,15 +2250,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 32,
-   "wind": 14,
-   "gust": 33,
+   "temp": 36,
+   "wind": 6,
+   "gust": 20,
    "rain": 0,
    "snow": 0,
-   "pop": 2
+   "pop": 1
   },
   "conditions": [
-   "Game-day forecast at kickoff: 32°F, wind 14 mph (gusts 33), 2% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 36°F, wind 6 mph (gusts 20), 1% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2371,10 +2371,10 @@
   "gameId": "2026_13_BUF_NE",
   "book": "DraftKings",
   "cur": {
-   "spread": -10.5,
-   "total": 44.5,
-   "ml": -610.0,
-   "oppMl": 449.0
+   "spread": -10.0,
+   "total": 43.5,
+   "ml": -571.0,
+   "oppMl": 428.0
   },
   "open": {
    "spread": 1.5,
@@ -2395,6 +2395,12 @@
     "spread": -10.5,
     "total": 44.5,
     "ml": -610.0
+   },
+   {
+    "t": "2026-11-30T15:53Z",
+    "spread": -10.0,
+    "total": 43.5,
+    "ml": -571.0
    }
   ]
  },
@@ -2406,27 +2412,27 @@
     "loss": 100.0
    },
    "division": {
-    "now": 99.8,
+    "now": 99.7,
     "win": 100.0,
-    "loss": 99.0
+    "loss": 98.6
    },
    "seed1": {
-    "now": 82.8,
-    "win": 87.0,
-    "loss": 63.0
+    "now": 82.2,
+    "win": 86.7,
+    "loss": 62.8
    },
    "conf": {
-    "now": 36.0,
-    "win": 36.4,
-    "loss": 34.1
+    "now": 35.6,
+    "win": 36.2,
+    "loss": 33.2
    },
    "sb": {
-    "now": 20.0,
-    "win": 20.4,
-    "loss": 18.3
+    "now": 19.7,
+    "win": 19.9,
+    "loss": 18.7
    }
   },
-  "winProb": 82.5,
+  "winProb": 81.8,
   "sims": 10000,
   "asOf": "through the games of Nov. 29, 2026"
  },

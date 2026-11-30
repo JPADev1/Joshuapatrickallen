@@ -18,7 +18,7 @@
 {"id":"00-0033280","name":"Christian McCaffrey","pos":"RB","first":2017,"y":[0,623,11],"w":[0,0,0,0]},
 {"id":"00-0033293","name":"Aaron Jones","pos":"RB","first":2017,"y":[0,591,11],"w":[0,0,0,0]},
 {"id":"00-0033526","name":"Samaje Perine","pos":"RB","y":[0,283,11],"w":[0,0,0,0]},
-{"id":"00-0033537","name":"Deshaun Watson","pos":"QB","y":[2118,266,9],"w":[6,3,0,0]},
+{"id":"00-0033537","name":"Deshaun Watson","pos":"QB","y":[2388,292,10],"w":[6,4,0,0]},
 {"id":"00-0033699","name":"Austin Ekeler","pos":"RB","y":[0,180,8],"w":[0,0,0,0]},
 {"id":"00-0033873","name":"Patrick Mahomes","pos":"QB","y":[2883,102,11],"w":[8,3,0,0]},
 {"id":"00-0033906","name":"Alvin Kamara","pos":"RB","y":[0,162,10],"w":[0,0,0,0]},
@@ -99,7 +99,7 @@
 {"id":"00-0039918","name":"Caleb Williams","pos":"QB","y":[2072,171,8],"w":[7,1,0,0]},
 {"id":"00-0039923","name":"J.J. McCarthy","pos":"QB","first":2024,"y":[1356,117,7],"w":[4,1,0,0]},
 {"id":"00-0040014","name":"Kyle McCord","pos":"QB","first":2025,"y":[529,24,3],"w":[0,3,0,0]},
-{"id":"00-0040122","name":"Ashton Jeanty","pos":"RB","first":2025,"y":[0,459,11],"w":[0,0,0,0]},
+{"id":"00-0040122","name":"Ashton Jeanty","pos":"RB","first":2025,"y":[0,501,12],"w":[0,0,0,0]},
 {"id":"00-0040142","name":"Kaleb Johnson","pos":"RB","first":2025,"y":[0,227,9],"w":[0,0,0,0]},
 {"id":"00-0040198","name":"Ollie Gordon II","pos":"RB","first":2025,"y":[0,673,10],"w":[0,0,0,0]},
 {"id":"00-0040236","name":"Kyle Monangai","pos":"RB","first":2025,"y":[0,357,6],"w":[0,0,0,0]},
@@ -113,8 +113,8 @@
 {"id":"00-0040719","name":"Bhayshul Tuten","pos":"RB","first":2025,"y":[0,642,10],"w":[0,0,0,0]},
 {"id":"00-0040734","name":"TreVeyon Henderson","pos":"RB","first":2025,"y":[0,203,6],"w":[0,0,0,0]},
 {"id":"00-0040743","name":"Tyler Shough","pos":"QB","first":2025,"y":[2633,238,11],"w":[3,8,0,0]},
-{"id":"00-0040784","name":"Quinshon Judkins","pos":"RB","first":2025,"y":[0,423,9],"w":[0,0,0,0]},
-{"id":"00-0040878","name":"Mike Washington Jr.","pos":"RB","first":2026,"y":[0,340,11],"w":[0,0,0,0]},
+{"id":"00-0040784","name":"Quinshon Judkins","pos":"RB","first":2025,"y":[0,465,10],"w":[0,0,0,0]},
+{"id":"00-0040878","name":"Mike Washington Jr.","pos":"RB","first":2026,"y":[0,359,12],"w":[0,0,0,0]},
 {"id":"00-0041013","name":"Emmett Johnson","pos":"RB","first":2026,"y":[0,389,11],"w":[0,0,0,0]},
 {"id":"00-0041027","name":"Jeremiyah Love","pos":"RB","first":2026,"y":[0,268,6],"w":[0,0,0,0]},
 {"id":"00-0041052","name":"Kaelon Black","pos":"RB","first":2026,"y":[0,370,11],"w":[0,0,0,0]},
@@ -122,5 +122,5 @@
 {"id":"00-0041251","name":"Jalon Daniels","pos":"QB","first":2026,"y":[501,123,5],"w":[1,2,0,0]},
 {"id":"00-0041496","name":"Jonah Coleman","pos":"RB","first":2026,"y":[0,328,7],"w":[0,0,0,0]},
 {"id":"00-0041512","name":"Jadarian Price","pos":"RB","first":2026,"y":[0,235,7],"w":[0,0,0,0]},
-{"id":"00-0041562","name":"Fernando Mendoza","pos":"QB","first":2026,"y":[458,47,3],"w":[0,2,0,0]}
+{"id":"00-0041562","name":"Fernando Mendoza","pos":"QB","first":2026,"y":[632,57,4],"w":[1,2,0,0]}
 ]}
