@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "gameId": "2026_13_BUF_NE",
  "week": 13,
  "label": "Week 13",
@@ -11,7 +11,7 @@
   "name": "New England Patriots",
   "abbr": "NE",
   "nick": "Patriots",
-  "record": "5-5"
+  "record": "6-5"
  },
  "home": false,
  "gameday": "2026-12-06",
@@ -454,7 +454,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Nov. 29, 2026",
+  "asOf": "Nov. 30, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -463,11 +463,11 @@
     "dec": 0,
     "bills": {
      "v": 30,
-     "rank": 5
+     "rank": 3
     },
     "opp": {
-     "v": 22,
-     "rank": 19
+     "v": 23,
+     "rank": 14
     }
    },
    {
@@ -479,8 +479,8 @@
      "rank": 7
     },
     "opp": {
-     "v": 24,
-     "rank": 16
+     "v": 23,
+     "rank": 17
     }
    },
    {
@@ -492,7 +492,7 @@
      "rank": 15
     },
     "opp": {
-     "v": 248,
+     "v": 242,
      "rank": 13
     }
    },
@@ -502,11 +502,11 @@
     "dec": 0,
     "bills": {
      "v": 235,
-     "rank": 15
+     "rank": 16
     },
     "opp": {
-     "v": 257,
-     "rank": 28
+     "v": 250,
+     "rank": 27
     }
    },
    {
@@ -518,8 +518,8 @@
      "rank": 2
     },
     "opp": {
-     "v": 114,
-     "rank": 13
+     "v": 117,
+     "rank": 12
     }
    },
    {
@@ -528,11 +528,11 @@
     "dec": 0,
     "bills": {
      "v": 92,
-     "rank": 6
+     "rank": 5
     },
     "opp": {
-     "v": 106,
-     "rank": 12
+     "v": 109,
+     "rank": 14
     }
    },
    {
@@ -541,10 +541,10 @@
     "dec": 0,
     "bills": {
      "v": 23,
-     "rank": 12
+     "rank": 11
     },
     "opp": {
-     "v": 25,
+     "v": 27,
      "rank": 19
     }
    },
@@ -554,11 +554,11 @@
     "dec": 0,
     "bills": {
      "v": 24,
-     "rank": 15
+     "rank": 18
     },
     "opp": {
-     "v": 27,
-     "rank": 10
+     "v": 29,
+     "rank": 13
     }
    },
    {
@@ -567,10 +567,10 @@
     "dec": 0,
     "bills": {
      "v": 11,
-     "rank": 27
+     "rank": 25
     },
     "opp": {
-     "v": 12,
+     "v": 13,
      "rank": 31
     }
    },
@@ -580,11 +580,11 @@
     "dec": 0,
     "bills": {
      "v": 8,
-     "rank": 16
+     "rank": 17
     },
     "opp": {
-     "v": 7,
-     "rank": 18
+     "v": 8,
+     "rank": 17
     }
    }
   ]
@@ -653,10 +653,16 @@
    "opp": "Lions",
    "home": false,
    "result": "L 10-35"
+  },
+  {
+   "week": 12,
+   "opp": "Chargers",
+   "home": false,
+   "result": "W 35-10"
   }
  ],
  "watch": {
-  "asOf": "Nov. 29, 2026",
+  "asOf": "Nov. 30, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -790,7 +796,7 @@
   ]
  },
  "props": {
-  "asOf": "Nov. 29, 2026",
+  "asOf": "Nov. 30, 2026",
   "items": [
    {
     "team": "BUF",
@@ -892,7 +898,7 @@
     ],
     "cons": [
      "Closest call: 12 vs NE in Week 4.",
-     "The Patriots rank 12th of 32 against the run, allowing 106 rushing yards a game."
+     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game."
     ],
     "status": ""
    },
@@ -928,6 +934,10 @@
      {
       "wk": 10,
       "opp": "@DET"
+     },
+     {
+      "wk": 12,
+      "opp": "@LAC"
      }
     ],
     "vals": [
@@ -936,19 +946,20 @@
      6,
      3,
      3,
-     5
+     5,
+     3
     ],
     "ladder": [
      {
       "line": 2,
-      "hit": 6,
+      "hit": 7,
       "stars": 4.5
      }
     ],
     "extra": [
      {
       "line": 3,
-      "hit": 5
+      "hit": 6
      }
     ],
     "next": {
@@ -957,13 +968,13 @@
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 2+ in all 6 games.",
-     "Averages 3.8 receptions a game (median 3.5).",
-     "Steady volume: 5.3 targets a game."
+     "Cleared 2+ in all 7 games.",
+     "Averages 3.7 receptions a game (median 3).",
+     "Steady volume: 5.0 targets a game."
     ],
     "cons": [
      "Closest call: 2 vs PIT in Week 2.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
      "Swingy: anywhere from 2 to 6 this season."
     ],
     "status": ""
@@ -1058,7 +1069,7 @@
      "Averages 3.7 receptions a game (median 4).",
      "Cleared it in each of his last 8 games.",
      "Steady volume: 5.5 targets a game.",
-     "The Patriots rank 28th of 32 against the pass, allowing 257 passing yards a game."
+     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game."
     ],
     "cons": [
      "Missed in Week 3 vs LAC (1).",
@@ -1156,7 +1167,7 @@
      "Averages 52.0 receiving yards a game (median 50).",
      "Cleared it in each of his last 8 games.",
      "Steady volume: 5.5 targets a game.",
-     "The Patriots rank 28th of 32 against the pass, allowing 257 passing yards a game."
+     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game."
     ],
     "cons": [
      "Missed in Week 3 vs LAC (6).",
@@ -1216,8 +1227,99 @@
     ],
     "cons": [
      "Closest call: 2 vs DET in Week 10.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
      "Small sample: 4 games."
+    ],
+    "status": ""
+   },
+   {
+    "team": "NE",
+    "nick": "Patriots",
+    "player": "Rhamondre Stevenson",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing attempts",
+    "key": "rushAtt",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@SEA"
+     },
+     {
+      "wk": 2,
+      "opp": "PIT"
+     },
+     {
+      "wk": 3,
+      "opp": "@JAX"
+     },
+     {
+      "wk": 4,
+      "opp": "@BUF"
+     },
+     {
+      "wk": 5,
+      "opp": "LV"
+     },
+     {
+      "wk": 6,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 7,
+      "opp": "@CHI"
+     },
+     {
+      "wk": 8,
+      "opp": "@MIA"
+     },
+     {
+      "wk": 9,
+      "opp": "GB"
+     },
+     {
+      "wk": 10,
+      "opp": "@DET"
+     },
+     {
+      "wk": 12,
+      "opp": "@LAC"
+     }
+    ],
+    "vals": [
+     18,
+     6,
+     7,
+     13,
+     13,
+     14,
+     6,
+     19,
+     6,
+     6,
+     18
+    ],
+    "ladder": [
+     {
+      "line": 6,
+      "hit": 11,
+      "stars": 4.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 8,
+     "hit": 6
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 6+ in all 11 games.",
+     "Averages 11.5 rushing attempts a game (median 13)."
+    ],
+    "cons": [
+     "Closest call: 6 vs PIT in Week 2.",
+     "The Bills rank 5th of 32 against the run, allowing 92 rushing yards a game.",
+     "Swingy: anywhere from 6 to 19 this season."
     ],
     "status": ""
    },
@@ -1324,18 +1426,18 @@
     ],
     "cons": [
      "Missed in Week 1 vs HOU (57).",
-     "The Patriots rank 12th of 32 against the run, allowing 106 rushing yards a game."
+     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game."
     ],
     "status": ""
    },
    {
     "team": "NE",
     "nick": "Patriots",
-    "player": "Rhamondre Stevenson",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing attempts",
-    "key": "rushAtt",
+    "player": "Hunter Henry",
+    "pos": "TE",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
     "games": [
      {
       "wk": 1,
@@ -1376,42 +1478,151 @@
      {
       "wk": 10,
       "opp": "@DET"
+     },
+     {
+      "wk": 12,
+      "opp": "@LAC"
      }
     ],
     "vals": [
-     18,
-     6,
+     3,
+     3,
+     1,
+     5,
+     3,
+     4,
      7,
-     13,
-     13,
-     14,
-     6,
-     19,
-     6,
-     6
+     3,
+     3,
+     2,
+     5
     ],
     "ladder": [
      {
-      "line": 6,
+      "line": 2,
       "hit": 10,
-      "stars": 3.5
+      "stars": 4.0
      }
     ],
-    "extra": [],
+    "extra": [
+     {
+      "line": 3,
+      "hit": 9
+     }
+    ],
     "next": {
-     "line": 8,
-     "hit": 5
+     "line": 4,
+     "hit": 4
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 6+ in all 10 games.",
-     "Averages 10.8 rushing attempts a game (median 10)."
+     "Cleared 2+ in 10 of 11 games.",
+     "Averages 3.5 receptions a game (median 3).",
+     "Cleared it in each of his last 8 games.",
+     "Steady volume: 4.1 targets a game."
     ],
     "cons": [
-     "Closest call: 6 vs PIT in Week 2.",
-     "The Bills rank 6th of 32 against the run, allowing 92 rushing yards a game.",
-     "Swingy: anywhere from 6 to 19 this season.",
-     "Trending down: 6.0 a game over his last two, below his 10.8 average."
+     "Missed in Week 3 vs JAX (1).",
+     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "Swingy: anywhere from 1 to 7 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "NE",
+    "nick": "Patriots",
+    "player": "Hunter Henry",
+    "pos": "TE",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@SEA"
+     },
+     {
+      "wk": 2,
+      "opp": "PIT"
+     },
+     {
+      "wk": 3,
+      "opp": "@JAX"
+     },
+     {
+      "wk": 4,
+      "opp": "@BUF"
+     },
+     {
+      "wk": 5,
+      "opp": "LV"
+     },
+     {
+      "wk": 6,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 7,
+      "opp": "@CHI"
+     },
+     {
+      "wk": 8,
+      "opp": "@MIA"
+     },
+     {
+      "wk": 9,
+      "opp": "GB"
+     },
+     {
+      "wk": 10,
+      "opp": "@DET"
+     },
+     {
+      "wk": 12,
+      "opp": "@LAC"
+     }
+    ],
+    "vals": [
+     26,
+     40,
+     5,
+     62,
+     44,
+     48,
+     71,
+     30,
+     35,
+     22,
+     38
+    ],
+    "ladder": [
+     {
+      "line": 20,
+      "hit": 10,
+      "stars": 4.0
+     }
+    ],
+    "extra": [
+     {
+      "line": 25,
+      "hit": 9
+     }
+    ],
+    "next": {
+     "line": 30,
+     "hit": 8
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 20+ in 10 of 11 games.",
+     "Averages 38.3 receiving yards a game (median 38).",
+     "Cleared it in each of his last 8 games.",
+     "Steady volume: 4.1 targets a game."
+    ],
+    "cons": [
+     "Missed in Week 3 vs JAX (5).",
+     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "Swingy: anywhere from 5 to 71 this season."
     ],
     "status": ""
    },
@@ -1508,7 +1719,7 @@
     "pros": [
      "Cleared 175+ in 10 of 11 games.",
      "Averages 237.1 passing yards a game (median 248).",
-     "The Patriots rank 28th of 32 against the pass, allowing 257 passing yards a game."
+     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game."
     ],
     "cons": [
      "Missed in Week 12 vs KC (81).",
@@ -1602,197 +1813,9 @@
     ],
     "cons": [
      "Missed in Week 11 vs MIA (0).",
-     "The Patriots rank 12th of 32 against the run, allowing 106 rushing yards a game.",
+     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game.",
      "Swingy: anywhere from 0 to 14 this season.",
      "Trending down: 3.5 a game over his last two, below his 6.6 average."
-    ],
-    "status": ""
-   },
-   {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Hunter Henry",
-    "pos": "TE",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 2,
-      "opp": "PIT"
-     },
-     {
-      "wk": 3,
-      "opp": "@JAX"
-     },
-     {
-      "wk": 4,
-      "opp": "@BUF"
-     },
-     {
-      "wk": 5,
-      "opp": "LV"
-     },
-     {
-      "wk": 6,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 8,
-      "opp": "@MIA"
-     },
-     {
-      "wk": 9,
-      "opp": "GB"
-     },
-     {
-      "wk": 10,
-      "opp": "@DET"
-     }
-    ],
-    "vals": [
-     3,
-     3,
-     1,
-     5,
-     3,
-     4,
-     7,
-     3,
-     3,
-     2
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 9,
-      "stars": 3.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 3,
-      "hit": 8
-     }
-    ],
-    "next": {
-     "line": 4,
-     "hit": 3
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 2+ in 9 of 10 games.",
-     "Averages 3.4 receptions a game (median 3).",
-     "Cleared it in each of his last 7 games.",
-     "Steady volume: 4.0 targets a game."
-    ],
-    "cons": [
-     "Missed in Week 3 vs JAX (1).",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Swingy: anywhere from 1 to 7 this season.",
-     "Trending down: 2.5 a game over his last two, below his 3.4 average."
-    ],
-    "status": ""
-   },
-   {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Hunter Henry",
-    "pos": "TE",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 2,
-      "opp": "PIT"
-     },
-     {
-      "wk": 3,
-      "opp": "@JAX"
-     },
-     {
-      "wk": 4,
-      "opp": "@BUF"
-     },
-     {
-      "wk": 5,
-      "opp": "LV"
-     },
-     {
-      "wk": 6,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 8,
-      "opp": "@MIA"
-     },
-     {
-      "wk": 9,
-      "opp": "GB"
-     },
-     {
-      "wk": 10,
-      "opp": "@DET"
-     }
-    ],
-    "vals": [
-     26,
-     40,
-     5,
-     62,
-     44,
-     48,
-     71,
-     30,
-     35,
-     22
-    ],
-    "ladder": [
-     {
-      "line": 20,
-      "hit": 9,
-      "stars": 3.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 25,
-      "hit": 8
-     }
-    ],
-    "next": {
-     "line": 30,
-     "hit": 7
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 20+ in 9 of 10 games.",
-     "Averages 38.3 receiving yards a game (median 37.5).",
-     "Cleared it in each of his last 7 games.",
-     "Steady volume: 4.0 targets a game."
-    ],
-    "cons": [
-     "Missed in Week 3 vs JAX (5).",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Swingy: anywhere from 5 to 71 this season.",
-     "Trending down: 28.5 a game over his last two, below his 38.3 average."
     ],
     "status": ""
    },
@@ -1840,6 +1863,10 @@
      {
       "wk": 10,
       "opp": "@DET"
+     },
+     {
+      "wk": 12,
+      "opp": "@LAC"
      }
     ],
     "vals": [
@@ -1851,28 +1878,29 @@
      3,
      1,
      3,
-     1
+     1,
+     3
     ],
     "ladder": [
      {
       "line": 1,
-      "hit": 9,
+      "hit": 10,
       "stars": 3.0
      }
     ],
     "extra": [],
     "next": {
      "line": 2,
-     "hit": 3
+     "hit": 4
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 1+ in all 9 games.",
-     "Averages 1.9 receptions a game (median 1)."
+     "Cleared 1+ in all 10 games.",
+     "Averages 2.0 receptions a game (median 1)."
     ],
     "cons": [
      "Closest call: 1 vs SEA in Week 1.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
      "Swingy: anywhere from 1 to 5 this season.",
      "The line sits close to his median (1), so there's little cushion."
     ],
@@ -1926,6 +1954,10 @@
      {
       "wk": 10,
       "opp": "@DET"
+     },
+     {
+      "wk": 12,
+      "opp": "@LAC"
      }
     ],
     "vals": [
@@ -1938,31 +1970,31 @@
      22,
      82,
      32,
-     4
+     4,
+     109
     ],
     "ladder": [
      {
       "line": 20,
-      "hit": 9,
+      "hit": 10,
       "stars": 3.0
      }
     ],
     "extra": [],
     "next": {
      "line": 25,
-     "hit": 7
+     "hit": 8
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 20+ in 9 of 10 games.",
-     "Averages 40.3 rushing yards a game (median 39.5).",
-     "Steady workload: 10.8 carries a game."
+     "Cleared 20+ in 10 of 11 games.",
+     "Averages 46.5 rushing yards a game (median 43).",
+     "Steady workload: 11.5 carries a game."
     ],
     "cons": [
      "Missed in Week 10 vs DET (4).",
-     "The Bills rank 6th of 32 against the run, allowing 92 rushing yards a game.",
-     "Swingy: anywhere from 4 to 82 this season.",
-     "Trending down: 18.0 a game over his last two, below his 40.3 average."
+     "The Bills rank 5th of 32 against the run, allowing 92 rushing yards a game.",
+     "Swingy: anywhere from 4 to 109 this season."
     ],
     "status": ""
    },
@@ -2028,7 +2060,7 @@
     ],
     "cons": [
      "Closest call: 26 vs SEA in Week 1.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
      "The line sits close to his median (27), so there's little cushion.",
      "Small sample: 4 games."
     ],
@@ -2114,11 +2146,11 @@
     "pros": [
      "Cleared 1+ in 10 of 11 games.",
      "11 touchdowns in 11 games.",
-     "Cleared it in each of his last 10 games."
+     "Cleared it in each of his last 10 games.",
+     "The Patriots rank 17th of 32 in points allowed, allowing 23 points a game."
     ],
     "cons": [
-     "Missed in Week 1 vs HOU (0).",
-     "The Patriots rank 16th of 32 in points allowed, allowing 24 points a game."
+     "Missed in Week 1 vs HOU (0)."
     ],
     "status": ""
    },
@@ -2205,7 +2237,7 @@
     "pros": [
      "Cleared 1+ in 10 of 11 games.",
      "Averages 2.4 receptions a game (median 1).",
-     "The Patriots rank 28th of 32 against the pass, allowing 257 passing yards a game."
+     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game."
     ],
     "cons": [
      "Missed in Week 12 vs KC (0).",
@@ -2216,9 +2248,17 @@
     "status": ""
    }
   ],
-  "weather": null,
+  "weather": {
+   "indoor": false,
+   "temp": 32,
+   "wind": 14,
+   "gust": 33,
+   "rain": 0,
+   "snow": 0,
+   "pop": 2
+  },
   "conditions": [
-   "Game-day forecast: not available right now (it's checked every hour during game week for outdoor stadiums).",
+   "Game-day forecast at kickoff: 32°F, wind 14 mph (gusts 33), 2% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2250,12 +2290,12 @@
     {
      "abbr": "NE",
      "nick": "Patriots",
-     "rec": "5-5",
-     "gb": "4.5",
+     "rec": "6-5",
+     "gb": "4",
      "div": "3-0",
-     "strk": "L2",
-     "pf": 221,
-     "pa": 242
+     "strk": "W1",
+     "pf": 256,
+     "pa": 252
     },
     {
      "abbr": "NYJ",
@@ -2295,12 +2335,12 @@
     {
      "abbr": "NE",
      "nick": "Patriots",
-     "rec": "5-5",
-     "gb": "4.5",
+     "rec": "6-5",
+     "gb": "4",
      "div": "3-0",
-     "strk": "L2",
-     "pf": 221,
-     "pa": 242
+     "strk": "W1",
+     "pf": 256,
+     "pa": 252
     },
     {
      "abbr": "NYJ",
@@ -2324,8 +2364,39 @@
     }
    ]
   },
-  "billsPlace": "1st in the AFC East, 4.5 games ahead",
-  "oppPlace": "2nd in the AFC East, 4.5 games back"
+  "billsPlace": "1st in the AFC East, 4 games ahead",
+  "oppPlace": "2nd in the AFC East, 4 games back"
+ },
+ "lines": {
+  "gameId": "2026_13_BUF_NE",
+  "book": "DraftKings",
+  "cur": {
+   "spread": -10.5,
+   "total": 44.5,
+   "ml": -610.0,
+   "oppMl": 449.0
+  },
+  "open": {
+   "spread": 1.5,
+   "total": 48.5,
+   "ml": -105.0,
+   "oppMl": -115.0
+  },
+  "history": [
+   {
+    "t": null,
+    "spread": 1.5,
+    "total": 48.5,
+    "ml": -105.0,
+    "open": true
+   },
+   {
+    "t": "2026-11-30T03:35Z",
+    "spread": -10.5,
+    "total": 44.5,
+    "ml": -610.0
+   }
+  ]
  },
  "playoffs": {
   "odds": {
@@ -2337,31 +2408,31 @@
    "division": {
     "now": 99.8,
     "win": 100.0,
-    "loss": 99.4
+    "loss": 99.0
    },
    "seed1": {
-    "now": 78.7,
-    "win": 86.8,
-    "loss": 63.2
+    "now": 82.8,
+    "win": 87.0,
+    "loss": 63.0
    },
    "conf": {
-    "now": 35.5,
-    "win": 36.8,
-    "loss": 33.0
+    "now": 36.0,
+    "win": 36.4,
+    "loss": 34.1
    },
    "sb": {
-    "now": 19.9,
-    "win": 20.7,
-    "loss": 18.5
+    "now": 20.0,
+    "win": 20.4,
+    "loss": 18.3
    }
   },
-  "winProb": 65.5,
+  "winProb": 82.5,
   "sims": 10000,
   "asOf": "through the games of Nov. 29, 2026"
  },
  "significance": {
-  "win": "A win would make the Bills 11-1, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5.5 games over the Patriots.",
-  "loss": "A loss would drop them to 10-2. They would still lead the AFC East by 3.5 games.",
+  "win": "A win would make the Bills 11-1, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5 games over the Patriots.",
+  "loss": "A loss would drop them to 10-2. They would still lead the AFC East by 3 games.",
   "note": "Based on the standings right now; other games this week can still change it.",
   "now": {
    "rec": "10-1",
