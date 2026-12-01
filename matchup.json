@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "gameId": "2026_13_BUF_NE",
  "week": 13,
  "label": "Week 13",
@@ -454,7 +454,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Nov. 30, 2026",
+  "asOf": "Dec. 1, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -502,7 +502,7 @@
     "dec": 0,
     "bills": {
      "v": 235,
-     "rank": 16
+     "rank": 15
     },
     "opp": {
      "v": 250,
@@ -528,7 +528,7 @@
     "dec": 0,
     "bills": {
      "v": 92,
-     "rank": 5
+     "rank": 4
     },
     "opp": {
      "v": 109,
@@ -567,7 +567,7 @@
     "dec": 0,
     "bills": {
      "v": 11,
-     "rank": 25
+     "rank": 24
     },
     "opp": {
      "v": 13,
@@ -580,11 +580,11 @@
     "dec": 0,
     "bills": {
      "v": 8,
-     "rank": 17
+     "rank": 18
     },
     "opp": {
      "v": 8,
-     "rank": 17
+     "rank": 18
     }
    }
   ]
@@ -662,7 +662,7 @@
   }
  ],
  "watch": {
-  "asOf": "Nov. 30, 2026",
+  "asOf": "Dec. 1, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -796,7 +796,7 @@
   ]
  },
  "props": {
-  "asOf": "Nov. 30, 2026",
+  "asOf": "Dec. 1, 2026",
   "items": [
    {
     "team": "BUF",
@@ -974,7 +974,7 @@
     ],
     "cons": [
      "Closest call: 2 vs PIT in Week 2.",
-     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "Swingy: anywhere from 2 to 6 this season."
     ],
     "status": ""
@@ -1227,7 +1227,7 @@
     ],
     "cons": [
      "Closest call: 2 vs DET in Week 10.",
-     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "Small sample: 4 games."
     ],
     "status": ""
@@ -1318,7 +1318,7 @@
     ],
     "cons": [
      "Closest call: 6 vs PIT in Week 2.",
-     "The Bills rank 5th of 32 against the run, allowing 92 rushing yards a game.",
+     "The Bills rank 4th of 32 against the run, allowing 92 rushing yards a game.",
      "Swingy: anywhere from 6 to 19 this season."
     ],
     "status": ""
@@ -1523,7 +1523,7 @@
     ],
     "cons": [
      "Missed in Week 3 vs JAX (1).",
-     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "Swingy: anywhere from 1 to 7 this season."
     ],
     "status": ""
@@ -1621,7 +1621,7 @@
     ],
     "cons": [
      "Missed in Week 3 vs JAX (5).",
-     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "Swingy: anywhere from 5 to 71 this season."
     ],
     "status": ""
@@ -1900,7 +1900,7 @@
     ],
     "cons": [
      "Closest call: 1 vs SEA in Week 1.",
-     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "Swingy: anywhere from 1 to 5 this season.",
      "The line sits close to his median (1), so there's little cushion."
     ],
@@ -1993,7 +1993,7 @@
     ],
     "cons": [
      "Missed in Week 10 vs DET (4).",
-     "The Bills rank 5th of 32 against the run, allowing 92 rushing yards a game.",
+     "The Bills rank 4th of 32 against the run, allowing 92 rushing yards a game.",
      "Swingy: anywhere from 4 to 109 this season."
     ],
     "status": ""
@@ -2060,7 +2060,7 @@
     ],
     "cons": [
      "Closest call: 26 vs SEA in Week 1.",
-     "The Bills rank 16th of 32 against the pass, allowing 235 passing yards a game.",
+     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "The line sits close to his median (27), so there's little cushion.",
      "Small sample: 4 games."
     ],
@@ -2250,15 +2250,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 36,
-   "wind": 6,
-   "gust": 20,
+   "temp": 40,
+   "wind": 5,
+   "gust": 12,
    "rain": 0,
    "snow": 0,
-   "pop": 1
+   "pop": 4
   },
   "conditions": [
-   "Game-day forecast at kickoff: 36°F, wind 6 mph (gusts 20), 1% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 40°F, wind 5 mph (gusts 12), 4% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2369,12 +2369,12 @@
  },
  "lines": {
   "gameId": "2026_13_BUF_NE",
-  "book": "DraftKings",
+  "book": "Draft Kings",
   "cur": {
-   "spread": -10.0,
-   "total": 43.5,
-   "ml": -571.0,
-   "oppMl": 428.0
+   "spread": -9.5,
+   "total": 42.5,
+   "ml": -480.0,
+   "oppMl": 370.0
   },
   "open": {
    "spread": 1.5,
@@ -2401,6 +2401,12 @@
     "spread": -10.0,
     "total": 43.5,
     "ml": -571.0
+   },
+   {
+    "t": "2026-12-01T07:06Z",
+    "spread": -9.5,
+    "total": 42.5,
+    "ml": -480.0
    }
   ]
  },
@@ -2412,29 +2418,29 @@
     "loss": 100.0
    },
    "division": {
-    "now": 99.7,
+    "now": 99.8,
     "win": 100.0,
-    "loss": 98.6
+    "loss": 99.0
    },
    "seed1": {
-    "now": 82.2,
-    "win": 86.7,
-    "loss": 62.8
+    "now": 82.0,
+    "win": 86.6,
+    "loss": 63.6
    },
    "conf": {
     "now": 35.6,
     "win": 36.2,
-    "loss": 33.2
+    "loss": 33.3
    },
    "sb": {
-    "now": 19.7,
-    "win": 19.9,
-    "loss": 18.7
+    "now": 19.8,
+    "win": 20.1,
+    "loss": 18.4
    }
   },
-  "winProb": 81.8,
+  "winProb": 79.5,
   "sims": 10000,
-  "asOf": "through the games of Nov. 29, 2026"
+  "asOf": "through the games of Nov. 30, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 11-1, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5 games over the Patriots.",
@@ -2446,6 +2452,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 63% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 64% with a loss."
  }
 }
