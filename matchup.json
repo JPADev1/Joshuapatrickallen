@@ -28,6 +28,13 @@
   "week": 13,
   "bills": [
    {
+    "name": "James Cook",
+    "pos": "RB",
+    "injury": "Illness",
+    "status": "DNP",
+    "game": false
+   },
+   {
     "name": "Christian Benford",
     "pos": "CB",
     "injury": "Groin",
@@ -43,13 +50,6 @@
    }
   ],
   "opp": [
-   {
-    "name": "Carlton Davis III",
-    "pos": "CB",
-    "injury": "Knee",
-    "status": "DNP",
-    "game": false
-   },
    {
     "name": "Christian Barmore",
     "pos": "DT",
@@ -72,16 +72,23 @@
     "game": false
    },
    {
-    "name": "Will Campbell",
-    "pos": "T",
-    "injury": "Ankle",
-    "status": "DNP",
-    "game": false
-   },
-   {
     "name": "Alijah Vera-Tucker",
     "pos": "G",
     "injury": "Hamstring",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Carlton Davis III",
+    "pos": "CB",
+    "injury": "Knee",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Jared Wilson",
+    "pos": "C",
+    "injury": "Elbow",
     "status": "Limited",
     "game": false
    },
@@ -112,12 +119,19 @@
     "injury": "Shoulder",
     "status": "Limited",
     "game": false
+   },
+   {
+    "name": "Will Campbell",
+    "pos": "T",
+    "injury": "Ankle",
+    "status": "Limited",
+    "game": false
    }
   ],
   "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
-  "hash": "983415dfbee7",
-  "changed": "Fri. Dec. 4, 1:13 a.m. ET",
-  "changedIso": "2026-12-04T01:13-05:00"
+  "hash": "f264405a0f18",
+  "changed": "Fri. Dec. 4, 10:09 a.m. ET",
+  "changedIso": "2026-12-04T10:09-05:00"
  },
  "allenVs": {
   "wins": 8,
@@ -887,110 +901,6 @@
    {
     "team": "BUF",
     "nick": "Bills",
-    "player": "James Cook",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing attempts",
-    "key": "rushAtt",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     13,
-     21,
-     24,
-     12,
-     25,
-     22,
-     21,
-     31,
-     18,
-     22,
-     32
-    ],
-    "ladder": [
-     {
-      "line": 10,
-      "hit": 11,
-      "stars": 5.0
-     },
-     {
-      "line": 12,
-      "hit": 11,
-      "stars": 4.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 15,
-      "hit": 9
-     },
-     {
-      "line": 18,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 20,
-     "hit": 8
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 12+ in all 11 games.",
-     "Averages 21.9 rushing attempts a game (median 22)."
-    ],
-    "cons": [
-     "Closest call: 12 vs NE in Week 4.",
-     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game."
-    ],
-    "status": ""
-   },
-   {
-    "team": "BUF",
-    "nick": "Bills",
     "player": "Khalil Shakir",
     "pos": "WR",
     "cat": "Receiving",
@@ -1183,6 +1093,111 @@
      "Swingy: anywhere from 6 to 101 this season."
     ],
     "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "James Cook",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing attempts",
+    "key": "rushAtt",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     }
+    ],
+    "vals": [
+     13,
+     21,
+     24,
+     12,
+     25,
+     22,
+     21,
+     31,
+     18,
+     22,
+     32
+    ],
+    "ladder": [
+     {
+      "line": 10,
+      "hit": 11,
+      "stars": 4.5
+     },
+     {
+      "line": 12,
+      "hit": 11,
+      "stars": 4.0
+     }
+    ],
+    "extra": [
+     {
+      "line": 15,
+      "hit": 9
+     },
+     {
+      "line": 18,
+      "hit": 9
+     }
+    ],
+    "next": {
+     "line": 20,
+     "hit": 8
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 12+ in all 11 games.",
+     "Averages 21.9 rushing attempts a game (median 22)."
+    ],
+    "cons": [
+     "Closest call: 12 vs NE in Week 4.",
+     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game.",
+     "On this week's injury report: DNP."
+    ],
+    "status": "DNP"
    },
    {
     "team": "NE",
@@ -1411,113 +1426,6 @@
     "status": ""
    },
    {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "James Cook",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing yards",
-    "key": "rushYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     57,
-     135,
-     154,
-     75,
-     111,
-     95,
-     80,
-     107,
-     157,
-     89,
-     117
-    ],
-    "ladder": [
-     {
-      "line": 50,
-      "hit": 11,
-      "stars": 5.0
-     },
-     {
-      "line": 60,
-      "hit": 10,
-      "stars": 4.0
-     },
-     {
-      "line": 70,
-      "hit": 10,
-      "stars": 4.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 80,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 90,
-     "hit": 7
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 70+ in 10 of 11 games.",
-     "Averages 107.0 rushing yards a game (median 107).",
-     "Cleared it in each of his last 10 games.",
-     "Steady workload: 21.9 carries a game."
-    ],
-    "cons": [
-     "Missed in Week 1 vs HOU (57).",
-     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game."
-    ],
-    "status": ""
-   },
-   {
     "team": "NE",
     "nick": "Patriots",
     "player": "Hunter Henry",
@@ -1712,6 +1620,114 @@
      "Swingy: anywhere from 5 to 71 this season."
     ],
     "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "James Cook",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing yards",
+    "key": "rushYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     }
+    ],
+    "vals": [
+     57,
+     135,
+     154,
+     75,
+     111,
+     95,
+     80,
+     107,
+     157,
+     89,
+     117
+    ],
+    "ladder": [
+     {
+      "line": 50,
+      "hit": 11,
+      "stars": 4.5
+     },
+     {
+      "line": 60,
+      "hit": 10,
+      "stars": 3.5
+     },
+     {
+      "line": 70,
+      "hit": 10,
+      "stars": 3.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 80,
+      "hit": 9
+     }
+    ],
+    "next": {
+     "line": 90,
+     "hit": 7
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 70+ in 10 of 11 games.",
+     "Averages 107.0 rushing yards a game (median 107).",
+     "Cleared it in each of his last 10 games.",
+     "Steady workload: 21.9 carries a game."
+    ],
+    "cons": [
+     "Missed in Week 1 vs HOU (57).",
+     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game.",
+     "On this week's injury report: DNP."
+    ],
+    "status": "DNP"
    },
    {
     "team": "BUF",
@@ -2156,94 +2172,6 @@
    {
     "team": "BUF",
     "nick": "Bills",
-    "player": "James Cook",
-    "pos": "RB",
-    "cat": "TD",
-    "market": "Anytime TD",
-    "key": "anyTD",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     0,
-     1,
-     1,
-     1,
-     2,
-     1,
-     1,
-     1,
-     1,
-     1,
-     1
-    ],
-    "ladder": [
-     {
-      "line": 1,
-      "hit": 10,
-      "stars": 2.5
-     }
-    ],
-    "extra": [],
-    "next": null,
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 1+ in 10 of 11 games.",
-     "11 touchdowns in 11 games.",
-     "Cleared it in each of his last 10 games.",
-     "The Patriots rank 17th of 32 in points allowed, allowing 23 points a game."
-    ],
-    "cons": [
-     "Missed in Week 1 vs HOU (0)."
-    ],
-    "status": ""
-   },
-   {
-    "team": "BUF",
-    "nick": "Bills",
     "player": "Keon Coleman",
     "pos": "WR",
     "cat": "Receiving",
@@ -2333,19 +2261,108 @@
      "The line sits close to his median (1), so there's little cushion."
     ],
     "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "James Cook",
+    "pos": "RB",
+    "cat": "TD",
+    "market": "Anytime TD",
+    "key": "anyTD",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     }
+    ],
+    "vals": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ladder": [
+     {
+      "line": 1,
+      "hit": 10,
+      "stars": 2.0
+     }
+    ],
+    "extra": [],
+    "next": null,
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 1+ in 10 of 11 games.",
+     "11 touchdowns in 11 games.",
+     "Cleared it in each of his last 10 games.",
+     "The Patriots rank 17th of 32 in points allowed, allowing 23 points a game."
+    ],
+    "cons": [
+     "Missed in Week 1 vs HOU (0).",
+     "On this week's injury report: DNP."
+    ],
+    "status": "DNP"
    }
   ],
   "weather": {
    "indoor": false,
    "temp": 38,
    "wind": 5,
-   "gust": 13,
+   "gust": 15,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 38°F, wind 5 mph (gusts 13), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 38°F, wind 5 mph (gusts 15), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2456,12 +2473,12 @@
  },
  "lines": {
   "gameId": "2026_13_BUF_NE",
-  "book": "DraftKings",
+  "book": "Draft Kings",
   "cur": {
    "spread": -8.5,
    "total": 44.5,
-   "ml": -531.0,
-   "oppMl": 403.0
+   "ml": -529.0,
+   "oppMl": 402.0
   },
   "open": {
    "spread": 1.5,
@@ -2512,6 +2529,12 @@
     "spread": -8.5,
     "total": 44.5,
     "ml": -531.0
+   },
+   {
+    "t": "2026-12-04T15:09Z",
+    "spread": -8.5,
+    "total": 44.5,
+    "ml": -529.0
    }
   ]
  },
@@ -2523,27 +2546,27 @@
     "loss": 100.0
    },
    "division": {
-    "now": 99.7,
+    "now": 99.8,
     "win": 100.0,
-    "loss": 98.6
+    "loss": 98.8
    },
    "seed1": {
-    "now": 81.4,
-    "win": 86.1,
-    "loss": 61.2
+    "now": 82.0,
+    "win": 86.8,
+    "loss": 61.8
    },
    "conf": {
-    "now": 36.0,
-    "win": 36.7,
-    "loss": 32.8
+    "now": 35.8,
+    "win": 36.8,
+    "loss": 31.7
    },
    "sb": {
-    "now": 20.2,
+    "now": 20.1,
     "win": 20.6,
-    "loss": 18.4
+    "loss": 18.2
    }
   },
-  "winProb": 80.9,
+  "winProb": 80.8,
   "sims": 10000,
   "asOf": "through the games of Dec. 3, 2026"
  },
@@ -2557,6 +2580,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 86% of the time with a win and 61% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 62% with a loss."
  }
 }
