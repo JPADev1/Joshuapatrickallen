@@ -652,11 +652,11 @@
     "dec": 0,
     "bills": {
      "v": 30,
-     "rank": 3
+     "rank": 7
     },
     "opp": {
      "v": 23,
-     "rank": 14
+     "rank": 17
     }
    },
    {
@@ -669,7 +669,7 @@
     },
     "opp": {
      "v": 23,
-     "rank": 17
+     "rank": 14
     }
    },
    {
@@ -2193,11 +2193,11 @@
     "pros": [
      "Cleared 1+ in 10 of 11 games.",
      "11 touchdowns in 11 games.",
-     "Cleared it in each of his last 10 games.",
-     "The Patriots rank 17th of 32 in points allowed, allowing 23 points a game."
+     "Cleared it in each of his last 10 games."
     ],
     "cons": [
-     "Missed in Week 1 vs HOU (0)."
+     "Missed in Week 1 vs HOU (0).",
+     "The Patriots rank 14th of 32 in points allowed, allowing 23 points a game."
     ],
     "status": ""
    },
@@ -2363,13 +2363,13 @@
    "indoor": false,
    "temp": 39,
    "wind": 5,
-   "gust": 14,
+   "gust": 15,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 39°F, wind 5 mph (gusts 14), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 39°F, wind 5 mph (gusts 15), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2480,18 +2480,17 @@
  },
  "lines": {
   "gameId": "2026_13_BUF_NE",
-  "book": "DraftKings",
+  "book": "consensus (nflverse)",
   "cur": {
    "spread": -8.5,
    "total": 44.5,
-   "ml": -460.0,
-   "oppMl": 357.0
+   "ml": -462.0,
+   "oppMl": 358.0
   },
   "open": {
    "spread": 1.5,
    "total": 48.5,
-   "ml": -105.0,
-   "oppMl": -115.0
+   "ml": -105.0
   },
   "history": [
    {
@@ -2590,6 +2589,12 @@
     "spread": -8.5,
     "total": 44.5,
     "ml": -460.0
+   },
+   {
+    "t": "2026-12-06T21:59Z",
+    "spread": -8.5,
+    "total": 44.5,
+    "ml": -462.0
    }
   ]
  },
@@ -2603,30 +2608,30 @@
    "division": {
     "now": 99.7,
     "win": 100.0,
-    "loss": 98.7
+    "loss": 98.3
    },
    "seed1": {
-    "now": 81.4,
-    "win": 86.8,
-    "loss": 61.4
+    "now": 85.4,
+    "win": 89.4,
+    "loss": 70.1
    },
    "conf": {
-    "now": 35.0,
-    "win": 36.2,
-    "loss": 30.8
+    "now": 39.5,
+    "win": 40.3,
+    "loss": 36.2
    },
    "sb": {
-    "now": 19.9,
-    "win": 20.7,
-    "loss": 16.9
+    "now": 22.3,
+    "win": 22.5,
+    "loss": 21.6
    }
   },
   "winProb": 79.0,
   "sims": 10000,
-  "asOf": "through the games of Dec. 3, 2026"
+  "asOf": "through the games of Dec. 6, 2026"
  },
  "significance": {
-  "win": "A win would make the Bills 11-1, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5 games over the Patriots.",
+  "win": "A win would make the Bills 11-1, tied for the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5 games over the Patriots.",
   "loss": "A loss would drop them to 10-2. They would still lead the AFC East by 3 games.",
   "note": "Based on the standings right now; other games this week can still change it.",
   "now": {
@@ -2635,6 +2640,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 61% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 89% of the time with a win and 70% with a loss."
  }
 }
