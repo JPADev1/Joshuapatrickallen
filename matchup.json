@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "gameId": "2026_13_BUF_NE",
  "week": 13,
  "label": "Week 13",
@@ -568,7 +568,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 5, 2026",
+  "asOf": "Dec. 6, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -776,7 +776,7 @@
   }
  ],
  "watch": {
-  "asOf": "Dec. 5, 2026",
+  "asOf": "Dec. 6, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -910,7 +910,7 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 5, 2026",
+  "asOf": "Dec. 6, 2026",
   "items": [
    {
     "team": "BUF",
@@ -2373,14 +2373,14 @@
   "weather": {
    "indoor": false,
    "temp": 40,
-   "wind": 5,
+   "wind": 7,
    "gust": 18,
    "rain": 0,
    "snow": 0,
    "pop": 1
   },
   "conditions": [
-   "Game-day forecast at kickoff: 40°F, wind 5 mph (gusts 18), 1% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 40°F, wind 7 mph (gusts 18), 1% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2491,12 +2491,12 @@
  },
  "lines": {
   "gameId": "2026_13_BUF_NE",
-  "book": "DraftKings",
+  "book": "Draft Kings",
   "cur": {
    "spread": -8.5,
    "total": 44.5,
-   "ml": -510.0,
-   "oppMl": 390.0
+   "ml": -457.0,
+   "oppMl": 355.0
   },
   "open": {
    "spread": 1.5,
@@ -2577,6 +2577,12 @@
     "spread": -8.5,
     "total": 44.5,
     "ml": -510.0
+   },
+   {
+    "t": "2026-12-06T04:06Z",
+    "spread": -8.5,
+    "total": 44.5,
+    "ml": -457.0
    }
   ]
  },
@@ -2590,25 +2596,25 @@
    "division": {
     "now": 99.8,
     "win": 100.0,
-    "loss": 98.9
+    "loss": 99.1
    },
    "seed1": {
-    "now": 82.2,
-    "win": 86.7,
-    "loss": 63.8
+    "now": 81.4,
+    "win": 86.6,
+    "loss": 62.4
    },
    "conf": {
-    "now": 35.5,
-    "win": 35.8,
-    "loss": 34.0
+    "now": 35.2,
+    "win": 35.7,
+    "loss": 33.3
    },
    "sb": {
-    "now": 19.9,
-    "win": 20.2,
-    "loss": 18.8
+    "now": 20.1,
+    "win": 20.5,
+    "loss": 18.6
    }
   },
-  "winProb": 80.4,
+  "winProb": 78.9,
   "sims": 10000,
   "asOf": "through the games of Dec. 3, 2026"
  },
@@ -2622,6 +2628,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 64% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 62% with a loss."
  }
 }
