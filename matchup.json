@@ -28,46 +28,80 @@
   "week": 13,
   "bills": [
    {
-    "name": "Christian Benford",
-    "pos": "CB",
-    "injury": "Groin",
-    "status": "Questionable",
+    "name": "Jalon Kilgore",
+    "pos": "S",
+    "injury": "",
+    "status": "Inactive",
+    "game": true
+   },
+   {
+    "name": "Jude Bowry",
+    "pos": "OL",
+    "injury": "",
+    "status": "Inactive",
+    "game": true
+   },
+   {
+    "name": "Keon Coleman",
+    "pos": "WR",
+    "injury": "",
+    "status": "Inactive",
+    "game": true
+   },
+   {
+    "name": "Mike Danna",
+    "pos": "LB",
+    "injury": "",
+    "status": "Inactive",
     "game": true
    },
    {
     "name": "T.J. Sanders",
     "pos": "DE",
     "injury": "Shoulder",
-    "status": "Questionable",
-    "game": true
-   },
-   {
-    "name": "Ed Oliver",
-    "pos": "DE",
-    "injury": "Not injury related - resting player",
-    "status": "DNP",
-    "game": false
-   },
-   {
-    "name": "Terrel Bernard",
-    "pos": "LB",
-    "injury": "Not injury related - resting player",
-    "status": "DNP",
-    "game": false
+    "status": "Inactive",
+    "game": true,
+    "was": "Questionable"
    },
    {
     "name": "Bradley Chubb",
     "pos": "LB",
     "injury": "Not injury related - resting player",
-    "status": "Limited",
-    "game": false
+    "status": "Active",
+    "game": true,
+    "was": "Limited"
+   },
+   {
+    "name": "Christian Benford",
+    "pos": "CB",
+    "injury": "Groin",
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
+   },
+   {
+    "name": "Ed Oliver",
+    "pos": "DE",
+    "injury": "Not injury related - resting player",
+    "status": "Active",
+    "game": true,
+    "was": "DNP"
    },
    {
     "name": "Greg Rousseau",
     "pos": "LB",
     "injury": "Not injury related - resting player",
-    "status": "Limited",
-    "game": false
+    "status": "Active",
+    "game": true,
+    "was": "Limited"
+   },
+   {
+    "name": "Terrel Bernard",
+    "pos": "LB",
+    "injury": "Not injury related - resting player",
+    "status": "Active",
+    "game": true,
+    "was": "DNP"
    }
   ],
   "opp": [
@@ -75,77 +109,118 @@
     "name": "Carlton Davis III",
     "pos": "CB",
     "injury": "Knee",
-    "status": "Out",
-    "game": true
+    "status": "Inactive",
+    "game": true,
+    "was": "Out"
    },
    {
     "name": "Christian Barmore",
     "pos": "DT",
     "injury": "Knee",
-    "status": "Out",
+    "status": "Inactive",
+    "game": true,
+    "was": "Out"
+   },
+   {
+    "name": "Dametrious Crownover",
+    "pos": "T",
+    "injury": "",
+    "status": "Inactive",
     "game": true
    },
    {
     "name": "Drake Maye",
     "pos": "QB",
     "injury": "Fibula",
-    "status": "Out",
+    "status": "Inactive",
+    "game": true,
+    "was": "Out"
+   },
+   {
+    "name": "Karon Prunty",
+    "pos": "CB",
+    "injury": "",
+    "status": "Inactive",
+    "game": true
+   },
+   {
+    "name": "Marcus Bryant",
+    "pos": "T",
+    "injury": "",
+    "status": "Inactive",
     "game": true
    },
    {
     "name": "Alijah Vera-Tucker",
     "pos": "G",
     "injury": "Hamstring",
-    "status": "Questionable",
-    "game": true
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
    },
    {
     "name": "Charles Woods",
     "pos": "CB",
     "injury": "Ankle",
-    "status": "Questionable",
-    "game": true
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
    },
    {
     "name": "Christian Elliss",
     "pos": "LB",
     "injury": "Foot",
-    "status": "Questionable",
-    "game": true
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
    },
    {
     "name": "Jared Wilson",
     "pos": "C",
     "injury": "Elbow",
-    "status": "Questionable",
-    "game": true
-   },
-   {
-    "name": "Romeo Doubs",
-    "pos": "WR",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "game": true
-   },
-   {
-    "name": "Will Campbell",
-    "pos": "T",
-    "injury": "Ankle",
-    "status": "Questionable",
-    "game": true
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
    },
    {
     "name": "Reggie Gilliam",
     "pos": "FB",
     "injury": "Knee",
-    "status": "Limited",
-    "game": false
+    "status": "Active",
+    "game": true,
+    "was": "Limited"
+   },
+   {
+    "name": "Romeo Doubs",
+    "pos": "WR",
+    "injury": "Shoulder",
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
+   },
+   {
+    "name": "Will Campbell",
+    "pos": "T",
+    "injury": "Ankle",
+    "status": "Active",
+    "game": true,
+    "was": "Questionable"
    }
   ],
-  "note": "Game status (Out, Doubtful, Questionable) is from the final injury report. Full participants without a game status are not listed.",
-  "hash": "e94987e233e1",
-  "changed": "Sat. Dec. 5, 9:34 a.m. ET",
-  "changedIso": "2026-12-05T09:34-05:00"
+  "note": "Official gameday inactives, posted by the teams about 90 minutes before kickoff, replace the injury report. Active = was on the injury report but is playing. ",
+  "inactives": {
+   "bills": {
+    "posted": "2:57 p.m. ET",
+    "source": "patriots.com"
+   },
+   "opp": {
+    "posted": "2:57 p.m. ET",
+    "source": "patriots.com"
+   }
+  },
+  "hash": "b2525956d0be",
+  "changed": "Sun. Dec. 6, 3:46 p.m. ET",
+  "changedIso": "2026-12-06T15:46-05:00"
  },
  "allenVs": {
   "wins": 8,
@@ -1003,7 +1078,7 @@
      "line": 4,
      "hit": 6
     },
-    "gameday": 0.5,
+    "gameday": 1.0,
     "pros": [
      "Cleared 2+ in 10 of 11 games.",
      "Averages 3.7 receptions a game (median 4).",
@@ -1101,7 +1176,7 @@
      "line": 40,
      "hit": 6
     },
-    "gameday": 0.5,
+    "gameday": 1.0,
     "pros": [
      "Cleared 25+ in 10 of 11 games.",
      "Averages 52.0 receiving yards a game (median 50).",
@@ -1514,6 +1589,7 @@
      "Starting DB out for the defense: Carlton Davis III (CB)."
     ],
     "cons": [
+     "Starting receiver out: Keon Coleman (WR).",
      "Missed in Week 12 vs KC (81).",
      "Swingy: anywhere from 81 to 334 this season."
     ],
@@ -1744,100 +1820,6 @@
      "Closest call: 2 vs DET in Week 10.",
      "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
      "Small sample: 4 games."
-    ],
-    "status": ""
-   },
-   {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "Keon Coleman",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     1,
-     6,
-     1,
-     6,
-     1,
-     4,
-     1,
-     3,
-     1,
-     2,
-     0
-    ],
-    "ladder": [
-     {
-      "line": 1,
-      "hit": 10,
-      "stars": 3.0
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 2,
-     "hit": 5
-    },
-    "gameday": 0.5,
-    "pros": [
-     "Cleared 1+ in 10 of 11 games.",
-     "Averages 2.4 receptions a game (median 1).",
-     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game.",
-     "Starting DB out for the defense: Carlton Davis III (CB)."
-    ],
-    "cons": [
-     "Missed in Week 12 vs KC (0).",
-     "Swingy: anywhere from 0 to 6 this season.",
-     "Trending down: 1.0 a game over his last two, below his 2.4 average.",
-     "The line sits close to his median (1), so there's little cushion."
     ],
     "status": ""
    },
@@ -2502,8 +2484,8 @@
   "cur": {
    "spread": -8.5,
    "total": 44.5,
-   "ml": -469.0,
-   "oppMl": 363.0
+   "ml": -460.0,
+   "oppMl": 357.0
   },
   "open": {
    "spread": 1.5,
@@ -2602,6 +2584,12 @@
     "spread": -8.5,
     "total": 44.5,
     "ml": -469.0
+   },
+   {
+    "t": "2026-12-06T20:46Z",
+    "spread": -8.5,
+    "total": 44.5,
+    "ml": -460.0
    }
   ]
  },
@@ -2619,8 +2607,8 @@
    },
    "seed1": {
     "now": 81.4,
-    "win": 86.7,
-    "loss": 61.5
+    "win": 86.8,
+    "loss": 61.4
    },
    "conf": {
     "now": 35.0,
@@ -2629,11 +2617,11 @@
    },
    "sb": {
     "now": 19.9,
-    "win": 20.6,
-    "loss": 17.0
+    "win": 20.7,
+    "loss": 16.9
    }
   },
-  "winProb": 79.2,
+  "winProb": 79.0,
   "sims": 10000,
   "asOf": "through the games of Dec. 3, 2026"
  },
@@ -2647,6 +2635,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 62% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 87% of the time with a win and 61% with a loss."
  }
 }
