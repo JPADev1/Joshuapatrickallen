@@ -665,6 +665,12 @@ def build_watch(allen, ranks, week26, m):
                    "done": f"Record extended to {both + 1} games (regular season). Next closest: {nx['name']}, {nx['v']}."}))
 
     # NFL all-time leader lists
+    # Former Bills on the career leader lists near Allen's range get named as such in the Records watch
+    BILLS_ALUMNI = {"Jim Kelly": "Bills legend", "Drew Bledsoe": "former Bills QB", "Thurman Thomas": "Bills legend",
+                    "Andre Reed": "Bills legend", "Doug Flutie": "former Bills QB", "Joe Ferguson": "former Bills QB",
+                    "Jack Kemp": "former Bills QB", "Ryan Fitzpatrick": "former Bills QB", "Fred Jackson": "former Bill",
+                    "Marshawn Lynch": "former Bill", "Willis McGahee": "former Bill", "Terrell Owens": "former Bill",
+                    "Eric Moulds": "former Bill", "Cookie Gilchrist": "former Bill", "Travis Henry": "former Bill"}
     def rank_name(title, v):  # retired players from watch_base.json, active players from the live leader lists; ties joined
         n = [x for x in [W["names"].get(title, {}).get(str(v))] if x] + sorted(ranks.get("names", {}).get(title, {}).get(str(v), []))
         return " and ".join(n) if n else None
@@ -684,16 +690,30 @@ def build_watch(allen, ranks, week26, m):
         who = rank_name(title, v)
         tied = sum(1 for x in L if x == v)
         label = f"{who} ({v:,})" if who else f"{v:,}"
+        if who in BILLS_ALUMNI:
+            label = f"{BILLS_ALUMNI[who]} {label}"
         detail = f"{needs(k, tie)} Ties {label} for No. {spot}"
         them = 'them' if tied > 1 else ('him' if who else 'that mark')
         live = {"k": k, "need": tie, "goal": f"to tie {label} for No. {spot}", "done": f"He tied {label} for No. {spot}."}
         nxt = []  # the next names up the list, for "Next up" once he passes this one
         for rv in above[1:4]:
             rw = rank_name(title, rv); rs = 1 + sum(1 for x in L if x > rv)
-            nxt.append({"who": f"{rw} ({rv:,})" if rw else f"the No. {rs} mark ({rv:,})", "spot": rs, "tie": rv - me, "pass": rv + 1 - me})
+            lbl = next((BILLS_ALUMNI[n] + " " for n in BILLS_ALUMNI if rw and rw == n), "")  # "Bills legend Jim Kelly"
+            nxt.append({"who": f"{lbl}{rw} ({rv:,})" if rw else f"the No. {rs} mark ({rv:,})", "spot": rs, "tie": rv - me, "pass": rv + 1 - me})
         live["next"] = nxt
         if tie + 1 <= hi[k]:
             detail += f"; {tie + 1:,} passes {them}"
+        # A former Bill right behind this name gets called out too (e.g. Blanda 236, then Jim Kelly 237)
+        bill = next((n for n in BILLS_ALUMNI if nxt and n in nxt[0]["who"]), None)
+        if bill and nxt[0]["tie"] <= hi[k]:
+            nb = nxt[0]; last = bill.split()[-1]
+            if nb["tie"] == tie + 1 and tie + 1 <= hi[k]:
+                detail += f" and ties {nb['who']} for No. {nb['spot']}"
+            else:
+                detail += f"; {nb['tie']:,} ties {nb['who']} for No. {nb['spot']}"
+            if nb["pass"] <= hi[k]:
+                detail += f"; {nb['pass']:,} passes {last}"
+            live["bill"] = {"who": nb["who"], "label": BILLS_ALUMNI[bill], "spot": nb["spot"], "tie": nb["tie"], "pass": nb["pass"]}
         live.update({"need2": tie + 1, "goal2": f"to pass {them}", "done2": f"He passed {label} and moved up to No. {spot}."})
         items.append((tie / hi[k], f"NFL career {title.split('Career ')[1]}", detail + ".", live))
 

@@ -156,11 +156,16 @@ def main():
     #  - Y. A. Tittle: his Wikipedia season table leaves out his 1948-49 AAFC seasons, so passing and rushing
     #    were flagged without a career total and he dropped off the mountain. PFR counts the AAFC: 242 pass, 39 rush.
     #  - Donovan McNabb: nflverse has 17 passing TDs in 2006; the official total is 18 (career 234).
+    #  - George Blanda: 1957 passing TDs 1 -> 0 (career 236).
     for p in people.values():
         if p["name"] == "Y. A. Tittle":
             p.setdefault("car", {}).update({"pass": 242, "rush": 39})
         if p["name"] == "Donovan McNabb" and 2006 in p["seasons"] and p["seasons"][2006][0] == 17:
             p["seasons"][2006][0] = 18
+        # George Blanda: his Wikipedia season table shows 1 passing TD in 1957; PFR, NFL.com and the Hall of Fame have 0
+        # (career 236, not 237)
+        if p["name"] == "George Blanda" and 1957 in p["seasons"] and p["seasons"][1957][0] == 1:
+            p["seasons"][1957][0] = 0
 
     # Players who started before 1999 but have no history: their early seasons are unknown, so they
     # can't be placed fairly. Leave them out, and report the biggest ones so nobody notable is lost.
