@@ -1,9 +1,10 @@
 {
-    "_how": "Share-card theme by game date (America/New_York). Dates in \"rivalry\" use the white rivalry-jersey look: <key>-rivalry.webp backgrounds, icy white fade, royal-blue type, jersey-style numerals. Remove the date (or leave it; it only matches that day) to go back to the usual look. Dates in \"bg\" swap the default Allen image for that day's background key (e.g. share-bg-thanksgiving); needs the share.js day-background update.",
+    "_how": "Share-card theme by game date (America/New_York). Dates in \"rivalry\" use the white rivalry-jersey look: <key>-rivalry.webp backgrounds, icy white fade, royal-blue type, jersey-style numerals. Remove the date (or leave it; it only matches that day) to go back to the usual look. Dates in \"bg\" swap the default Allen image for that day's background key (e.g. share-bg-thanksgiving); needs the share.js day-background update. share-bg-road is the white road jersey look (white jersey, royal numbers/stripes, white helmet) for road games in whites.",
     "rivalry": [
         "2026-11-22"
     ],
     "bg": {
-        "2026-11-26": "share-bg-thanksgiving"
+        "2026-11-26": "share-bg-thanksgiving",
+        "2026-12-06": "share-bg-road"
     }
 }

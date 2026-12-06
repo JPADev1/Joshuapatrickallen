@@ -28,6 +28,13 @@
    "use": "Default background on Thanksgiving (Chiefs at Bills, 2026-11-26) via theme.json bg",
    "added": "2026-11-26",
    "notes": "User-supplied image (originals/ holds it as supplied, 1086x1448); scaled to 1080 wide, cropped 20px top / 70px bottom, steam added. No logos."
+  },
+  "share-bg-road": {
+   "team": "BUF",
+   "subject": "Default Allen image recolored to the white road jersey: white body, royal blue numbers with red outline, royal and red sleeve stripes, royal collar trim; white helmet and royal backdrop unchanged",
+   "use": "Default background on road-whites game days via theme.json bg (first: Week 13 at Patriots, 2026-12-06: white jerseys, royal blue pants, white helmets)",
+   "added": "2026-12-06",
+   "notes": "Generated from images/share-bg.webp (person cut out, jersey royal->white with soft gray creases, white trim->royal). No logos."
   }
  }
 }
