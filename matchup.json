@@ -205,7 +205,7 @@
     },
     "opp": {
      "v": 22,
-     "rank": 14
+     "rank": 15
     }
    },
    {
@@ -253,7 +253,7 @@
     "dec": 0,
     "bills": {
      "v": 96,
-     "rank": 8
+     "rank": 9
     },
     "opp": {
      "v": 133,
@@ -270,7 +270,7 @@
     },
     "opp": {
      "v": 28,
-     "rank": 14
+     "rank": 15
     }
    },
    {
@@ -283,7 +283,7 @@
     },
     "opp": {
      "v": 34,
-     "rank": 7
+     "rank": 6
     }
    },
    {
@@ -1842,6 +1842,93 @@
     "status": ""
    },
    {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "MarShawn Lloyd",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing yards",
+    "key": "rushYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     }
+    ],
+    "vals": [
+     37,
+     20,
+     11,
+     13,
+     31,
+     10,
+     20,
+     7,
+     13,
+     10
+    ],
+    "ladder": [
+     {
+      "line": 10,
+      "hit": 9,
+      "stars": 3.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 15,
+     "hit": 4
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 10+ in 9 of 10 games.",
+     "Averages 17.2 rushing yards a game (median 13)."
+    ],
+    "cons": [
+     "Missed in Week 8 vs CAR (7).",
+     "The Bills rank 9th of 32 against the run, allowing 96 rushing yards a game.",
+     "Swingy: anywhere from 7 to 37 this season.",
+     "Trending down: 11.5 a game over his last two, below his 17.2 average."
+    ],
+    "status": ""
+   },
+   {
     "team": "BUF",
     "nick": "Bills",
     "player": "James Cook",
@@ -1930,7 +2017,7 @@
     ],
     "cons": [
      "Missed in Week 1 vs HOU (0).",
-     "The Packers rank 14th of 32 in points allowed, allowing 22 points a game."
+     "The Packers rank 15th of 32 in points allowed, allowing 22 points a game."
     ],
     "status": ""
    },
@@ -2042,93 +2129,6 @@
     "status": ""
    },
    {
-    "team": "GB",
-    "nick": "Packers",
-    "player": "MarShawn Lloyd",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing yards",
-    "key": "rushYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 2,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 3,
-      "opp": "ATL"
-     },
-     {
-      "wk": 4,
-      "opp": "@TB"
-     },
-     {
-      "wk": 5,
-      "opp": "CHI"
-     },
-     {
-      "wk": 6,
-      "opp": "DAL"
-     },
-     {
-      "wk": 7,
-      "opp": "@DET"
-     },
-     {
-      "wk": 8,
-      "opp": "CAR"
-     },
-     {
-      "wk": 10,
-      "opp": "MIN"
-     },
-     {
-      "wk": 12,
-      "opp": "@LA"
-     }
-    ],
-    "vals": [
-     37,
-     20,
-     11,
-     13,
-     31,
-     10,
-     20,
-     7,
-     13,
-     10
-    ],
-    "ladder": [
-     {
-      "line": 10,
-      "hit": 9,
-      "stars": 2.5
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 15,
-     "hit": 4
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 10+ in 9 of 10 games.",
-     "Averages 17.2 rushing yards a game (median 13)."
-    ],
-    "cons": [
-     "Missed in Week 8 vs CAR (7).",
-     "The Bills rank 8th of 32 against the run, allowing 96 rushing yards a game.",
-     "Swingy: anywhere from 7 to 37 this season.",
-     "Trending down: 11.5 a game over his last two, below his 17.2 average."
-    ],
-    "status": ""
-   },
-   {
     "team": "BUF",
     "nick": "Bills",
     "player": "Keon Coleman",
@@ -2224,15 +2224,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 29,
-   "wind": 8,
-   "gust": 22,
+   "temp": 34,
+   "wind": 14,
+   "gust": 33,
    "rain": 0,
    "snow": 0,
    "pop": 1
   },
   "conditions": [
-   "Game-day forecast at kickoff: 29°F, wind 8 mph (gusts 22), 1% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 34°F, wind 14 mph (gusts 33), 1% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2347,8 +2347,8 @@
   "cur": {
    "spread": -2.5,
    "total": 49.5,
-   "ml": -151.0,
-   "oppMl": 128.0
+   "ml": -144.0,
+   "oppMl": 121.0
   },
   "open": {
    "spread": 1.5,
@@ -2369,6 +2369,12 @@
     "spread": -2.5,
     "total": 49.5,
     "ml": -151.0
+   },
+   {
+    "t": "2026-12-07T15:52Z",
+    "spread": -2.5,
+    "total": 49.5,
+    "ml": -144.0
    }
   ]
  },
@@ -2382,30 +2388,30 @@
    "playoffs": {
     "now": 100.0,
     "win": 100.0,
-    "loss": 100.0
+    "loss": 99.9
    },
    "division": {
-    "now": 98.8,
-    "win": 99.7,
-    "loss": 97.6
+    "now": 98.7,
+    "win": 99.8,
+    "loss": 97.3
    },
    "seed1": {
-    "now": 67.1,
-    "win": 76.2,
-    "loss": 54.6
+    "now": 66.8,
+    "win": 76.6,
+    "loss": 54.1
    },
    "conf": {
-    "now": 33.7,
-    "win": 35.1,
-    "loss": 31.8
+    "now": 33.3,
+    "win": 35.2,
+    "loss": 30.8
    },
    "sb": {
-    "now": 18.2,
-    "win": 18.9,
-    "loss": 17.3
+    "now": 18.0,
+    "win": 19.1,
+    "loss": 16.6
    }
   },
-  "winProb": 57.8,
+  "winProb": 56.6,
   "sims": 10000,
   "asOf": "through the games of Dec. 6, 2026"
  },
@@ -2419,6 +2425,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 76% of the time with a win and 55% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 77% of the time with a win and 54% with a loss."
  }
 }
