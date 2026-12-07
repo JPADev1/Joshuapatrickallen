@@ -1,368 +1,138 @@
 {
- "updated": "2026-12-06",
- "gameId": "2026_13_BUF_NE",
- "week": 13,
- "label": "Week 13",
+ "updated": "2026-12-07",
+ "gameId": "2026_14_BUF_GB",
+ "week": 14,
+ "label": "Week 14",
  "bills": {
   "name": "Buffalo Bills",
-  "record": "10-1"
+  "record": "10-2"
  },
  "opp": {
-  "name": "New England Patriots",
-  "abbr": "NE",
-  "nick": "Patriots",
-  "record": "6-5"
+  "name": "Green Bay Packers",
+  "abbr": "GB",
+  "nick": "Packers",
+  "record": "7-5"
  },
  "home": false,
- "gameday": "2026-12-06",
- "date": "Sunday, Dec. 6, 2026",
- "time": "4:25 p.m. ET",
- "venue": "Gillette Stadium, Foxborough",
- "tv": "CBS",
+ "gameday": "2026-12-13",
+ "date": "Sunday, Dec. 13, 2026",
+ "time": "8:20 p.m. ET",
+ "venue": "Lambeau Field, Green Bay",
+ "tv": "NBC",
  "analyst": "",
  "series": {
-  "summary": "Bills are 15-40 against the Patriots in the regular season since 1999.",
-  "last": "Last meeting: Oct. 4, 2026, Patriots 29, Bills 26."
+  "summary": "Bills are 4-3 against the Packers in the regular season since 1999.",
+  "last": "Last meeting: Oct. 30, 2022, Bills 27, Packers 17."
  },
  "injuries": {
-  "week": 13,
-  "bills": [
-   {
-    "name": "Jalon Kilgore",
-    "pos": "S",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "Jude Bowry",
-    "pos": "OL",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "Keon Coleman",
-    "pos": "WR",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "Mike Danna",
-    "pos": "LB",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "T.J. Sanders",
-    "pos": "DE",
-    "injury": "Shoulder",
-    "status": "Inactive",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Bradley Chubb",
-    "pos": "LB",
-    "injury": "Not injury related - resting player",
-    "status": "Active",
-    "game": true,
-    "was": "Limited"
-   },
-   {
-    "name": "Christian Benford",
-    "pos": "CB",
-    "injury": "Groin",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Ed Oliver",
-    "pos": "DE",
-    "injury": "Not injury related - resting player",
-    "status": "Active",
-    "game": true,
-    "was": "DNP"
-   },
-   {
-    "name": "Greg Rousseau",
-    "pos": "LB",
-    "injury": "Not injury related - resting player",
-    "status": "Active",
-    "game": true,
-    "was": "Limited"
-   },
-   {
-    "name": "Terrel Bernard",
-    "pos": "LB",
-    "injury": "Not injury related - resting player",
-    "status": "Active",
-    "game": true,
-    "was": "DNP"
-   }
-  ],
-  "opp": [
-   {
-    "name": "Carlton Davis III",
-    "pos": "CB",
-    "injury": "Knee",
-    "status": "Inactive",
-    "game": true,
-    "was": "Out"
-   },
-   {
-    "name": "Christian Barmore",
-    "pos": "DT",
-    "injury": "Knee",
-    "status": "Inactive",
-    "game": true,
-    "was": "Out"
-   },
-   {
-    "name": "Dametrious Crownover",
-    "pos": "T",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "Drake Maye",
-    "pos": "QB",
-    "injury": "Fibula",
-    "status": "Inactive",
-    "game": true,
-    "was": "Out"
-   },
-   {
-    "name": "Karon Prunty",
-    "pos": "CB",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "Marcus Bryant",
-    "pos": "T",
-    "injury": "",
-    "status": "Inactive",
-    "game": true
-   },
-   {
-    "name": "Alijah Vera-Tucker",
-    "pos": "G",
-    "injury": "Hamstring",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Charles Woods",
-    "pos": "CB",
-    "injury": "Ankle",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Christian Elliss",
-    "pos": "LB",
-    "injury": "Foot",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Jared Wilson",
-    "pos": "C",
-    "injury": "Elbow",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Reggie Gilliam",
-    "pos": "FB",
-    "injury": "Knee",
-    "status": "Active",
-    "game": true,
-    "was": "Limited"
-   },
-   {
-    "name": "Romeo Doubs",
-    "pos": "WR",
-    "injury": "Shoulder",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   },
-   {
-    "name": "Will Campbell",
-    "pos": "T",
-    "injury": "Ankle",
-    "status": "Active",
-    "game": true,
-    "was": "Questionable"
-   }
-  ],
-  "note": "Official gameday inactives, posted by the teams about 90 minutes before kickoff, replace the injury report. Active = was on the injury report but is playing. ",
-  "inactives": {
-   "bills": {
-    "posted": "2:57 p.m. ET",
-    "source": "patriots.com"
-   },
-   "opp": {
-    "posted": "2:57 p.m. ET",
-    "source": "patriots.com"
-   }
-  },
-  "hash": "b2525956d0be",
-  "changed": "Sun. Dec. 6, 3:46 p.m. ET",
-  "changedIso": "2026-12-06T15:46-05:00"
+  "week": 14,
+  "bills": [],
+  "opp": [],
+  "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
+  "hash": "6146ae8aa29f",
+  "changed": "Sun. Dec. 6, 10:40 p.m. ET",
+  "changedIso": "2026-12-06T22:40-05:00"
  },
  "allenVs": {
-  "wins": 8,
-  "losses": 8,
-  "games": 16,
-  "cmp": 292,
-  "att": 482,
-  "yds": 3275,
-  "td": 25,
-  "int": 12,
-  "sacks": 22,
-  "rushAtt": 115,
-  "rushYds": 492,
-  "rushTD": 6,
-  "rating": 87.8,
-  "postWins": 1,
+  "wins": 1,
+  "losses": 1,
+  "games": 2,
+  "cmp": 29,
+  "att": 58,
+  "yds": 369,
+  "td": 2,
+  "int": 4,
+  "sacks": 9,
+  "rushAtt": 11,
+  "rushYds": 68,
+  "rushTD": 0,
+  "rating": 53.0,
+  "postWins": 0,
   "postLosses": 0
  },
  "boxscores": [
   {
-   "gameId": "2026_04_NE_BUF",
-   "date": "Oct. 4, 2026",
+   "gameId": "2022_08_GB_BUF",
+   "date": "Oct. 30, 2022",
    "site": "Highmark Stadium, Orchard Park",
+   "week": "Week 8",
+   "teams": [
+    "Packers",
+    "Bills"
+   ],
+   "line": [
+    [
+     0,
+     7,
+     3,
+     7,
+     17
+    ],
+    [
+     7,
+     17,
+     3,
+     0,
+     27
+    ]
+   ],
+   "allen": "13-25, 218 yds, 2 TD, 2 INT, 2 sacks, 75.1 rating. 6 carries, 49 yds.",
+   "bills": [
+    "Devin Singletary: 14 carries, 67 yds",
+    "James Cook: 5 carries, 35 yds",
+    "Stefon Diggs: 6 rec, 108 yds, 1 TD",
+    "James Cook: 1 rec, 41 yds",
+    "Gabe Davis: 2 rec, 35 yds"
+   ],
+   "opp": [
+    "Aaron Rodgers: 19-30, 203 yds, 2 TD, 1 INT",
+    "Aaron Jones: 20 carries, 143 yds",
+    "AJ Dillon: 10 carries, 54 yds",
+    "Romeo Doubs: 4 rec, 62 yds, 1 TD",
+    "Samori Toure: 1 rec, 37 yds, 1 TD",
+    "Robert Tonyan: 5 rec, 35 yds"
+   ],
+   "source": "nflverse"
+  },
+  {
+   "gameId": "2018_04_BUF_GB",
+   "date": "Sept. 30, 2018",
+   "site": "Lambeau Field, Green Bay",
    "week": "Week 4",
    "teams": [
-    "Patriots",
-    "Bills"
-   ],
-   "line": [
-    [
-     7,
-     7,
-     7,
-     8,
-     29
-    ],
-    [
-     0,
-     17,
-     0,
-     9,
-     26
-    ]
-   ],
-   "allen": "23-33, 253 yds, 1 TD, 1 INT, 1 sack, 89.6 rating. 5 carries, 4 yds, 1 TD.",
-   "bills": [
-    "James Cook: 12 carries, 75 yds, 1 TD",
-    "Keon Coleman: 6 rec, 116 yds, 1 TD",
-    "Khalil Shakir: 7 rec, 82 yds",
-    "Dawson Knox: 2 rec, 13 yds"
-   ],
-   "opp": [
-    "Drake Maye: 22-37, 269 yds, 3 TD, 1 INT",
-    "Rhamondre Stevenson: 13 carries, 47 yds, 1 TD",
-    "Hunter Henry: 5 rec, 62 yds",
-    "Romeo Doubs: 6 rec, 58 yds, 2 TD",
-    "Mack Hollins: 3 rec, 53 yds"
-   ],
-   "source": "nflverse"
-  },
-  {
-   "gameId": "2025_15_BUF_NE",
-   "date": "Dec. 14, 2025",
-   "site": "Gillette Stadium, Foxborough",
-   "week": "Week 15",
-   "teams": [
     "Bills",
-    "Patriots"
+    "Packers"
    ],
    "line": [
     [
      0,
-     7,
-     14,
-     14,
-     35
+     0,
+     0,
+     0,
+     0
     ],
     [
-     14,
+     6,
      10,
-     0,
-     7,
-     31
+     3,
+     3,
+     22
     ]
    ],
-   "allen": "19-28, 193 yds, 3 TD, 0 INT, 2 sacks, 123.1 rating. 11 carries, 48 yds.",
+   "allen": "16-33, 151 yds, 0 TD, 2 INT, 7 sacks, 36.3 rating. 5 carries, 19 yds.",
    "bills": [
-    "James Cook: 22 carries, 107 yds, 2 TD",
-    "Ty Johnson: 4 carries, 13 yds",
-    "Khalil Shakir: 5 rec, 65 yds",
-    "Dawson Knox: 3 rec, 37 yds, 2 TD",
-    "Dalton Kincaid: 3 rec, 34 yds"
+    "LeSean McCoy: 5 carries, 24 yds",
+    "Chris Ivory: 6 carries, 15 yds",
+    "Charles Clay: 4 rec, 40 yds",
+    "Zay Jones: 4 rec, 38 yds",
+    "Kelvin Benjamin: 1 rec, 34 yds"
    ],
    "opp": [
-    "Drake Maye: 14-23, 155 yds, 0 TD, 1 INT",
-    "TreVeyon Henderson: 14 carries, 148 yds, 2 TD",
-    "Rhamondre Stevenson: 6 carries, 50 yds",
-    "Mack Hollins: 4 rec, 41 yds",
-    "Kayshon Boutte: 1 rec, 30 yds",
-    "Rhamondre Stevenson: 3 rec, 27 yds"
-   ],
-   "source": "nflverse"
-  },
-  {
-   "gameId": "2025_05_NE_BUF",
-   "date": "Oct. 5, 2025",
-   "site": "Highmark Stadium, Orchard Park",
-   "week": "Week 5",
-   "teams": [
-    "Patriots",
-    "Bills"
-   ],
-   "line": [
-    [
-     3,
-     3,
-     7,
-     10,
-     23
-    ],
-    [
-     0,
-     3,
-     7,
-     10,
-     20
-    ]
-   ],
-   "allen": "22-31, 253 yds, 2 TD, 1 INT, 1 sack, 103.3 rating. 9 carries, 53 yds.",
-   "bills": [
-    "James Cook: 15 carries, 49 yds",
-    "Dalton Kincaid: 6 rec, 108 yds",
-    "Khalil Shakir: 6 rec, 45 yds",
-    "Josh Palmer: 2 rec, 36 yds"
-   ],
-   "opp": [
-    "Drake Maye: 22-30, 273 yds, 0 TD, 0 INT",
-    "TreVeyon Henderson: 6 carries, 24 yds",
-    "Antonio Gibson: 6 carries, 21 yds",
-    "Stefon Diggs: 10 rec, 146 yds",
-    "Hunter Henry: 2 rec, 46 yds",
-    "Kayshon Boutte: 3 rec, 43 yds"
+    "Aaron Rodgers: 22-40, 298 yds, 1 TD, 1 INT",
+    "Aaron Jones: 11 carries, 65 yds, 1 TD",
+    "Davante Adams: 8 rec, 81 yds",
+    "Geronimo Allison: 6 rec, 80 yds",
+    "Ty Montgomery: 2 rec, 56 yds"
    ],
    "source": "nflverse"
   }
@@ -372,232 +142,16 @@
    {
     "player_id": "00-0034857",
     "player_display_name": "Josh Allen",
-    "game_id": "2018_16_BUF_NE",
-    "team": "BUF",
-    "completions": "20",
-    "attempts": "41",
-    "passing_yards": "217",
-    "passing_tds": "1",
-    "passing_interceptions": "2",
-    "sacks_suffered": "0",
-    "carries": "5",
-    "rushing_yards": "30",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2019_04_NE_BUF",
-    "team": "BUF",
-    "completions": "13",
-    "attempts": "28",
-    "passing_yards": "153",
-    "passing_tds": "0",
-    "passing_interceptions": "3",
-    "sacks_suffered": "4",
-    "carries": "5",
-    "rushing_yards": "26",
-    "rushing_tds": "1",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2019_16_BUF_NE",
-    "team": "BUF",
-    "completions": "13",
-    "attempts": "26",
-    "passing_yards": "208",
-    "passing_tds": "2",
-    "passing_interceptions": "0",
-    "sacks_suffered": "4",
-    "carries": "7",
-    "rushing_yards": "43",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2020_08_NE_BUF",
-    "team": "BUF",
-    "completions": "11",
-    "attempts": "18",
-    "passing_yards": "154",
-    "passing_tds": "0",
-    "passing_interceptions": "1",
-    "sacks_suffered": "1",
-    "carries": "10",
-    "rushing_yards": "23",
-    "rushing_tds": "1",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2020_16_BUF_NE",
-    "team": "BUF",
-    "completions": "27",
-    "attempts": "36",
-    "passing_yards": "320",
-    "passing_tds": "4",
-    "passing_interceptions": "0",
-    "sacks_suffered": "0",
-    "carries": "4",
-    "rushing_yards": "35",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2021_13_NE_BUF",
-    "team": "BUF",
-    "completions": "15",
-    "attempts": "30",
-    "passing_yards": "145",
-    "passing_tds": "1",
-    "passing_interceptions": "0",
-    "sacks_suffered": "2",
-    "carries": "6",
-    "rushing_yards": "39",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2021_16_BUF_NE",
-    "team": "BUF",
-    "completions": "30",
-    "attempts": "47",
-    "passing_yards": "314",
-    "passing_tds": "3",
-    "passing_interceptions": "0",
-    "sacks_suffered": "0",
-    "carries": "12",
-    "rushing_yards": "64",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2021_19_NE_BUF",
-    "team": "BUF",
-    "completions": "21",
-    "attempts": "25",
-    "passing_yards": "308",
-    "passing_tds": "5",
-    "passing_interceptions": "0",
-    "sacks_suffered": "0",
-    "carries": "6",
-    "rushing_yards": "66",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2022_13_BUF_NE",
-    "team": "BUF",
-    "completions": "22",
-    "attempts": "33",
-    "passing_yards": "223",
-    "passing_tds": "2",
-    "passing_interceptions": "0",
-    "sacks_suffered": "2",
-    "carries": "8",
-    "rushing_yards": "20",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2022_18_NE_BUF",
-    "team": "BUF",
-    "completions": "19",
-    "attempts": "31",
-    "passing_yards": "254",
-    "passing_tds": "3",
-    "passing_interceptions": "1",
-    "sacks_suffered": "2",
-    "carries": "9",
-    "rushing_yards": "16",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2023_07_BUF_NE",
-    "team": "BUF",
-    "completions": "27",
-    "attempts": "41",
-    "passing_yards": "265",
-    "passing_tds": "2",
-    "passing_interceptions": "1",
-    "sacks_suffered": "1",
-    "carries": "7",
-    "rushing_yards": "17",
-    "rushing_tds": "1",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2023_17_NE_BUF",
-    "team": "BUF",
-    "completions": "15",
-    "attempts": "30",
-    "passing_yards": "169",
-    "passing_tds": "0",
-    "passing_interceptions": "1",
-    "sacks_suffered": "1",
-    "carries": "11",
-    "rushing_yards": "44",
-    "rushing_tds": "2",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2024_16_NE_BUF",
+    "game_id": "2018_04_BUF_GB",
     "team": "BUF",
     "completions": "16",
-    "attempts": "29",
-    "passing_yards": "154",
-    "passing_tds": "1",
-    "passing_interceptions": "1",
-    "sacks_suffered": "1",
-    "carries": "6",
-    "rushing_yards": "30",
+    "attempts": "33",
+    "passing_yards": "151",
+    "passing_tds": "0",
+    "passing_interceptions": "2",
+    "sacks_suffered": "7",
+    "carries": "5",
+    "rushing_yards": "19",
     "rushing_tds": "0",
     "receptions": "0",
     "receiving_yards": "0",
@@ -606,34 +160,16 @@
    {
     "player_id": "00-0034857",
     "player_display_name": "Josh Allen",
-    "game_id": "2025_05_NE_BUF",
+    "game_id": "2022_08_GB_BUF",
     "team": "BUF",
-    "completions": "22",
-    "attempts": "31",
-    "passing_yards": "253",
+    "completions": "13",
+    "attempts": "25",
+    "passing_yards": "218",
     "passing_tds": "2",
-    "passing_interceptions": "1",
-    "sacks_suffered": "1",
-    "carries": "9",
-    "rushing_yards": "53",
-    "rushing_tds": "0",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2025_15_BUF_NE",
-    "team": "BUF",
-    "completions": "19",
-    "attempts": "28",
-    "passing_yards": "193",
-    "passing_tds": "3",
-    "passing_interceptions": "0",
+    "passing_interceptions": "2",
     "sacks_suffered": "2",
-    "carries": "11",
-    "rushing_yards": "48",
+    "carries": "6",
+    "rushing_yards": "49",
     "rushing_tds": "0",
     "receptions": "0",
     "receiving_yards": "0",
@@ -643,7 +179,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 6, 2026",
+  "asOf": "Dec. 7, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -651,12 +187,12 @@
     "better": "high",
     "dec": 0,
     "bills": {
-     "v": 30,
-     "rank": 7
+     "v": 29,
+     "rank": 3
     },
     "opp": {
      "v": 23,
-     "rank": 17
+     "rank": 16
     }
    },
    {
@@ -665,10 +201,10 @@
     "dec": 0,
     "bills": {
      "v": 20,
-     "rank": 7
+     "rank": 8
     },
     "opp": {
-     "v": 23,
+     "v": 22,
      "rank": 14
     }
    },
@@ -677,12 +213,12 @@
     "better": "high",
     "dec": 0,
     "bills": {
-     "v": 240,
-     "rank": 15
+     "v": 238,
+     "rank": 16
     },
     "opp": {
-     "v": 242,
-     "rank": 13
+     "v": 282,
+     "rank": 2
     }
    },
    {
@@ -690,12 +226,12 @@
     "better": "low",
     "dec": 0,
     "bills": {
-     "v": 235,
-     "rank": 15
+     "v": 237,
+     "rank": 17
     },
     "opp": {
-     "v": 250,
-     "rank": 27
+     "v": 212,
+     "rank": 6
     }
    },
    {
@@ -703,12 +239,12 @@
     "better": "high",
     "dec": 0,
     "bills": {
-     "v": 149,
+     "v": 148,
      "rank": 2
     },
     "opp": {
-     "v": 117,
-     "rank": 12
+     "v": 68,
+     "rank": 32
     }
    },
    {
@@ -716,12 +252,12 @@
     "better": "low",
     "dec": 0,
     "bills": {
-     "v": 92,
-     "rank": 5
+     "v": 96,
+     "rank": 8
     },
     "opp": {
-     "v": 109,
-     "rank": 14
+     "v": 133,
+     "rank": 29
     }
    },
    {
@@ -730,11 +266,11 @@
     "dec": 0,
     "bills": {
      "v": 23,
-     "rank": 10
+     "rank": 7
     },
     "opp": {
-     "v": 27,
-     "rank": 19
+     "v": 28,
+     "rank": 14
     }
    },
    {
@@ -742,12 +278,12 @@
     "better": "high",
     "dec": 0,
     "bills": {
-     "v": 24,
-     "rank": 18
+     "v": 29,
+     "rank": 15
     },
     "opp": {
-     "v": 29,
-     "rank": 13
+     "v": 34,
+     "rank": 7
     }
    },
    {
@@ -755,12 +291,12 @@
     "better": "low",
     "dec": 0,
     "bills": {
-     "v": 11,
+     "v": 12,
      "rank": 25
     },
     "opp": {
-     "v": 13,
-     "rank": 31
+     "v": 10,
+     "rank": 19
     }
    },
    {
@@ -769,89 +305,95 @@
     "dec": 0,
     "bills": {
      "v": 8,
-     "rank": 18
+     "rank": 20
     },
     "opp": {
-     "v": 8,
-     "rank": 18
+     "v": 16,
+     "rank": 2
     }
    }
   ]
  },
  "colors": {
   "bills": "#00338D",
-  "opp": "#002244"
+  "opp": "#203731"
  },
  "oppSeason": [
   {
    "week": 1,
-   "opp": "Seahawks",
+   "opp": "Vikings",
    "home": false,
-   "result": "L 10-13"
+   "result": "L 22-39"
   },
   {
    "week": 2,
-   "opp": "Steelers",
-   "home": true,
-   "result": "W 20-3"
+   "opp": "Jets",
+   "home": false,
+   "result": "W 20-17"
   },
   {
    "week": 3,
-   "opp": "Jaguars",
-   "home": false,
-   "result": "L 6-35"
+   "opp": "Falcons",
+   "home": true,
+   "result": "L 14-35"
   },
   {
    "week": 4,
-   "opp": "Bills",
+   "opp": "Buccaneers",
    "home": false,
-   "result": "W 29-26"
+   "result": "W 17-14"
   },
   {
    "week": 5,
-   "opp": "Raiders",
+   "opp": "Bears",
    "home": true,
-   "result": "W 45-17"
+   "result": "W 31-7"
   },
   {
    "week": 6,
-   "opp": "Jets",
+   "opp": "Cowboys",
    "home": true,
-   "result": "W 26-19"
+   "result": "W 23-13"
   },
   {
    "week": 7,
-   "opp": "Bears",
+   "opp": "Lions",
    "home": false,
-   "result": "L 24-30"
+   "result": "L 17-20"
   },
   {
    "week": 8,
-   "opp": "Dolphins",
-   "home": false,
-   "result": "W 24-19"
+   "opp": "Panthers",
+   "home": true,
+   "result": "W 27-19"
   },
   {
    "week": 9,
-   "opp": "Packers",
-   "home": true,
-   "result": "L 27-45"
+   "opp": "Patriots",
+   "home": false,
+   "result": "W 45-27"
   },
   {
    "week": 10,
-   "opp": "Lions",
-   "home": false,
-   "result": "L 10-35"
+   "opp": "Vikings",
+   "home": true,
+   "result": "L 10-30"
   },
   {
    "week": 12,
-   "opp": "Chargers",
+   "opp": "Rams",
    "home": false,
-   "result": "W 35-10"
+   "result": "L 13-26"
+  },
+  {
+   "week": 13,
+   "opp": "Saints",
+   "home": false,
+   "result": "W 33-20"
   }
  ],
  "watch": {
-  "asOf": "Dec. 6, 2026",
+  "asOf": "Dec. 7, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -859,9 +401,9 @@
    "rushTD": 3,
    "totalTD": 6
   },
-  "gameday": "2026-12-06",
-  "gameId": "2026_13_BUF_NE",
-  "opp": "Patriots",
+  "gameday": "2026-12-13",
+  "gameId": "2026_14_BUF_GB",
+  "opp": "Packers",
   "home": false,
   "items": [
    {
@@ -874,34 +416,65 @@
    },
    {
     "title": "NFL career passing yards",
-    "detail": "Needs 128 passing yards (career high in a game: 424). Ties Ken Anderson (32,838) for No. 48; 129 passes him.",
+    "detail": "Needs 15 passing yards (career high in a game: 424). Ties Troy Aikman (32,942) for No. 47; 16 passes him.",
     "k": "passYds",
-    "need": 128,
-    "goal": "to tie Ken Anderson (32,838) for No. 48",
-    "done": "He tied Ken Anderson (32,838) for No. 48.",
+    "need": 15,
+    "goal": "to tie Troy Aikman (32,942) for No. 47",
+    "done": "He tied Troy Aikman (32,942) for No. 47.",
     "next": [
-     {
-      "who": "Troy Aikman (32,942)",
-      "spot": 47,
-      "tie": 232,
-      "pass": 233
-     },
      {
       "who": "Y.A. Tittle (33,070)",
       "spot": 46,
-      "tie": 360,
-      "pass": 361
+      "tie": 143,
+      "pass": 144
      },
      {
       "who": "Steve Young (33,124)",
       "spot": 45,
-      "tie": 414,
-      "pass": 415
+      "tie": 197,
+      "pass": 198
+     },
+     {
+      "who": "Phil Simms (33,462)",
+      "spot": 44,
+      "tie": 535,
+      "pass": 536
      }
     ],
-    "need2": 129,
+    "need2": 16,
     "goal2": "to pass him",
-    "done2": "He passed Ken Anderson (32,838) and moved up to No. 48."
+    "done2": "He passed Troy Aikman (32,942) and moved up to No. 47."
+   },
+   {
+    "title": "NFL career passing touchdowns",
+    "detail": "Needs 1 passing TD (career high in a game: 5). Ties Bills legend Jim Kelly (237) for No. 36; 2 passes him.",
+    "k": "passTD",
+    "need": 1,
+    "goal": "to tie Bills legend Jim Kelly (237) for No. 36",
+    "done": "He tied Bills legend Jim Kelly (237) for No. 36.",
+    "next": [
+     {
+      "who": "Len Dawson (239)",
+      "spot": 35,
+      "tie": 3,
+      "pass": 4
+     },
+     {
+      "who": "Y.A. Tittle (242)",
+      "spot": 34,
+      "tie": 6,
+      "pass": 7
+     },
+     {
+      "who": "John Hadl (244)",
+      "spot": 33,
+      "tie": 8,
+      "pass": 9
+     }
+    ],
+    "need2": 2,
+    "goal2": "to pass him",
+    "done2": "He passed Bills legend Jim Kelly (237) and moved up to No. 36."
    },
    {
     "title": "NFL career rushing touchdowns",
@@ -944,447 +517,49 @@
     "done": "Record extended to 57 games (regular season). Next closest: Cam Newton, 45."
    },
    {
-    "title": "NFL career passing touchdowns",
-    "detail": "Needs 2 passing TDs (career high in a game: 5). Ties George Blanda (236) for No. 37; 3 passes him and ties Bills legend Jim Kelly (237) for No. 36; 4 passes Kelly.",
-    "k": "passTD",
-    "need": 2,
-    "goal": "to tie George Blanda (236) for No. 37",
-    "done": "He tied George Blanda (236) for No. 37.",
-    "next": [
-     {
-      "who": "Bills legend Jim Kelly (237)",
-      "spot": 36,
-      "tie": 3,
-      "pass": 4
-     },
-     {
-      "who": "Len Dawson (239)",
-      "spot": 35,
-      "tie": 5,
-      "pass": 6
-     },
-     {
-      "who": "Y.A. Tittle (242)",
-      "spot": 34,
-      "tie": 8,
-      "pass": 9
-     }
-    ],
-    "bill": {
-     "who": "Bills legend Jim Kelly (237)",
-     "label": "Bills legend",
-     "spot": 36,
-     "tie": 3,
-     "pass": 4
-    },
-    "need2": 3,
-    "goal2": "to pass him",
-    "done2": "He passed George Blanda (236) and moved up to No. 37."
-   },
-   {
-    "title": "Record against the Patriots",
-    "detail": "A win makes him 9-8 as a starter against them in the regular season.",
+    "title": "Record against the Packers",
+    "detail": "A win makes him 2-1 as a starter against them in the regular season.",
     "k": "win",
     "need": 1,
-    "goal": "to go 9-8 against them",
-    "done": "Win! He's 9-8 as a starter against the Patriots in the regular season."
+    "goal": "to go 2-1 against them",
+    "done": "Win! He's 2-1 as a starter against the Packers in the regular season."
+   },
+   {
+    "title": "NFL career total touchdowns",
+    "detail": "Needs 6 total TDs (career high in a game: 6). Ties 334 for No. 15.",
+    "k": "totalTD",
+    "need": 6,
+    "goal": "to tie 334 for No. 15",
+    "done": "He tied 334 for No. 15.",
+    "next": [
+     {
+      "who": "Kirk Cousins (345)",
+      "spot": 14,
+      "tie": 17,
+      "pass": 18
+     },
+     {
+      "who": "the No. 13 mark (353)",
+      "spot": 13,
+      "tie": 25,
+      "pass": 26
+     },
+     {
+      "who": "the No. 12 mark (366)",
+      "spot": 12,
+      "tie": 38,
+      "pass": 39
+     }
+    ],
+    "need2": 7,
+    "goal2": "to pass that mark",
+    "done2": "He passed 334 and moved up to No. 15."
    }
   ]
  },
  "props": {
-  "asOf": "Dec. 6, 2026",
+  "asOf": "Dec. 7, 2026",
   "items": [
-   {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "Khalil Shakir",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     4,
-     3,
-     1,
-     7,
-     3,
-     4,
-     5,
-     4,
-     2,
-     5,
-     3
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 10,
-      "stars": 5.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 3,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 4,
-     "hit": 6
-    },
-    "gameday": 1.0,
-    "pros": [
-     "Cleared 2+ in 10 of 11 games.",
-     "Averages 3.7 receptions a game (median 4).",
-     "Cleared it in each of his last 8 games.",
-     "Steady volume: 5.5 targets a game.",
-     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 3 vs LAC (1).",
-     "Swingy: anywhere from 1 to 7 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "Khalil Shakir",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     50,
-     38,
-     6,
-     82,
-     80,
-     34,
-     64,
-     58,
-     26,
-     101,
-     33
-    ],
-    "ladder": [
-     {
-      "line": 25,
-      "hit": 10,
-      "stars": 5.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 30,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 40,
-     "hit": 6
-    },
-    "gameday": 1.0,
-    "pros": [
-     "Cleared 25+ in 10 of 11 games.",
-     "Averages 52.0 receiving yards a game (median 50).",
-     "Cleared it in each of his last 8 games.",
-     "Steady volume: 5.5 targets a game.",
-     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 3 vs LAC (6).",
-     "Swingy: anywhere from 6 to 101 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "James Cook",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing attempts",
-    "key": "rushAtt",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     }
-    ],
-    "vals": [
-     13,
-     21,
-     24,
-     12,
-     25,
-     22,
-     21,
-     31,
-     18,
-     22,
-     32
-    ],
-    "ladder": [
-     {
-      "line": 10,
-      "hit": 11,
-      "stars": 5.0
-     },
-     {
-      "line": 12,
-      "hit": 11,
-      "stars": 4.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 15,
-      "hit": 9
-     },
-     {
-      "line": 18,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 20,
-     "hit": 8
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 12+ in all 11 games.",
-     "Averages 21.9 rushing attempts a game (median 22)."
-    ],
-    "cons": [
-     "Closest call: 12 vs NE in Week 4.",
-     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game."
-    ],
-    "status": ""
-   },
-   {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Rhamondre Stevenson",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing attempts",
-    "key": "rushAtt",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 2,
-      "opp": "PIT"
-     },
-     {
-      "wk": 3,
-      "opp": "@JAX"
-     },
-     {
-      "wk": 4,
-      "opp": "@BUF"
-     },
-     {
-      "wk": 5,
-      "opp": "LV"
-     },
-     {
-      "wk": 6,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 8,
-      "opp": "@MIA"
-     },
-     {
-      "wk": 9,
-      "opp": "GB"
-     },
-     {
-      "wk": 10,
-      "opp": "@DET"
-     },
-     {
-      "wk": 12,
-      "opp": "@LAC"
-     }
-    ],
-    "vals": [
-     18,
-     6,
-     7,
-     13,
-     13,
-     14,
-     6,
-     19,
-     6,
-     6,
-     18
-    ],
-    "ladder": [
-     {
-      "line": 6,
-      "hit": 11,
-      "stars": 4.0
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 8,
-     "hit": 6
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 6+ in all 11 games.",
-     "Averages 11.5 rushing attempts a game (median 13)."
-    ],
-    "cons": [
-     "Closest call: 6 vs PIT in Week 2.",
-     "The Bills rank 5th of 32 against the run, allowing 92 rushing yards a game.",
-     "Swingy: anywhere from 6 to 19 this season."
-    ],
-    "status": ""
-   },
    {
     "team": "BUF",
     "nick": "Bills",
@@ -1437,6 +612,10 @@
      {
       "wk": 12,
       "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
      }
     ],
     "vals": [
@@ -1450,56 +629,51 @@
      107,
      157,
      89,
-     117
+     117,
+     53
     ],
     "ladder": [
      {
       "line": 50,
-      "hit": 11,
+      "hit": 12,
       "stars": 5.0
-     },
-     {
-      "line": 60,
-      "hit": 10,
-      "stars": 4.0
-     },
-     {
-      "line": 70,
-      "hit": 10,
-      "stars": 4.0
      }
     ],
     "extra": [
      {
-      "line": 80,
-      "hit": 9
+      "line": 60,
+      "hit": 10
+     },
+     {
+      "line": 70,
+      "hit": 10
      }
     ],
     "next": {
-     "line": 90,
-     "hit": 7
+     "line": 80,
+     "hit": 9
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 70+ in 10 of 11 games.",
-     "Averages 107.0 rushing yards a game (median 107).",
-     "Cleared it in each of his last 10 games.",
-     "Steady workload: 21.9 carries a game."
+     "Cleared 50+ in all 12 games.",
+     "Averages 102.5 rushing yards a game (median 101).",
+     "Steady workload: 21.3 carries a game.",
+     "The Packers rank 29th of 32 against the run, allowing 133 rushing yards a game."
     ],
     "cons": [
-     "Missed in Week 1 vs HOU (57).",
-     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game."
+     "Closest call: 53 vs NE in Week 13.",
+     "Swingy: anywhere from 53 to 157 this season."
     ],
     "status": ""
    },
    {
     "team": "BUF",
     "nick": "Bills",
-    "player": "Josh Allen",
-    "pos": "QB",
-    "cat": "Passing",
-    "market": "Passing yards",
-    "key": "passYds",
+    "player": "James Cook",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing attempts",
+    "key": "rushAtt",
     "games": [
      {
       "wk": 1,
@@ -1544,61 +718,63 @@
      {
       "wk": 12,
       "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
      }
     ],
     "vals": [
-     334,
-     248,
-     204,
-     253,
-     210,
-     255,
-     289,
-     234,
-     196,
-     304,
-     81
+     13,
+     21,
+     24,
+     12,
+     25,
+     22,
+     21,
+     31,
+     18,
+     22,
+     32,
+     15
     ],
     "ladder": [
      {
-      "line": 150,
-      "hit": 10,
-      "stars": 4.5
+      "line": 10,
+      "hit": 12,
+      "stars": 5.0
      },
      {
-      "line": 175,
-      "hit": 10,
-      "stars": 4.0
+      "line": 12,
+      "hit": 12,
+      "stars": 5.0
      }
     ],
     "extra": [
      {
-      "line": 200,
-      "hit": 9
+      "line": 15,
+      "hit": 10
      }
     ],
     "next": {
-     "line": 225,
-     "hit": 7
+     "line": 18,
+     "hit": 9
     },
-    "gameday": 0.5,
+    "gameday": 0.0,
     "pros": [
-     "Cleared 175+ in 10 of 11 games.",
-     "Averages 237.1 passing yards a game (median 248).",
-     "The Patriots rank 27th of 32 against the pass, allowing 250 passing yards a game.",
-     "Starting DB out for the defense: Carlton Davis III (CB)."
+     "Cleared 12+ in all 12 games.",
+     "Averages 21.3 rushing attempts a game (median 21.5).",
+     "The Packers rank 29th of 32 against the run, allowing 133 rushing yards a game."
     ],
     "cons": [
-     "Starting receiver out: Keon Coleman (WR).",
-     "Missed in Week 12 vs KC (81).",
-     "Swingy: anywhere from 81 to 334 this season."
+     "Closest call: 12 vs NE in Week 4."
     ],
     "status": ""
    },
    {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Mack Hollins",
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Christian Watson",
     "pos": "WR",
     "cat": "Receiving",
     "market": "Receptions",
@@ -1606,70 +782,288 @@
     "games": [
      {
       "wk": 1,
-      "opp": "@SEA"
+      "opp": "@MIN"
      },
      {
       "wk": 2,
-      "opp": "PIT"
+      "opp": "@NYJ"
      },
      {
       "wk": 3,
-      "opp": "@JAX"
+      "opp": "ATL"
      },
      {
       "wk": 4,
-      "opp": "@BUF"
+      "opp": "@TB"
      },
      {
-      "wk": 9,
-      "opp": "GB"
+      "wk": 5,
+      "opp": "CHI"
      },
      {
-      "wk": 10,
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
       "opp": "@DET"
      },
      {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
       "wk": 12,
-      "opp": "@LAC"
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
      }
     ],
     "vals": [
+     6,
      4,
-     2,
+     7,
+     3,
      6,
      3,
-     3,
      5,
-     3
+     8,
+     7,
+     3,
+     4,
+     4
     ],
     "ladder": [
      {
       "line": 2,
-      "hit": 7,
-      "stars": 3.5
-     }
-    ],
-    "extra": [
+      "hit": 12,
+      "stars": 5.0
+     },
      {
       "line": 3,
-      "hit": 6
+      "hit": 12,
+      "stars": 4.5
      }
     ],
+    "extra": [],
     "next": {
      "line": 4,
-     "hit": 3
+     "hit": 9
     },
-    "gameday": -1.0,
+    "gameday": 0.0,
     "pros": [
-     "Cleared 2+ in all 7 games.",
-     "Averages 3.7 receptions a game (median 3).",
-     "Steady volume: 5.0 targets a game."
+     "Cleared 3+ in all 12 games.",
+     "Averages 5.0 receptions a game (median 4.5).",
+     "Steady volume: 7.5 targets a game.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
     ],
     "cons": [
-     "Starting QB out: Drake Maye (QB).",
-     "Closest call: 2 vs PIT in Week 2.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Swingy: anywhere from 2 to 6 this season."
+     "Closest call: 3 vs TB in Week 4."
+    ],
+    "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Jordan Love",
+    "pos": "QB",
+    "cat": "Passing",
+    "market": "Passing TDs",
+    "key": "passTD",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     3,
+     3,
+     1,
+     1,
+     3
+    ],
+    "ladder": [
+     {
+      "line": 1,
+      "hit": 12,
+      "stars": 4.5
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 2,
+     "hit": 9
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 1+ in all 12 games.",
+     "Averages 2.0 passing tds a game (median 2).",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Closest call: 1 vs DAL in Week 6."
+    ],
+    "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Jordan Love",
+    "pos": "QB",
+    "cat": "Passing",
+    "market": "Completions",
+    "key": "cmp",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     21,
+     16,
+     28,
+     22,
+     25,
+     23,
+     27,
+     30,
+     23,
+     17,
+     17,
+     19
+    ],
+    "ladder": [
+     {
+      "line": 12,
+      "hit": 12,
+      "stars": 5.0
+     },
+     {
+      "line": 15,
+      "hit": 12,
+      "stars": 4.5
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 18,
+     "hit": 9
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 15+ in all 12 games.",
+     "Averages 22.3 completions a game (median 22.5).",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Closest call: 16 vs NYJ in Week 2."
     ],
     "status": ""
    },
@@ -1725,6 +1119,10 @@
      {
       "wk": 12,
       "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
      }
     ],
     "vals": [
@@ -1738,37 +1136,307 @@
      6,
      5,
      0,
-     7
+     7,
+     8
     ],
     "ladder": [
      {
       "line": 4,
-      "hit": 10,
-      "stars": 3.5
+      "hit": 11,
+      "stars": 4.5
      }
     ],
     "extra": [],
     "next": {
      "line": 6,
-     "hit": 7
+     "hit": 8
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 4+ in 10 of 11 games.",
-     "Averages 6.6 rushing attempts a game (median 6)."
+     "Cleared 4+ in 11 of 12 games.",
+     "Averages 6.8 rushing attempts a game (median 6.5).",
+     "The Packers rank 29th of 32 against the run, allowing 133 rushing yards a game."
     ],
     "cons": [
      "Missed in Week 11 vs MIA (0).",
-     "The Patriots rank 14th of 32 against the run, allowing 109 rushing yards a game.",
-     "Swingy: anywhere from 0 to 14 this season.",
-     "Trending down: 3.5 a game over his last two, below his 6.6 average."
+     "Swingy: anywhere from 0 to 14 this season."
     ],
     "status": ""
    },
    {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "A.J. Brown",
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Savion Williams",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     4,
+     3,
+     1,
+     3,
+     2,
+     1,
+     1
+    ],
+    "ladder": [
+     {
+      "line": 1,
+      "hit": 7,
+      "stars": 4.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 2,
+     "hit": 4
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 1+ in all 7 games.",
+     "Averages 2.1 receptions a game (median 2).",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Closest call: 1 vs CAR in Week 8.",
+     "Swingy: anywhere from 1 to 4 this season.",
+     "Trending down: 1.0 a game over his last two, below his 2.1 average."
+    ],
+    "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Christian Watson",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     147,
+     41,
+     96,
+     47,
+     143,
+     64,
+     57,
+     113,
+     171,
+     37,
+     65,
+     103
+    ],
+    "ladder": [
+     {
+      "line": 40,
+      "hit": 11,
+      "stars": 4.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 50,
+     "hit": 9
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 40+ in 11 of 12 games.",
+     "Averages 90.3 receiving yards a game (median 80.5).",
+     "Steady volume: 7.5 targets a game.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 10 vs MIN (37).",
+     "Swingy: anywhere from 37 to 171 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Jordan Love",
+    "pos": "QB",
+    "cat": "Passing",
+    "market": "Passing yards",
+    "key": "passYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     387,
+     145,
+     312,
+     197,
+     367,
+     276,
+     274,
+     288,
+     372,
+     220,
+     198,
+     344
+    ],
+    "ladder": [
+     {
+      "line": 150,
+      "hit": 11,
+      "stars": 4.0
+     },
+     {
+      "line": 175,
+      "hit": 11,
+      "stars": 4.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 200,
+     "hit": 9
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 175+ in 11 of 12 games.",
+     "Averages 281.7 passing yards a game (median 282).",
+     "Cleared it in each of his last 10 games.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 2 vs NYJ (145)."
+    ],
+    "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "Khalil Shakir",
     "pos": "WR",
     "cat": "Receiving",
     "market": "Receptions",
@@ -1776,156 +1444,308 @@
     "games": [
      {
       "wk": 1,
-      "opp": "@SEA"
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
      },
      {
       "wk": 6,
-      "opp": "NYJ"
+      "opp": "@LV"
      },
      {
-      "wk": 7,
-      "opp": "@CHI"
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
      },
      {
       "wk": 10,
-      "opp": "@DET"
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
      }
     ],
     "vals": [
+     4,
      3,
+     1,
+     7,
      3,
+     4,
+     5,
+     4,
+     2,
+     5,
      3,
-     2
+     5
     ],
     "ladder": [
      {
       "line": 2,
-      "hit": 4,
-      "stars": 3.0
+      "hit": 11,
+      "stars": 3.5
      }
     ],
-    "extra": [],
+    "extra": [
+     {
+      "line": 3,
+      "hit": 10
+     }
+    ],
     "next": {
-     "line": 3,
-     "hit": 3
+     "line": 4,
+     "hit": 7
     },
-    "gameday": -1.0,
+    "gameday": 0.0,
     "pros": [
-     "Cleared 2+ in all 4 games.",
-     "Averages 2.8 receptions a game (median 3).",
-     "Steady volume: 6.5 targets a game."
+     "Cleared 2+ in 11 of 12 games.",
+     "Averages 3.8 receptions a game (median 4).",
+     "Cleared it in each of his last 9 games.",
+     "Steady volume: 5.6 targets a game."
     ],
     "cons": [
-     "Starting QB out: Drake Maye (QB).",
-     "Closest call: 2 vs DET in Week 10.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Small sample: 4 games."
+     "Missed in Week 3 vs LAC (1).",
+     "The Packers rank 6th of 32 against the pass, allowing 212 passing yards a game.",
+     "Swingy: anywhere from 1 to 7 this season."
     ],
     "status": ""
    },
    {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Hunter Henry",
-    "pos": "TE",
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "Khalil Shakir",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
+     }
+    ],
+    "vals": [
+     50,
+     38,
+     6,
+     82,
+     80,
+     34,
+     64,
+     58,
+     26,
+     101,
+     33,
+     90
+    ],
+    "ladder": [
+     {
+      "line": 25,
+      "hit": 11,
+      "stars": 3.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 30,
+      "hit": 10
+     }
+    ],
+    "next": {
+     "line": 40,
+     "hit": 7
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 25+ in 11 of 12 games.",
+     "Averages 55.2 receiving yards a game (median 54).",
+     "Cleared it in each of his last 9 games.",
+     "Steady volume: 5.6 targets a game."
+    ],
+    "cons": [
+     "Missed in Week 3 vs LAC (6).",
+     "The Packers rank 6th of 32 against the pass, allowing 212 passing yards a game.",
+     "Swingy: anywhere from 6 to 101 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Matthew Golden",
+    "pos": "WR",
     "cat": "Receiving",
     "market": "Receptions",
     "key": "rec",
     "games": [
      {
       "wk": 1,
-      "opp": "@SEA"
+      "opp": "@MIN"
      },
      {
       "wk": 2,
-      "opp": "PIT"
+      "opp": "@NYJ"
      },
      {
       "wk": 3,
-      "opp": "@JAX"
+      "opp": "ATL"
      },
      {
       "wk": 4,
-      "opp": "@BUF"
+      "opp": "@TB"
      },
      {
       "wk": 5,
-      "opp": "LV"
+      "opp": "CHI"
      },
      {
       "wk": 6,
-      "opp": "NYJ"
+      "opp": "DAL"
      },
      {
       "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 8,
-      "opp": "@MIA"
-     },
-     {
-      "wk": 9,
-      "opp": "GB"
-     },
-     {
-      "wk": 10,
       "opp": "@DET"
      },
      {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
       "wk": 12,
-      "opp": "@LAC"
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
      }
     ],
     "vals": [
-     3,
-     3,
-     1,
+     6,
+     4,
      5,
      3,
-     4,
+     6,
+     6,
+     6,
      7,
-     3,
-     3,
-     2,
-     5
+     10,
+     5,
+     1,
+     6
     ],
     "ladder": [
      {
-      "line": 2,
-      "hit": 10,
-      "stars": 3.0
+      "line": 3,
+      "hit": 11,
+      "stars": 3.5
      }
     ],
     "extra": [
      {
-      "line": 3,
-      "hit": 9
+      "line": 4,
+      "hit": 10
      }
     ],
     "next": {
-     "line": 4,
-     "hit": 4
+     "line": 5,
+     "hit": 9
     },
-    "gameday": -1.0,
+    "gameday": 0.0,
     "pros": [
-     "Cleared 2+ in 10 of 11 games.",
-     "Averages 3.5 receptions a game (median 3).",
-     "Cleared it in each of his last 8 games.",
-     "Steady volume: 4.1 targets a game."
+     "Cleared 3+ in 11 of 12 games.",
+     "Averages 5.4 receptions a game (median 6).",
+     "Steady volume: 9.6 targets a game.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
     ],
     "cons": [
-     "Starting QB out: Drake Maye (QB).",
-     "Missed in Week 3 vs JAX (1).",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Swingy: anywhere from 1 to 7 this season."
+     "Missed in Week 12 vs LA (1).",
+     "Swingy: anywhere from 1 to 10 this season.",
+     "Trending down: 3.5 a game over his last two, below his 5.4 average."
     ],
     "status": ""
    },
    {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Hunter Henry",
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Tucker Kraft",
     "pos": "TE",
     "cat": "Receiving",
     "market": "Receiving yards",
@@ -1933,183 +1753,91 @@
     "games": [
      {
       "wk": 1,
-      "opp": "@SEA"
+      "opp": "@MIN"
      },
      {
       "wk": 2,
-      "opp": "PIT"
+      "opp": "@NYJ"
      },
      {
       "wk": 3,
-      "opp": "@JAX"
+      "opp": "ATL"
      },
      {
       "wk": 4,
-      "opp": "@BUF"
+      "opp": "@TB"
      },
      {
       "wk": 5,
-      "opp": "LV"
+      "opp": "CHI"
      },
      {
       "wk": 6,
-      "opp": "NYJ"
+      "opp": "DAL"
      },
      {
       "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 8,
-      "opp": "@MIA"
-     },
-     {
-      "wk": 9,
-      "opp": "GB"
-     },
-     {
-      "wk": 10,
       "opp": "@DET"
      },
      {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
       "wk": 12,
-      "opp": "@LAC"
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
      }
     ],
     "vals": [
+     65,
+     15,
      26,
-     40,
-     5,
-     62,
-     44,
-     48,
-     71,
-     30,
-     35,
-     22,
-     38
-    ],
-    "ladder": [
-     {
-      "line": 20,
-      "hit": 10,
-      "stars": 3.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 25,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 30,
-     "hit": 8
-    },
-    "gameday": -1.0,
-    "pros": [
-     "Cleared 20+ in 10 of 11 games.",
-     "Averages 38.3 receiving yards a game (median 38).",
-     "Cleared it in each of his last 8 games.",
-     "Steady volume: 4.1 targets a game."
-    ],
-    "cons": [
-     "Starting QB out: Drake Maye (QB).",
-     "Missed in Week 3 vs JAX (5).",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Swingy: anywhere from 5 to 71 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Rhamondre Stevenson",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing yards",
-    "key": "rushYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 2,
-      "opp": "PIT"
-     },
-     {
-      "wk": 3,
-      "opp": "@JAX"
-     },
-     {
-      "wk": 4,
-      "opp": "@BUF"
-     },
-     {
-      "wk": 5,
-      "opp": "LV"
-     },
-     {
-      "wk": 6,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 8,
-      "opp": "@MIA"
-     },
-     {
-      "wk": 9,
-      "opp": "GB"
-     },
-     {
-      "wk": 10,
-      "opp": "@DET"
-     },
-     {
-      "wk": 12,
-      "opp": "@LAC"
-     }
-    ],
-    "vals": [
-     51,
-     43,
-     22,
-     47,
+     42,
      64,
-     36,
-     22,
-     82,
-     32,
-     4,
-     109
+     37,
+     48,
+     53,
+     1,
+     19,
+     24,
+     17
     ],
     "ladder": [
      {
-      "line": 20,
-      "hit": 10,
-      "stars": 3.0
+      "line": 15,
+      "hit": 11,
+      "stars": 3.5
      }
     ],
     "extra": [],
     "next": {
-     "line": 25,
+     "line": 20,
      "hit": 8
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 20+ in 10 of 11 games.",
-     "Averages 46.5 rushing yards a game (median 43).",
-     "Steady workload: 11.5 carries a game."
+     "Cleared 15+ in 11 of 12 games.",
+     "Averages 34.2 receiving yards a game (median 31.5).",
+     "Cleared it in each of his last 3 games.",
+     "Steady volume: 5.2 targets a game.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
     ],
     "cons": [
-     "Missed in Week 10 vs DET (4).",
-     "The Bills rank 5th of 32 against the run, allowing 92 rushing yards a game.",
-     "Swingy: anywhere from 4 to 109 this season."
+     "Missed in Week 9 vs NE (1).",
+     "Swingy: anywhere from 1 to 65 this season.",
+     "Trending down: 20.5 a game over his last two, below his 34.2 average."
     ],
     "status": ""
    },
@@ -2165,6 +1893,10 @@
      {
       "wk": 12,
       "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
      }
     ],
     "vals": [
@@ -2178,12 +1910,13 @@
      1,
      1,
      1,
+     1,
      1
     ],
     "ladder": [
      {
       "line": 1,
-      "hit": 10,
+      "hit": 11,
       "stars": 2.5
      }
     ],
@@ -2191,186 +1924,316 @@
     "next": null,
     "gameday": 0.0,
     "pros": [
-     "Cleared 1+ in 10 of 11 games.",
-     "11 touchdowns in 11 games.",
-     "Cleared it in each of his last 10 games."
+     "Cleared 1+ in 11 of 12 games.",
+     "12 touchdowns in 12 games.",
+     "Cleared it in each of his last 11 games."
     ],
     "cons": [
      "Missed in Week 1 vs HOU (0).",
-     "The Patriots rank 14th of 32 in points allowed, allowing 23 points a game."
+     "The Packers rank 14th of 32 in points allowed, allowing 22 points a game."
     ],
     "status": ""
    },
    {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "Eli Raridon",
-    "pos": "TE",
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "Josh Allen",
+    "pos": "QB",
+    "cat": "Passing",
+    "market": "Passing yards",
+    "key": "passYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
+     }
+    ],
+    "vals": [
+     334,
+     248,
+     204,
+     253,
+     210,
+     255,
+     289,
+     234,
+     196,
+     304,
+     81,
+     217
+    ],
+    "ladder": [
+     {
+      "line": 150,
+      "hit": 11,
+      "stars": 3.0
+     },
+     {
+      "line": 175,
+      "hit": 11,
+      "stars": 2.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 200,
+      "hit": 10
+     }
+    ],
+    "next": {
+     "line": 225,
+     "hit": 7
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 175+ in 11 of 12 games.",
+     "Averages 235.4 passing yards a game (median 241)."
+    ],
+    "cons": [
+     "Missed in Week 12 vs KC (81).",
+     "The Packers rank 6th of 32 against the pass, allowing 212 passing yards a game.",
+     "Swingy: anywhere from 81 to 334 this season.",
+     "Trending down: 149.0 a game over his last two, below his 235.4 average."
+    ],
+    "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "MarShawn Lloyd",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing yards",
+    "key": "rushYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     }
+    ],
+    "vals": [
+     37,
+     20,
+     11,
+     13,
+     31,
+     10,
+     20,
+     7,
+     13,
+     10
+    ],
+    "ladder": [
+     {
+      "line": 10,
+      "hit": 9,
+      "stars": 2.5
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 15,
+     "hit": 4
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 10+ in 9 of 10 games.",
+     "Averages 17.2 rushing yards a game (median 13)."
+    ],
+    "cons": [
+     "Missed in Week 8 vs CAR (7).",
+     "The Bills rank 8th of 32 against the run, allowing 96 rushing yards a game.",
+     "Swingy: anywhere from 7 to 37 this season.",
+     "Trending down: 11.5 a game over his last two, below his 17.2 average."
+    ],
+    "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "Keon Coleman",
+    "pos": "WR",
     "cat": "Receiving",
     "market": "Receptions",
     "key": "rec",
     "games": [
      {
       "wk": 1,
-      "opp": "@SEA"
+      "opp": "@HOU"
      },
      {
       "wk": 2,
-      "opp": "PIT"
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
      },
      {
       "wk": 4,
-      "opp": "@BUF"
+      "opp": "NE"
      },
      {
       "wk": 5,
-      "opp": "LV"
+      "opp": "@LA"
      },
      {
       "wk": 6,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 7,
-      "opp": "@CHI"
+      "opp": "@LV"
      },
      {
       "wk": 8,
-      "opp": "@MIA"
+      "opp": "BAL"
      },
      {
       "wk": 9,
-      "opp": "GB"
+      "opp": "@MIN"
      },
      {
       "wk": 10,
-      "opp": "@DET"
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
      },
      {
       "wk": 12,
-      "opp": "@LAC"
+      "opp": "KC"
      }
     ],
     "vals": [
      1,
+     6,
      1,
+     6,
      1,
-     5,
+     4,
      1,
      3,
      1,
-     3,
-     1,
-     3
+     2,
+     0
     ],
     "ladder": [
      {
       "line": 1,
       "hit": 10,
-      "stars": 2.0
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 2,
-     "hit": 4
-    },
-    "gameday": -1.0,
-    "pros": [
-     "Cleared 1+ in all 10 games.",
-     "Averages 2.0 receptions a game (median 1)."
-    ],
-    "cons": [
-     "Starting QB out: Drake Maye (QB).",
-     "Closest call: 1 vs SEA in Week 1.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "Swingy: anywhere from 1 to 5 this season.",
-     "The line sits close to his median (1), so there's little cushion."
-    ],
-    "status": ""
-   },
-   {
-    "team": "NE",
-    "nick": "Patriots",
-    "player": "A.J. Brown",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 6,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 7,
-      "opp": "@CHI"
-     },
-     {
-      "wk": 10,
-      "opp": "@DET"
-     }
-    ],
-    "vals": [
-     26,
-     27,
-     48,
-     27
-    ],
-    "ladder": [
-     {
-      "line": 15,
-      "hit": 4,
-      "stars": 3.5
-     },
-     {
-      "line": 20,
-      "hit": 4,
-      "stars": 3.0
-     },
-     {
-      "line": 25,
-      "hit": 4,
       "stars": 1.5
      }
     ],
     "extra": [],
     "next": {
-     "line": 30,
-     "hit": 1
+     "line": 2,
+     "hit": 5
     },
-    "gameday": -1.0,
+    "gameday": 0.0,
     "pros": [
-     "Cleared 25+ in all 4 games.",
-     "Averages 32.0 receiving yards a game (median 27).",
-     "Steady volume: 6.5 targets a game."
+     "Cleared 1+ in 10 of 11 games.",
+     "Averages 2.4 receptions a game (median 1)."
     ],
     "cons": [
-     "Starting QB out: Drake Maye (QB).",
-     "Closest call: 26 vs SEA in Week 1.",
-     "The Bills rank 15th of 32 against the pass, allowing 235 passing yards a game.",
-     "The line sits close to his median (27), so there's little cushion.",
-     "Small sample: 4 games."
+     "Missed in Week 12 vs KC (0).",
+     "The Packers rank 6th of 32 against the pass, allowing 212 passing yards a game.",
+     "Swingy: anywhere from 0 to 6 this season.",
+     "Trending down: 1.0 a game over his last two, below his 2.4 average.",
+     "The line sits close to his median (1), so there's little cushion."
     ],
     "status": ""
    }
   ],
   "weather": {
    "indoor": false,
-   "temp": 39,
-   "wind": 5,
-   "gust": 15,
+   "temp": 29,
+   "wind": 8,
+   "gust": 22,
    "rain": 0,
    "snow": 0,
-   "pop": 0
+   "pop": 1
   },
   "conditions": [
-   "Game-day forecast at kickoff: 39°F, wind 5 mph (gusts 15), 0% chance of precipitation. Nothing in it changes the ratings.",
-   "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
+   "Game-day forecast at kickoff: 29°F, wind 8 mph (gusts 22), 1% chance of precipitation. Nothing in it changes the ratings.",
+   "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
  },
@@ -2380,8 +2243,8 @@
    "#C60C30"
   ],
   "opp": [
-   "#002244",
-   "#C60C30"
+   "#203731",
+   "#FFB612"
   ]
  },
  "standings": {
@@ -2391,28 +2254,28 @@
     {
      "abbr": "BUF",
      "nick": "Bills",
-     "rec": "10-1",
+     "rec": "10-2",
      "gb": "—",
-     "div": "2-1",
-     "strk": "W7",
-     "pf": 326,
-     "pa": 218
+     "div": "2-2",
+     "strk": "L1",
+     "pf": 350,
+     "pa": 244
     },
     {
      "abbr": "NE",
      "nick": "Patriots",
-     "rec": "6-5",
-     "gb": "4",
-     "div": "3-0",
-     "strk": "W1",
-     "pf": 256,
-     "pa": 252
+     "rec": "7-5",
+     "gb": "3",
+     "div": "4-0",
+     "strk": "W2",
+     "pf": 282,
+     "pa": 276
     },
     {
      "abbr": "NYJ",
      "nick": "Jets",
      "rec": "4-8",
-     "gb": "6.5",
+     "gb": "6",
      "div": "1-3",
      "strk": "W2",
      "pf": 244,
@@ -2421,182 +2284,98 @@
     {
      "abbr": "MIA",
      "nick": "Dolphins",
-     "rec": "1-10",
+     "rec": "1-11",
      "gb": "9",
      "div": "1-3",
-     "strk": "L5",
-     "pf": 169,
-     "pa": 273
+     "strk": "L6",
+     "pf": 179,
+     "pa": 314
     }
    ]
   },
   "opp": {
-   "name": "AFC East",
+   "name": "NFC North",
    "rows": [
     {
-     "abbr": "BUF",
-     "nick": "Bills",
-     "rec": "10-1",
+     "abbr": "CHI",
+     "nick": "Bears",
+     "rec": "10-2",
      "gb": "—",
-     "div": "2-1",
+     "div": "1-2",
      "strk": "W7",
-     "pf": 326,
-     "pa": 218
+     "pf": 328,
+     "pa": 241
     },
     {
-     "abbr": "NE",
-     "nick": "Patriots",
-     "rec": "6-5",
-     "gb": "4",
-     "div": "3-0",
+     "abbr": "DET",
+     "nick": "Lions",
+     "rec": "9-3",
+     "gb": "1",
+     "div": "2-1",
      "strk": "W1",
-     "pf": 256,
-     "pa": 252
+     "pf": 343,
+     "pa": 271
     },
     {
-     "abbr": "NYJ",
-     "nick": "Jets",
-     "rec": "4-8",
-     "gb": "6.5",
-     "div": "1-3",
+     "abbr": "MIN",
+     "nick": "Vikings",
+     "rec": "9-3",
+     "gb": "1",
+     "div": "3-1",
      "strk": "W2",
      "pf": 244,
-     "pa": 290
+     "pa": 192
     },
     {
-     "abbr": "MIA",
-     "nick": "Dolphins",
-     "rec": "1-10",
-     "gb": "9",
+     "abbr": "GB",
+     "nick": "Packers",
+     "rec": "7-5",
+     "gb": "3",
      "div": "1-3",
-     "strk": "L5",
-     "pf": 169,
-     "pa": 273
+     "strk": "W1",
+     "pf": 272,
+     "pa": 267
     }
    ]
   },
-  "billsPlace": "1st in the AFC East, 4 games ahead",
-  "oppPlace": "2nd in the AFC East, 4 games back"
+  "billsPlace": "1st in the AFC East, 3 games ahead",
+  "oppPlace": "4th in the NFC North, 3 games back"
  },
  "lines": {
-  "gameId": "2026_13_BUF_NE",
-  "book": "consensus (nflverse)",
+  "gameId": "2026_14_BUF_GB",
+  "book": "DraftKings",
   "cur": {
-   "spread": -8.5,
-   "total": 44.5,
-   "ml": -462.0,
-   "oppMl": 358.0
+   "spread": -2.5,
+   "total": 49.5,
+   "ml": -151.0,
+   "oppMl": 128.0
   },
   "open": {
    "spread": 1.5,
-   "total": 48.5,
-   "ml": -105.0
+   "total": 49.5,
+   "ml": 100.0,
+   "oppMl": -120.0
   },
   "history": [
    {
     "t": null,
     "spread": 1.5,
-    "total": 48.5,
-    "ml": -105.0,
+    "total": 49.5,
+    "ml": 100.0,
     "open": true
    },
    {
-    "t": "2026-11-30T03:35Z",
-    "spread": -10.5,
-    "total": 44.5,
-    "ml": -610.0
-   },
-   {
-    "t": "2026-11-30T15:53Z",
-    "spread": -10.0,
-    "total": 43.5,
-    "ml": -571.0
-   },
-   {
-    "t": "2026-12-01T07:06Z",
-    "spread": -9.5,
-    "total": 42.5,
-    "ml": -480.0
-   },
-   {
-    "t": "2026-12-02T04:47Z",
-    "spread": -9.5,
-    "total": 42.5,
-    "ml": -492.0
-   },
-   {
-    "t": "2026-12-03T05:22Z",
-    "spread": -9.5,
-    "total": 42.5,
-    "ml": -516.0
-   },
-   {
-    "t": "2026-12-04T06:13Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -531.0
-   },
-   {
-    "t": "2026-12-04T15:09Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -529.0
-   },
-   {
-    "t": "2026-12-04T22:39Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -521.0
-   },
-   {
-    "t": "2026-12-05T04:33Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -536.0
-   },
-   {
-    "t": "2026-12-05T14:34Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -503.0
-   },
-   {
-    "t": "2026-12-05T22:24Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -510.0
-   },
-   {
-    "t": "2026-12-06T04:06Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -457.0
-   },
-   {
-    "t": "2026-12-06T13:46Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -459.0
-   },
-   {
-    "t": "2026-12-06T19:58Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -469.0
-   },
-   {
-    "t": "2026-12-06T20:46Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -460.0
-   },
-   {
-    "t": "2026-12-06T21:59Z",
-    "spread": -8.5,
-    "total": 44.5,
-    "ml": -462.0
+    "t": "2026-12-07T03:39Z",
+    "spread": -2.5,
+    "total": 49.5,
+    "ml": -151.0
    }
   ]
+ },
+ "primetime": {
+  "kind": "Primetime",
+  "title": "Sunday Night Football",
+  "sub": "NBC"
  },
  "playoffs": {
   "odds": {
@@ -2606,40 +2385,40 @@
     "loss": 100.0
    },
    "division": {
-    "now": 99.7,
-    "win": 100.0,
-    "loss": 98.3
+    "now": 98.8,
+    "win": 99.7,
+    "loss": 97.6
    },
    "seed1": {
-    "now": 85.4,
-    "win": 89.4,
-    "loss": 70.1
+    "now": 67.1,
+    "win": 76.2,
+    "loss": 54.6
    },
    "conf": {
-    "now": 39.5,
-    "win": 40.3,
-    "loss": 36.2
+    "now": 33.7,
+    "win": 35.1,
+    "loss": 31.8
    },
    "sb": {
-    "now": 22.3,
-    "win": 22.5,
-    "loss": 21.6
+    "now": 18.2,
+    "win": 18.9,
+    "loss": 17.3
    }
   },
-  "winProb": 79.0,
+  "winProb": 57.8,
   "sims": 10000,
   "asOf": "through the games of Dec. 6, 2026"
  },
  "significance": {
-  "win": "A win would make the Bills 11-1, tied for the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 5 games over the Patriots.",
-  "loss": "A loss would drop them to 10-2. They would still lead the AFC East by 3 games.",
+  "win": "A win would make the Bills 11-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 3.5 games over the Patriots.",
+  "loss": "A loss would drop them to 10-3. They would still lead the AFC East by 2.5 games.",
   "note": "Based on the standings right now; other games this week can still change it.",
   "now": {
-   "rec": "10-1",
+   "rec": "10-2",
    "seed": 1
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 89% of the time with a win and 70% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 76% of the time with a win and 55% with a loss."
  }
 }
