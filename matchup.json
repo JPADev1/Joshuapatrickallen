@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "gameId": "2026_14_BUF_GB",
  "week": 14,
  "label": "Week 14",
@@ -26,12 +26,98 @@
  },
  "injuries": {
   "week": 14,
-  "bills": [],
-  "opp": [],
+  "bills": [
+   {
+    "name": "Dion Dawkins",
+    "pos": "T",
+    "injury": "Not injury related - personal matter",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Greg Rousseau",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "DNP",
+    "game": false
+   }
+  ],
+  "opp": [
+   {
+    "name": "Aaron Banks",
+    "pos": "G",
+    "injury": "Elbow",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Lukas Van Ness",
+    "pos": "LB",
+    "injury": "Toe",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Skyy Moore",
+    "pos": "WR",
+    "injury": "Rib",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Christian Watson",
+    "pos": "WR",
+    "injury": "Rib",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Collin Oliver",
+    "pos": "LB",
+    "injury": "Calf",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Jacob Monk",
+    "pos": "C",
+    "injury": "Quadricep",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Jonathan Ford",
+    "pos": "DT",
+    "injury": "Calf",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Josh Jacobs",
+    "pos": "RB",
+    "injury": "Finger",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Matthew Golden",
+    "pos": "WR",
+    "injury": "Ankle",
+    "status": "Limited",
+    "game": false
+   },
+   {
+    "name": "Micah Parsons",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "Limited",
+    "game": false
+   }
+  ],
   "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
-  "hash": "6146ae8aa29f",
-  "changed": "Sun. Dec. 6, 10:40 p.m. ET",
-  "changedIso": "2026-12-06T22:40-05:00"
+  "hash": "1dbe546c2c81",
+  "changed": "Thu. Dec. 10, 7:27 p.m. ET",
+  "changedIso": "2026-12-10T19:27-05:00"
  },
  "allenVs": {
   "wins": 1,
@@ -179,7 +265,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 10, 2026",
+  "asOf": "Dec. 11, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -393,7 +479,7 @@
   }
  ],
  "watch": {
-  "asOf": "Dec. 10, 2026",
+  "asOf": "Dec. 11, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -558,7 +644,7 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 10, 2026",
+  "asOf": "Dec. 11, 2026",
   "items": [
    {
     "team": "BUF",
@@ -768,107 +854,6 @@
     ],
     "cons": [
      "Closest call: 12 vs NE in Week 4."
-    ],
-    "status": ""
-   },
-   {
-    "team": "GB",
-    "nick": "Packers",
-    "player": "Christian Watson",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 2,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 3,
-      "opp": "ATL"
-     },
-     {
-      "wk": 4,
-      "opp": "@TB"
-     },
-     {
-      "wk": 5,
-      "opp": "CHI"
-     },
-     {
-      "wk": 6,
-      "opp": "DAL"
-     },
-     {
-      "wk": 7,
-      "opp": "@DET"
-     },
-     {
-      "wk": 8,
-      "opp": "CAR"
-     },
-     {
-      "wk": 9,
-      "opp": "@NE"
-     },
-     {
-      "wk": 10,
-      "opp": "MIN"
-     },
-     {
-      "wk": 12,
-      "opp": "@LA"
-     },
-     {
-      "wk": 13,
-      "opp": "@NO"
-     }
-    ],
-    "vals": [
-     6,
-     4,
-     7,
-     3,
-     6,
-     3,
-     5,
-     8,
-     7,
-     3,
-     4,
-     4
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 12,
-      "stars": 5.0
-     },
-     {
-      "line": 3,
-      "hit": 12,
-      "stars": 4.5
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 4,
-     "hit": 9
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 3+ in all 12 games.",
-     "Averages 5.0 receptions a game (median 4.5).",
-     "Steady volume: 7.5 targets a game.",
-     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
-    ],
-    "cons": [
-     "Closest call: 3 vs TB in Week 4."
     ],
     "status": ""
    },
@@ -1166,6 +1151,108 @@
    {
     "team": "GB",
     "nick": "Packers",
+    "player": "Christian Watson",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     6,
+     4,
+     7,
+     3,
+     6,
+     3,
+     5,
+     8,
+     7,
+     3,
+     4,
+     4
+    ],
+    "ladder": [
+     {
+      "line": 2,
+      "hit": 12,
+      "stars": 4.5
+     },
+     {
+      "line": 3,
+      "hit": 12,
+      "stars": 4.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 4,
+     "hit": 9
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 3+ in all 12 games.",
+     "Averages 5.0 receptions a game (median 4.5).",
+     "Steady volume: 7.5 targets a game.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Closest call: 3 vs TB in Week 4.",
+     "On this week's injury report: Limited."
+    ],
+    "status": "Limited"
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
     "player": "Savion Williams",
     "pos": "WR",
     "cat": "Receiving",
@@ -1232,103 +1319,6 @@
      "Closest call: 1 vs CAR in Week 8.",
      "Swingy: anywhere from 1 to 4 this season.",
      "Trending down: 1.0 a game over his last two, below his 2.1 average."
-    ],
-    "status": ""
-   },
-   {
-    "team": "GB",
-    "nick": "Packers",
-    "player": "Christian Watson",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 2,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 3,
-      "opp": "ATL"
-     },
-     {
-      "wk": 4,
-      "opp": "@TB"
-     },
-     {
-      "wk": 5,
-      "opp": "CHI"
-     },
-     {
-      "wk": 6,
-      "opp": "DAL"
-     },
-     {
-      "wk": 7,
-      "opp": "@DET"
-     },
-     {
-      "wk": 8,
-      "opp": "CAR"
-     },
-     {
-      "wk": 9,
-      "opp": "@NE"
-     },
-     {
-      "wk": 10,
-      "opp": "MIN"
-     },
-     {
-      "wk": 12,
-      "opp": "@LA"
-     },
-     {
-      "wk": 13,
-      "opp": "@NO"
-     }
-    ],
-    "vals": [
-     147,
-     41,
-     96,
-     47,
-     143,
-     64,
-     57,
-     113,
-     171,
-     37,
-     65,
-     103
-    ],
-    "ladder": [
-     {
-      "line": 40,
-      "hit": 11,
-      "stars": 4.0
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 50,
-     "hit": 9
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 40+ in 11 of 12 games.",
-     "Averages 90.3 receiving yards a game (median 80.5).",
-     "Steady volume: 7.5 targets a game.",
-     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 10 vs MIN (37).",
-     "Swingy: anywhere from 37 to 171 this season."
     ],
     "status": ""
    },
@@ -1642,11 +1632,11 @@
    {
     "team": "GB",
     "nick": "Packers",
-    "player": "Matthew Golden",
+    "player": "Christian Watson",
     "pos": "WR",
     "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
+    "market": "Receiving yards",
+    "key": "recYds",
     "games": [
      {
       "wk": 1,
@@ -1698,49 +1688,44 @@
      }
     ],
     "vals": [
-     6,
-     4,
-     5,
-     3,
-     6,
-     6,
-     6,
-     7,
-     10,
-     5,
-     1,
-     6
+     147,
+     41,
+     96,
+     47,
+     143,
+     64,
+     57,
+     113,
+     171,
+     37,
+     65,
+     103
     ],
     "ladder": [
      {
-      "line": 3,
+      "line": 40,
       "hit": 11,
       "stars": 3.5
      }
     ],
-    "extra": [
-     {
-      "line": 4,
-      "hit": 10
-     }
-    ],
+    "extra": [],
     "next": {
-     "line": 5,
+     "line": 50,
      "hit": 9
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 3+ in 11 of 12 games.",
-     "Averages 5.4 receptions a game (median 6).",
-     "Steady volume: 9.6 targets a game.",
+     "Cleared 40+ in 11 of 12 games.",
+     "Averages 90.3 receiving yards a game (median 80.5).",
+     "Steady volume: 7.5 targets a game.",
      "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
     ],
     "cons": [
-     "Missed in Week 12 vs LA (1).",
-     "Swingy: anywhere from 1 to 10 this season.",
-     "Trending down: 3.5 a game over his last two, below his 5.4 average."
+     "Missed in Week 10 vs MIN (37).",
+     "Swingy: anywhere from 37 to 171 this season.",
+     "On this week's injury report: Limited."
     ],
-    "status": ""
+    "status": "Limited"
    },
    {
     "team": "GB",
@@ -1840,6 +1825,110 @@
      "Trending down: 20.5 a game over his last two, below his 34.2 average."
     ],
     "status": ""
+   },
+   {
+    "team": "GB",
+    "nick": "Packers",
+    "player": "Matthew Golden",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 2,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 3,
+      "opp": "ATL"
+     },
+     {
+      "wk": 4,
+      "opp": "@TB"
+     },
+     {
+      "wk": 5,
+      "opp": "CHI"
+     },
+     {
+      "wk": 6,
+      "opp": "DAL"
+     },
+     {
+      "wk": 7,
+      "opp": "@DET"
+     },
+     {
+      "wk": 8,
+      "opp": "CAR"
+     },
+     {
+      "wk": 9,
+      "opp": "@NE"
+     },
+     {
+      "wk": 10,
+      "opp": "MIN"
+     },
+     {
+      "wk": 12,
+      "opp": "@LA"
+     },
+     {
+      "wk": 13,
+      "opp": "@NO"
+     }
+    ],
+    "vals": [
+     6,
+     4,
+     5,
+     3,
+     6,
+     6,
+     6,
+     7,
+     10,
+     5,
+     1,
+     6
+    ],
+    "ladder": [
+     {
+      "line": 3,
+      "hit": 11,
+      "stars": 3.0
+     }
+    ],
+    "extra": [
+     {
+      "line": 4,
+      "hit": 10
+     }
+    ],
+    "next": {
+     "line": 5,
+     "hit": 9
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 3+ in 11 of 12 games.",
+     "Averages 5.4 receptions a game (median 6).",
+     "Steady volume: 9.6 targets a game.",
+     "The Bills rank 17th of 32 against the pass, allowing 237 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 12 vs LA (1).",
+     "Swingy: anywhere from 1 to 10 this season.",
+     "On this week's injury report: Limited.",
+     "Trending down: 3.5 a game over his last two, below his 5.4 average."
+    ],
+    "status": "Limited"
    },
    {
     "team": "GB",
@@ -2225,14 +2314,14 @@
   "weather": {
    "indoor": false,
    "temp": 28,
-   "wind": 7,
+   "wind": 6,
    "gust": 17,
    "rain": 0,
    "snow": 0,
-   "pop": 2
+   "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 28°F, wind 7 mph (gusts 17), 2% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 28°F, wind 6 mph (gusts 17), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2346,9 +2435,9 @@
   "book": "DraftKings",
   "cur": {
    "spread": -2.5,
-   "total": 49.5,
-   "ml": -143.0,
-   "oppMl": 121.0
+   "total": 50.5,
+   "ml": -146.0,
+   "oppMl": 124.0
   },
   "open": {
    "spread": 1.5,
@@ -2405,6 +2494,12 @@
     "spread": -2.5,
     "total": 49.5,
     "ml": -143.0
+   },
+   {
+    "t": "2026-12-11T00:27Z",
+    "spread": -2.5,
+    "total": 50.5,
+    "ml": -146.0
    }
   ]
  },
@@ -2421,27 +2516,27 @@
     "loss": 100.0
    },
    "division": {
-    "now": 98.9,
+    "now": 99.0,
     "win": 99.7,
     "loss": 97.9
    },
    "seed1": {
-    "now": 65.3,
+    "now": 65.5,
     "win": 75.3,
-    "loss": 52.0
+    "loss": 52.2
    },
    "conf": {
-    "now": 33.3,
-    "win": 35.3,
-    "loss": 30.7
+    "now": 32.9,
+    "win": 34.5,
+    "loss": 30.8
    },
    "sb": {
     "now": 17.6,
-    "win": 18.7,
-    "loss": 16.3
+    "win": 18.6,
+    "loss": 16.4
    }
   },
-  "winProb": 56.5,
+  "winProb": 57.1,
   "sims": 10000,
   "asOf": "through the games of Dec. 7, 2026"
  },
