@@ -561,14 +561,14 @@ body.hailee #livebar-gameday{display:none}
 .ptw.snowy .snowfx.b{z-index:0}.ptw.snowy .snowfx.f{z-index:5}
 .ptw.snowy .pt{z-index:1;box-shadow:inset 0 0 0 1px #6f7c8c,inset 0 0 18px rgba(190,215,245,.18),0 10px 24px rgba(0,0,0,.55)}
 .ptw.snowy .pt .ptk,.ptw.snowy .pt b,.ptw.snowy .pt .ptn{position:relative;z-index:2}
-.pt .frostfx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.ptw.snowy .frostfx{position:absolute;z-index:2;pointer-events:none}
 .pt .frosthaze{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 5s ease-out;
   background:radial-gradient(60% 75% at 0 100%,rgba(222,236,255,.30),transparent 70%),radial-gradient(60% 75% at 100% 100%,rgba(222,236,255,.30),transparent 70%),
     radial-gradient(40% 55% at 0 0,rgba(222,236,255,.22),transparent 70%),radial-gradient(40% 55% at 100% 0,rgba(222,236,255,.22),transparent 70%),
     linear-gradient(0deg,rgba(222,236,255,.16),transparent 40%)}
 .pt.frosty .frosthaze{opacity:1}
-.ptw.snowy .lamps{z-index:3}
-.ptcap{position:absolute;left:-4px;right:-4px;top:40px;height:10px;z-index:2;pointer-events:none;filter:drop-shadow(0 2px 1.5px rgba(0,0,0,.35))}
+.ptw.snowy .lamps{z-index:4}
+.ptcap{position:absolute;left:-4px;right:-4px;top:40px;height:10px;z-index:3;pointer-events:none;filter:drop-shadow(0 2px 1.5px rgba(0,0,0,.35))}
 .ptcap svg{display:block;width:100%;height:100%}
 .ptw.snowy .lamps .rail::before{content:"";position:absolute;left:-1px;right:-1px;top:-4px;height:5px;border-radius:4px 4px 1px 1px;
   background:linear-gradient(180deg,#fff,#dfe8f2);box-shadow:0 1px 1px rgba(0,0,0,.3)}

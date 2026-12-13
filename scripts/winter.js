@@ -15,12 +15,13 @@
     hz.className = 'frosthaze'; hz.setAttribute('aria-hidden', 'true');
     cap.className = 'ptcap'; cap.setAttribute('aria-hidden', 'true');
     P.insertBefore(back, P.firstChild); P.appendChild(front); P.appendChild(cap);
-    sign.insertBefore(hz, sign.querySelector('.ptk')); sign.insertBefore(frost, sign.querySelector('.ptk'));
+    sign.insertBefore(hz, sign.querySelector('.ptk')); P.insertBefore(frost, cap);
     cap.innerHTML = capSVG();
     Array.prototype.forEach.call(P.querySelectorAll('.lamp'), function(l){ // snow on top of each lamp shade and mount
       l.insertAdjacentHTML('beforeend', '<path d="M20.5 34 C22.5 30.6 27 29.8 32 30 C37 29.8 41.5 30.6 43.5 34 L45.5 36.6 C40 35 24 35 18.5 36.6 Z" fill="#f3f7fb"/>'
         + '<path d="M21 34.2 C26 33.2 38 33.2 43 34.2" stroke="#c4d2e2" stroke-width=".8" fill="none"/><path d="M25.5 1.5 C28 -.6 36 -.6 38.5 1.5 Z" fill="#f3f7fb"/>'); });
-    requestAnimationFrame(function(){ sign.classList.add('frosty'); growFrost(frost); if(!still) snow(P, back, front); });
+    requestAnimationFrame(function(){ sign.classList.add('frosty'); growFrost(frost, sign); if(!still) snow(P, back, front);
+      var w0 = sign.offsetWidth; window.addEventListener('resize', function(){ if(sign.offsetWidth !== w0){ w0 = sign.offsetWidth; growFrost(frost, sign, true); } }); });
   };
 
   function mk(cls){ var c = document.createElement('canvas'); c.className = cls; c.setAttribute('aria-hidden', 'true'); return c; }
@@ -72,8 +73,15 @@
 
   // Frost: ice crystals branching in from the edges (thickest in the corners and along the bottom),
   // drawn a little at a time so it looks like it's forming; a soft frosty haze (CSS) fades in with it.
-  function growFrost(cv){
-    var S = fit(cv), c = S.x, W = S.w, H = S.h, segs = [], T = 5200;
+  // The canvas covers the sign plus a PAD-wide margin, so a few crystals can reach slightly past the frame.
+  function growFrost(cv, sign, now){
+    var PAD = 12, gen = cv.gen = (cv.gen || 0) + 1;
+    function place(){ cv.style.left = (sign.offsetLeft - PAD) + 'px'; cv.style.top = (sign.offsetTop - PAD) + 'px';
+      cv.style.width = (sign.offsetWidth + 2 * PAD) + 'px'; cv.style.height = (sign.offsetHeight + 2 * PAD) + 'px'; }
+    place();
+    var S = fit(cv), c = S.x, W = S.w - 2 * PAD, H = S.h - 2 * PAD, segs = [], T = 5200;
+    c.translate(PAD, PAD);
+    c.beginPath(); c.rect(-5, -5, W + 10, H + 10); c.clip(); // crystals reach at most ~5px past the frame
     // a frost fern: a nearly straight stem with short needles off alternating sides at about 60 degrees
     function branch(x, y, ang, len, depth, t0, w){
       var step = 2.2, n = Math.max(2, Math.round(len / step)), px = x, py = y, t = t0, a = ang, side = Math.random() < .5 ? -1 : 1;
@@ -102,7 +110,11 @@
       if(Math.random() > .07 + near * .93) continue;
       var len = (H * (.08 + .6 * Math.pow(near, 1.5))) * bottom * rnd(.55, 1.1);
       var lean = x < W / 2 ? 1 : -1; if(y > 0 && y < H) lean = y < H / 2 ? 1 : -1;
-      branch(x, y, inward + lean * near * rnd(.1, .6) + rnd(-.5, .5), len, 0, rnd(0, 1400) + (1 - near) * 900, rnd(1.1, 1.7));
+      var start = rnd(0, 1400) + (1 - near) * 900, out = near > .3 && Math.random() < .28 ? rnd(1.5, 5) : 0;
+      // some stems start just outside the frame and grow in across it
+      branch(x - Math.cos(inward) * out, y - Math.sin(inward) * out, inward + lean * near * rnd(.1, .6) + rnd(-.5, .5), len + out, 0, start, rnd(1.1, 1.7));
+      // and near the corners, a few short needles poke outward past the edge
+      if(near > .3 && Math.random() < .16) branch(x, y, inward + Math.PI + rnd(-.6, .6), rnd(4, 9), 1, start + rnd(300, 900), rnd(.7, 1));
     }
     var tEnd = segs.reduce(function(m, s){ return Math.max(m, s[4]); }, 1), k = T / tEnd;
     segs.forEach(function(s){ s[4] *= k; });
@@ -114,7 +126,7 @@
         c.strokeStyle = 'rgba(238,246,255,' + (s[6] ? .62 : .82) + ')'; c.lineWidth = s[5];
         c.beginPath(); c.moveTo(s[0], s[1]); c.lineTo(s[2], s[3]); c.stroke(); }
     }
-    if(still){ frame(T); return; }
-    var t0 = 0; (function tick(now){ if(!t0) t0 = now; var t = now - t0; frame(t); if(done < segs.length) requestAnimationFrame(tick); })(performance.now());
+    if(still || now){ frame(T); return; }
+    var t0 = performance.now(); (function tick(){ var t = performance.now() - t0; if(gen !== cv.gen) return; frame(t); if(done < segs.length) requestAnimationFrame(tick); })();
   }
 })();
