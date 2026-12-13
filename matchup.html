@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Josh Allen Stats &amp; Records Tracker">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/site.css?v=48">
+<link rel="stylesheet" href="css/site.css?v=49">
 </head>
 <body>
 <header class="hero slim"><div class="wrap">
@@ -83,6 +83,7 @@
 <script src="scripts/live.js?v=17"></script>
 <script src="scripts/shutup.js?v=3"></script>
 <script src="scripts/holiday.js?v=1"></script>
+<script src="scripts/winter.js?v=1"></script>
 <script>
 function fmt(n){return n.toLocaleString('en-US');}
 function td(v){return '<td>'+v+'</td>';}
@@ -114,7 +115,8 @@ Promise.all([load('matchup.json'),load('allen-2026.json')]).then(function(res){
       +'<div class="lamps" aria-hidden="true"><span class="rail"></span>'+[0,1,2].map(lamp).join('')+'</div>'
       +(tg?'<img class="tggar f" src="/images/garland-front.webp" alt="" width="1040" height="160">':'')
       +'<div class="pt'+(tg?' tg':'')+'"><span class="ptb" aria-hidden="true"><i></i><i></i><i></i></span><span class="ptk">'+ptk+'</span><b>'+esc(ptt)+'</b>'+(m.primetime.sub||m.tv?'<span class="ptn">'+esc(m.primetime.sub||m.tv)+' &middot; '+esc(m.time)+'</span>':'')
-      +(tg?'<img class="tgtable" src="/images/thanksgiving-table.webp" alt="" width="1040" height="313" decoding="async">':'')+'</div>';}
+      +(tg?'<img class="tgtable" src="/images/thanksgiving-table.webp" alt="" width="1040" height="313" decoding="async">':'')+'</div>';
+    if(window.ptWinter) ptWinter(P,m);}
   stakes(m); lines(m); playoffs(m);
   document.getElementById('when').textContent=[m.date,m.time,m.venue,m.tv].filter(Boolean).join(' · ');
   var T=m.teamStats, L=m.home?m.opp:m.bills, R=m.home?m.bills:m.opp, lk=m.home?'opp':'bills', rk=m.home?'bills':'opp';
