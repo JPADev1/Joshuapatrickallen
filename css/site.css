@@ -562,7 +562,7 @@ body.hailee #livebar-gameday{display:none}
 .ptw.snowy .pt{z-index:1;box-shadow:inset 0 0 0 1px #6f7c8c,inset 0 0 18px rgba(190,215,245,.18),0 10px 24px rgba(0,0,0,.55)}
 .ptw.snowy .pt .ptk,.ptw.snowy .pt b,.ptw.snowy .pt .ptn{position:relative;z-index:2}
 .ptw.snowy .frostfx{position:absolute;z-index:2;pointer-events:none}
-.pt .frosthaze{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 5s ease-out;
+.pt .frosthaze{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 24s ease-in;
   background:radial-gradient(60% 75% at 0 100%,rgba(222,236,255,.30),transparent 70%),radial-gradient(60% 75% at 100% 100%,rgba(222,236,255,.30),transparent 70%),
     radial-gradient(40% 55% at 0 0,rgba(222,236,255,.22),transparent 70%),radial-gradient(40% 55% at 100% 0,rgba(222,236,255,.22),transparent 70%),
     linear-gradient(0deg,rgba(222,236,255,.16),transparent 40%)}

@@ -71,62 +71,70 @@
     window.addEventListener('resize', function(){ size(); });
   }
 
-  // Frost: ice crystals branching in from the edges (thickest in the corners and along the bottom),
-  // drawn a little at a time so it looks like it's forming; a soft frosty haze (CSS) fades in with it.
-  // The canvas covers the sign plus a PAD-wide margin, so a few crystals can reach slightly past the frame.
+  // Frost: ice-crystal ferns that start in the corners and creep slowly along every edge (across the top and bottom
+  // over about half a minute), with a frosted, grainy haze building up between the crystals as they form.
+  // Two canvases cover the sign plus a PAD-wide margin: the haze (clipped to the sign) under the crystals
+  // (which may reach ~5px past the frame).
   function growFrost(cv, sign, now){
-    var PAD = 12, gen = cv.gen = (cv.gen || 0) + 1;
-    function place(){ cv.style.left = (sign.offsetLeft - PAD) + 'px'; cv.style.top = (sign.offsetTop - PAD) + 'px';
-      cv.style.width = (sign.offsetWidth + 2 * PAD) + 'px'; cv.style.height = (sign.offsetHeight + 2 * PAD) + 'px'; }
-    place();
-    var S = fit(cv), c = S.x, W = S.w - 2 * PAD, H = S.h - 2 * PAD, segs = [], T = 5200;
-    c.translate(PAD, PAD);
-    c.beginPath(); c.rect(-5, -5, W + 10, H + 10); c.clip(); // crystals reach at most ~5px past the frame
+    var PAD = 12, gen = cv.gen = (cv.gen || 0) + 1, fc = cv.fillCv;
+    if(!fc){ fc = cv.fillCv = mk('frostfx'); cv.parentNode.insertBefore(fc, cv); }
+    function place(el){ el.style.left = (sign.offsetLeft - PAD) + 'px'; el.style.top = (sign.offsetTop - PAD) + 'px';
+      el.style.width = (sign.offsetWidth + 2 * PAD) + 'px'; el.style.height = (sign.offsetHeight + 2 * PAD) + 'px'; }
+    place(cv); place(fc);
+    var S = fit(cv), c = S.x, F = fit(fc).x, W = S.w - 2 * PAD, H = S.h - 2 * PAD, segs = [];
+    c.translate(PAD, PAD); c.beginPath(); c.rect(-5, -5, W + 10, H + 10); c.clip(); // crystals reach at most ~5px past the frame
+    F.translate(PAD, PAD); F.beginPath(); F.rect(0, 0, W, H); F.clip();             // the frosted haze stays on the sign
     // a frost fern: a nearly straight stem with short needles off alternating sides at about 60 degrees
     function branch(x, y, ang, len, depth, t0, w){
-      var step = 2.2, n = Math.max(2, Math.round(len / step)), px = x, py = y, t = t0, a = ang, side = Math.random() < .5 ? -1 : 1;
+      var step = 2.2, n = Math.max(2, Math.round(len / step)), px = x, py = y, t = t0, a = ang, side = Math.random() < .5 ? -1 : 1,
+        dur = depth ? 700 + len * 45 : 2400 + len * 60; // how long this stem or needle takes to grow
       for(var i = 1; i <= n; i++){
         a += rnd(-.045, .045);
         var nx = px + Math.cos(a) * step, ny = py + Math.sin(a) * step;
-        t += step / len * (380 + depth * 140);
+        t += step / len * dur;
         segs.push([px, py, nx, ny, t, Math.max(.4, w * (1 - i / n * .6)), depth]);
-        if(depth < 2 && i > 1 && i < n - 1 && i % 2 === 0 && Math.random() < (depth ? .55 : .85)){
+        if(depth < 2 && i > 1 && i < n && (n < 8 || i % 2 === 0) && Math.random() < (depth ? .55 : .9)){
           var rest = (n - i) * step, nl = Math.min(rest * rnd(.3, .5), depth ? 5 : 16) + rnd(1, 3);
           branch(nx, ny, a + side * rnd(.95, 1.12), nl, depth + 1, t, w * .6); side = -side; }
         px = nx; py = ny;
       }
     }
-    var corners = [[0, 0, .25], [W, 0, .25], [0, H, .5], [W, H, .5]];
-    // seeds along the perimeter, weighted toward the corners
-    var per = 2 * (W + H), seeds = Math.round(per / 5), i;
+    var corners = [[0, 0], [W, 0], [0, H], [W, H]], SPREAD = 24000;
+    var per = 2 * (W + H), seeds = Math.round(per / 4.5), i;
     for(i = 0; i < seeds; i++){
-      var s = Math.random() * per, x, y, inward;
-      if(s < W){ x = s; y = 0; inward = Math.PI / 2; }
-      else if(s < W + H){ x = W; y = s - W; inward = Math.PI; }
-      else if(s < 2 * W + H){ x = s - W - H; y = H; inward = -Math.PI / 2; }
-      else { x = 0; y = s - 2 * W - H; inward = 0; }
+      var s = Math.random() * per, x, y, inward, edge;
+      if(s < W){ x = s; y = 0; inward = Math.PI / 2; edge = 'top'; }
+      else if(s < W + H){ x = W; y = s - W; inward = Math.PI; edge = 'side'; }
+      else if(s < 2 * W + H){ x = s - W - H; y = H; inward = -Math.PI / 2; edge = 'bot'; }
+      else { x = 0; y = s - 2 * W - H; inward = 0; edge = 'side'; }
       var dc = Math.min.apply(null, corners.map(function(k){ return Math.hypot(k[0] - x, k[1] - y); })) / Math.min(W, H);
-      var near = Math.max(0, 1 - dc * 1.1), bottom = y >= H - 1 ? 1.35 : 1;
-      if(Math.random() > .07 + near * .93) continue;
-      var len = (H * (.08 + .6 * Math.pow(near, 1.5))) * bottom * rnd(.55, 1.1);
-      var lean = x < W / 2 ? 1 : -1; if(y > 0 && y < H) lean = y < H / 2 ? 1 : -1;
-      var start = rnd(0, 1400) + (1 - near) * 900, out = near > .3 && Math.random() < .28 ? rnd(1.5, 5) : 0;
+      var near = Math.max(0, 1 - dc * 1.1), nb = Math.pow(near, 1.5);
+      if(Math.random() > (edge === 'side' ? .35 + .65 * near : .5 + .5 * near)) continue;
+      var len = H * (edge === 'top' ? .17 + .5 * nb : edge === 'bot' ? .17 + .6 * nb : .14 + .55 * nb) * rnd(.6, 1.1);
+      // when it starts: the farther along the edge from a corner, the later, so the frost creeps toward the middle
+      var along = edge === 'side' ? Math.min(y, H - y) / (H / 2) * 5000 : Math.min(x, W - x) / (W / 2) * SPREAD;
+      var start = 300 + along * rnd(.85, 1.15) + rnd(0, 1800) + (Math.random() < .35 ? rnd(2000, 9000) : 0);
+      var lean = x < W / 2 ? 1 : -1; if(edge === 'side') lean = y < H / 2 ? 1 : -1;
+      var out = near > .3 && Math.random() < .28 ? rnd(1.5, 5) : 0;
       // some stems start just outside the frame and grow in across it
-      branch(x - Math.cos(inward) * out, y - Math.sin(inward) * out, inward + lean * near * rnd(.1, .6) + rnd(-.5, .5), len + out, 0, start, rnd(1.1, 1.7));
+      branch(x - Math.cos(inward) * out, y - Math.sin(inward) * out, inward + lean * near * rnd(.1, .6) + rnd(-1, 1) * (1 - near * .5), len + out, 0, start, rnd(1.1, 1.7));
       // and near the corners, a few short needles poke outward past the edge
-      if(near > .3 && Math.random() < .16) branch(x, y, inward + Math.PI + rnd(-.6, .6), rnd(4, 9), 1, start + rnd(300, 900), rnd(.7, 1));
+      if(near > .3 && Math.random() < .16) branch(x, y, inward + Math.PI + rnd(-.6, .6), rnd(4, 9), 1, start + rnd(600, 2000), rnd(.7, 1));
     }
-    var tEnd = segs.reduce(function(m, s){ return Math.max(m, s[4]); }, 1), k = T / tEnd;
-    segs.forEach(function(s){ s[4] *= k; });
     segs.sort(function(a, b){ return a[4] - b[4]; });
     var done = 0;
-    function frame(t){ // draws only the crystal segments that have formed since the last frame
-      c.lineCap = 'round'; c.shadowColor = 'rgba(200,225,255,.9)'; c.shadowBlur = 3;
-      for(; done < segs.length && segs[done][4] <= t; done++){ var s = segs[done];
-        c.strokeStyle = 'rgba(238,246,255,' + (s[6] ? .62 : .82) + ')'; c.lineWidth = s[5];
+    function frame(t){ // draws only what has formed since the last frame
+      F.lineCap = c.lineCap = 'round'; c.shadowColor = 'rgba(200,225,255,.9)'; c.shadowBlur = 3;
+      for(; done < segs.length && segs[done][4] <= t; done++){ var s = segs[done], d = s[6];
+        // frosted haze: a wide, faint smear along the crystal that builds up where crystals crowd together, plus ice grain
+        F.strokeStyle = 'rgba(224,237,255,.05)'; F.lineWidth = d ? (d > 1 ? 6 : 9) : 16;
+        F.beginPath(); F.moveTo(s[0], s[1]); F.lineTo(s[2], s[3]); F.stroke();
+        for(var g = Math.random() < .5 ? 2 : 1; g--;){ F.fillStyle = 'rgba(236,245,255,' + rnd(.1, .35).toFixed(2) + ')';
+          F.beginPath(); F.arc(s[2] + rnd(-8, 8), s[3] + rnd(-8, 8), rnd(.3, 1), 0, 6.2832); F.fill(); }
+        c.strokeStyle = 'rgba(238,246,255,' + (d ? .62 : .82) + ')'; c.lineWidth = s[5];
         c.beginPath(); c.moveTo(s[0], s[1]); c.lineTo(s[2], s[3]); c.stroke(); }
     }
-    if(still || now){ frame(T); return; }
+    if(still || now){ frame(Infinity); return; }
     var t0 = performance.now(); (function tick(){ var t = performance.now() - t0; if(gen !== cv.gen) return; frame(t); if(done < segs.length) requestAnimationFrame(tick); })();
   }
 })();
