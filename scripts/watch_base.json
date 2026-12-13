@@ -102,6 +102,39 @@
    "35133": "Jay Cutler",
    "35467": "Jim Kelly",
    "35650": "Alex Smith"
+  },
+  "Career total touchdowns": {
+   "677": "Tom Brady",
+   "597": "Drew Brees",
+   "557": "Peyton Manning",
+   "522": "Brett Favre",
+   "438": "Ben Roethlisberger",
+   "429": "Dan Marino",
+   "395": "Matt Ryan",
+   "374": "Fran Tarkenton",
+   "373": "Eli Manning",
+   "334": "John Elway",
+   "313": "Warren Moon",
+   "303": "Johnny Unitas",
+   "302": "Carson Palmer",
+   "293": "Joe Montana",
+   "290": "Vinny Testaverde",
+   "275": "Steve Young",
+   "270": "Cam Newton"
+  }
+ },
+ "winsFirst9": {
+  "_how": "NFL record: most regular-season wins as the starter in a QB's first 9 seasons (rookie year = season 1). Allen's 9th season is 2026. Holder and runner-up per Pro-Football-Reference / StatMuse, checked Dec. 13, 2026.",
+  "season": 2026,
+  "record": {
+   "name": "Russell Wilson",
+   "v": 98,
+   "years": "2012-20"
+  },
+  "next": {
+   "name": "Patrick Mahomes",
+   "v": 95,
+   "years": "2017-25"
   }
  }
 }

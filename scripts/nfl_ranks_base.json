@@ -1,5 +1,5 @@
 {
- "note": "Built Oct. 16, 2026 from the Pro-Football-Reference leader lists then on the site. 'fixed' = retired players (never change). 'active' = players who played in 2025 or 2026: base = career total through 2025 (matched to the list value where the player was on it), and the update script adds their 2026 nflverse totals. Total touchdowns for active players use nflverse career totals (passing + rushing + receiving).",
+ "note": "Built Oct. 16, 2026 from the Pro-Football-Reference leader lists then on the site. 'fixed' = retired players (never change). 'active' = players who played in 2025 or 2026: base = career total through 2025 (matched to the list value where the player was on it), and the update script adds their 2026 nflverse totals. Total touchdowns for active players use nflverse career totals (passing + rushing + receiving). Career total touchdowns 'fixed' rebuilt Dec. 13, 2026 from data/td-mountain.json (passing + rushing + receiving, NFL record book count); the earlier list mixed in passing-only totals.",
  "lists": {
   "Career passing yards": {
    "fixed": [
@@ -283,17 +283,23 @@
   },
   "Career total touchdowns": {
    "fixed": [
-    649,
-    539,
-    537,
-    508,
-    420,
-    418,
-    416,
-    366,
-    353,
+    677,
+    597,
+    557,
+    522,
+    438,
+    429,
+    395,
+    374,
+    373,
     334,
-    313
+    313,
+    303,
+    302,
+    293,
+    290,
+    275,
+    270
    ],
    "active": [
     {

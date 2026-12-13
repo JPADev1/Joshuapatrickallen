@@ -717,6 +717,41 @@ def build_watch(allen, ranks, week26, m):
         live.update({"need2": tie + 1, "goal2": f"to pass {them}", "done2": f"He passed {label} and moved up to No. {spot}."})
         items.append((tie / hi[k], f"NFL career {title.split('Career ')[1]}", detail + ".", live))
 
+    # NFL record: most regular-season wins as the starter in a QB's first 9 seasons (2026 is Allen's 9th).
+    # His career wins are all in his first 9 seasons this year; listed once a win would at least tie the record.
+    F9 = W.get("winsFirst9")
+    if F9 and F9.get("season") == SEASON and ranks.get("allen", {}).get("wins") is not None:
+        wn, R, nx = ranks["allen"]["wins"], F9["record"], F9["next"]
+        rec = f"{R['name']} ({R['v']}, {R['years']})"
+        sec = (f"{R['name']} is 2nd with {R['v']} ({R['years']})." if wn > R["v"] else
+               f"{nx['name']} is next with {nx['v']} ({nx['years']}).")
+        if wn + 1 >= R["v"]:
+            if wn > R["v"]:
+                detail = f"He has {wn} regular-season wins in his first 9 seasons, the NFL record. A win extends it to {wn + 1}."
+                goal = f"extends his record to {wn + 1}"
+                done = f"Win! He extends his NFL record to {wn + 1} regular-season wins in a QB's first 9 seasons. {sec}"
+                wst = "A win extends his record for most regular-season wins by a QB in his first 9 seasons"
+                wsl = f"Now {wn} · {sec[:-1]}"
+            elif wn == R["v"]:
+                detail = (f"He has {wn} regular-season wins as a starter in his first 9 seasons, tied with {R['name']} ({R['years']}) "
+                          f"for the most ever. A win makes it {wn + 1} and the record is his alone.")
+                goal = f"makes it {wn + 1}, passing {rec} for the most regular-season wins by a QB in his first 9 seasons"
+                done = (f"Win! That's {wn + 1} regular-season wins in his first 9 seasons, passing {rec} "
+                        f"for the most by any QB in NFL history.")
+                wst = "A win breaks the record for most regular-season wins by a QB in his first 9 seasons"
+                wsl = f"Now {wn}, tied with {R['name']} ({R['years']})"
+            else:
+                detail = f"He has {wn} regular-season wins in his first 9 seasons. A win ties {rec} for the most by any QB."
+                goal = f"ties {rec} for the most regular-season wins by a QB in his first 9 seasons"
+                done = f"Win! That's {wn + 1}, tying {rec} for the most regular-season wins by a QB in his first 9 seasons."
+                wst = "A win ties the record for most regular-season wins by a QB in his first 9 seasons"
+                wsl = f"Now {wn} · {R['name']} has the record with {R['v']}"
+            items.append((0.3, "NFL record: most wins by a QB in his first 9 seasons", detail,
+                          {"k": "win", "need": 1, "goal": goal, "ctx": sec, "done": done,
+                           "st": "Most regular-season wins by a QB in his first 9 seasons", "sb": str(wn + 1),
+                           "sk": "Wins as a starter, 2018-26", "sl": sec[:-1],
+                           "wst": wst, "wsb": str(wn + 1), "wsk": f"Josh Allen vs the {nick} today", "wsl": wsl}))
+
     # Record against this opponent
     v = m.get("allenVs", {})
     if v.get("games"):
