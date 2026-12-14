@@ -128,6 +128,8 @@
   // Gameday: a Bills game is on today (or one is live / just finished). The card moves up the page for the day.
   function isGameday(){ var L = use(); return !!L || (match && gameDate(match) === today()); }
 
+  // Gold jacket after each Pro Football Hall of Famer named in the Records watch (scripts/hof.js)
+  function hof(el){ if(window.JPAHof) JPAHof.decorate(el.querySelector('.wlist')); }
   function esc(x){ return String(x == null ? '' : x).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function fmt(v){ return Number(v).toLocaleString('en-US'); }
   var UNIT = { passTD:['passing TD','passing TDs'], rushTD:['rushing TD','rushing TDs'], totalTD:['total TD','total TDs'],
@@ -528,7 +530,7 @@
         : '<span class="ln">Check back on gameday to watch records broken live.</span>'
           + '<span class="lnote">Once the Bills kick off, Allen&rsquo;s stats show up right here and update every minute.</span>') + w.html
 ;
-      el.hidden = false; sweep(); wpCard(el, null, !!pre); return; }
+      hof(el); el.hidden = false; sweep(); wpCard(el, null, !!pre); return; }
     var s = L.s, parts = [];
     if(s.att) parts.push(s.cmp + '/' + s.att + ', ' + s.yds + ' yds, ' + s.td + ' TD' + (s.int ? ', ' + s.int + ' INT' : ''));
     if(s.rushAtt || s.rushTD) parts.push(s.rushAtt + ' rush, ' + s.rushYds + ' yds' + (s.rushTD ? ', ' + s.rushTD + ' TD' : ''));
@@ -537,7 +539,7 @@
       '<div class="lhead"><span class="dot' + (L.final ? ' fin' : '') + '"></span><b>' + (L.final ? 'FINAL' : 'LIVE') + '</b>' + score +
       (!L.final && L.clock ? ' · ' + L.clock : '') + '<br><span class="ln">Allen today: ' + (parts.join(' · ') || 'no stats yet') +
       '</span>' + (window.JPALIVE_RELOAD && changed ? '<button type="button" class="lrel" onclick="location.reload()">New numbers: tap to update</button>' : '') + '</div>' + w.html + '<span class="lnote">Live numbers are unofficial and update every minute. They are checked against the official stats after the game.</span>';
-    el.hidden = false;
+    hof(el); el.hidden = false;
     wpCard(el, L, false);
   }
 

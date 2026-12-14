@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Josh Allen Stats &amp; Records Tracker">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/site.css?v=40">
+<link rel="stylesheet" href="css/site.css?v=51">
 </head>
 <body>
 <header class="hero slim"><div class="wrap">
@@ -62,12 +62,14 @@
 
   <h2 class="sec" id="listHead">The top 20</h2>
   <div class="scroll"><table id="list"></table></div>
+  <p class="note"><span class="hofkey"><span class="hof-j" role="img" aria-label="Gold jacket"></span>= Pro Football Hall of Famer (gold-ringed on the mountain)</span></p>
   <p class="note" id="srcnote"></p>
 </main>
 <footer>Unofficial fan site; not affiliated with the Buffalo Bills, the NFL or Josh Allen.</footer>
 <script>window.JPALIVE_RELOAD=true;</script>
-<script src="scripts/share.js?v=8"></script>
-<script src="scripts/live.js?v=7"></script>
+<script src="scripts/hof.js?v=2"></script>
+<script src="scripts/share.js?v=17"></script>
+<script src="scripts/live.js?v=18"></script>
 <script>
 (function(){
 var ALLEN='00-0034857', K=20, KMAX=20;
@@ -102,6 +104,10 @@ try{ if(localStorage.getItem('mtnStats')==='off')S.st=false; }catch(e){}
 var P=[], ME=null, MAXN=23, AN=9, CUR=2026, THRU=2025, playing=null, SP=[], WK=0, WINFO={};
 
 function el(id){return document.getElementById(id);}
+// Pro Football Hall of Famers (scripts/hof.js): gold jacket in the table, gold-ringed pill on the mountain
+function isHof(p){return p.id!==ALLEN&&!!(window.JPAHof&&JPAHof.is(p.name));}
+function hofJ(p){return isHof(p)?JPAHof.jacket:'';}
+function rowCls(p){var c=(p.id===ALLEN?'me-row':'')+(isHof(p)?' hof-row':''); return c?' class="'+c.trim()+'"':'';}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function last(n){var a=n.split(' ');return a.length>1&&/^(Jr\.?|Sr\.?|II|III|IV)$/.test(a[a.length-1])?a[a.length-2]:a[a.length-1];}
 function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0]);}
@@ -219,7 +225,7 @@ function short(n){var a=n.split(' '), l=last(n); return DUP[l]?a[0].charAt(0)+'.
 function played(p){return (p.last||CUR)-p.first+1;}
 function label(x){var nm=x.p.id===ALLEN?'Josh Allen':(G.narrow?short(x.p.name):x.p.name);
   var pv=!S.st&&S.mode==='season'&&FAM==='yards'?x.games:x.paren, paren=pv!=null?' <small>('+pv+')</small>':'';
-  var head='<i>'+(x.tie?'T-':'')+x.rank+'</i>'+esc(nm)+paren+' <b>'+fmt(x.v)+'</b>';
+  var head='<i>'+(x.tie?'T-':'')+x.rank+'</i>'+esc(nm)+hofJ(x.p)+paren+' <b>'+fmt(x.v)+'</b>';
   if(!S.st||!x.ex)return head;
   if(FAM==='yards'){var g=S.mode==='season'?x.games:x.ex; return head+'<small>, GP-'+(g||'\u2013')+', '+rate(x.v,g)+'/g</small>';}
   if(FAM==='wins')return head+'<small>, '+x.ex.w+'-'+x.ex.l+', '+pct(x.ex)+'</small>';
@@ -238,7 +244,7 @@ function placeAll(rows){
   var boxes=[];
   show.forEach(function(x,i){
     var id=x.p.id, d=pillEls[id];
-    if(!d){d=document.createElement('div');d.className='pill-m'+(id===ALLEN?' me':'');d.style.opacity='0';el('pills').appendChild(d);pillEls[id]=d;
+    if(!d){d=document.createElement('div');d.className='pill-m'+(id===ALLEN?' me':'')+(isHof(x.p)?' hof':'');d.style.opacity='0';el('pills').appendChild(d);pillEls[id]=d;
       d.style.transform='translate('+(G.w*0.04)+'px,'+(G.h-20)+'px)';}
     d.innerHTML=label(x); seen[id]=1;
     d.title=tip(x);
@@ -323,14 +329,14 @@ function list(rows){
   if(S.mode==='season'){
     el('listHead').textContent=TOP+': '+F.word[S.kind]+', '+CUR+' through Week '+S.w+pw;
     el('list').innerHTML='<thead><tr><th>Rank</th><th>Player</th><th>'+F.unit+'</th><th>Pos</th>'+exHead()+'</tr></thead><tbody>'+show.map(function(x){
-      return '<tr'+(x.p.id===ALLEN?' class="me-row"':'')+'><td>'+(x.tie?'T-':'')+x.rank+'</td><td>'+esc(x.p.name)+'</td><td><b>'+fmt(x.v)+'</b></td><td>'+esc(x.p.pos)+'</td>'+exCells(x)+'</tr>';
+      return '<tr'+rowCls(x.p)+'><td>'+(x.tie?'T-':'')+x.rank+'</td><td>'+esc(x.p.name)+hofJ(x.p)+'</td><td><b>'+fmt(x.v)+'</b></td><td>'+esc(x.p.pos)+'</td>'+exCells(x)+'</tr>';
     }).join('')+'</tbody>';
     return;
   }
   el('listHead').textContent=TOP+': '+F.word[S.kind]+', '+(S.n?'first '+(S.n===1?'season':S.n+' seasons'):'career')+pw;
   el('list').innerHTML='<thead><tr><th>Rank</th><th>Player</th><th>'+F.unit+'</th><th>Pos</th><th>Seasons</th>'+exHead()+'</tr></thead><tbody>'+show.map(function(x){
     var p=x.p, endY=S.n?Math.min(p.first+S.n-1,p.last||CUR):(p.last||CUR);
-    return '<tr'+(p.id===ALLEN?' class="me-row"':'')+'><td>'+(x.tie?'T-':'')+x.rank+'</td><td>'+esc(p.name)+(x.paren!=null?' ('+x.paren+')':'')+'</td><td><b>'+fmt(x.v)+'</b></td><td>'+esc(p.pos)+'</td><td>'+p.first+'–'+endY+'</td>'+exCells(x)+'</tr>';
+    return '<tr'+rowCls(p)+'><td>'+(x.tie?'T-':'')+x.rank+'</td><td>'+esc(p.name)+(x.paren!=null?' ('+x.paren+')':'')+hofJ(p)+'</td><td><b>'+fmt(x.v)+'</b></td><td>'+esc(p.pos)+'</td><td>'+p.first+'–'+endY+'</td>'+exCells(x)+'</tr>';
   }).join('')+'</tbody>';
 }
 

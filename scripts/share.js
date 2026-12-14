@@ -202,15 +202,23 @@
       var r = R[j], mine = r.me, t = j === 0 ? 1 : 1 - idx / (n - 1) * 0.9, X = x0 + (xp - x0) * t, Y = ry(X);
       var lab = r.rank + '. ' + (mine ? 'Josh Allen' : r.name) + '  ' + r.v;
       c.font = F(0, mine ? 700 : 600, mine ? 30 : 23);
-      var w = c.measureText(lab).width + (mine ? 36 : 26), h = mine ? 50 : 36, bx, by, side = (n - 1 - idx) % 2 ? -1 : 1;
+      var jk = !mine && r.hof && window.JPAHof && JPAHof.img && JPAHof.img.complete && JPAHof.img.naturalWidth ? JPAHof.img : null; // Hall of Famer: gold jacket after the name
+      var lab1 = r.rank + '. ' + r.name, lab2 = '  ' + r.v, JW = 26, JG = 6;
+      var w = c.measureText(lab).width + (mine ? 36 : 26) + (jk ? JW + JG : 0), h = mine ? 50 : 36, bx, by, side = (n - 1 - idx) % 2 ? -1 : 1;
       if(j === 0){ bx = X - w - 30; by = Y - h - 14; }
       else if(mine){ bx = X + 26; by = Y - h / 2 + 2; }
       else { bx = side > 0 ? X + 24 : X - 24 - w; by = Y - h / 2 - (side > 0 ? 6 : 26); }
       bx = Math.max(16, Math.min(W - 16 - w, bx));
       c.strokeStyle = mine ? GOLD : '#fff'; c.lineWidth = 2; c.beginPath(); c.moveTo(X, Y); c.lineTo(bx > X ? bx : bx + w, by + h / 2); c.stroke();
       c.fillStyle = mine ? GOLD : 'rgba(255,255,255,.93)'; c.beginPath();
-      if(c.roundRect) c.roundRect(bx, by, w, h, h / 2); else c.rect(bx, by, w, h); c.fill();
-      c.fillStyle = '#040e30'; c.fillText(lab, bx + w / 2, by + h / 2 + 1);
+      if(c.roundRect) c.roundRect(bx, by, w, h, h / 2); else c.rect(bx, by, w, h);
+      if(r.hof && !mine){ c.save(); c.shadowColor = 'rgba(255,200,70,.85)'; c.shadowBlur = 22; c.fill(); c.restore(); // Hall of Famer: gold ring and glow
+        c.lineWidth = 4; c.strokeStyle = GOLD; c.stroke(); } else c.fill();
+      c.fillStyle = '#040e30';
+      if(jk){ var w1 = c.measureText(lab1).width, tx = bx + 13; c.textAlign = 'left';
+        c.fillText(lab1, tx, by + h / 2 + 1); c.drawImage(jk, tx + w1 + JG, by + (h - JW) / 2, JW, JW);
+        c.fillText(lab2, tx + w1 + JG + JW, by + h / 2 + 1); c.textAlign = 'center'; }
+      else c.fillText(lab, bx + w / 2, by + h / 2 + 1);
       var rr = mine ? 12 : 7; c.beginPath(); c.arc(X, Y, rr, 0, 7); c.fillStyle = mine ? GOLD : '#fff'; c.fill(); c.lineWidth = 3; c.strokeStyle = '#040e30'; c.stroke();
     });
     c.textAlign = 'left'; c.textBaseline = 'alphabetic';
@@ -221,7 +229,7 @@
   function mtnData(){
     var rows = [].map.call(document.querySelectorAll('#list tbody tr'), function(tr){
       var t = [].map.call(tr.cells, function(td){ return td.textContent.trim(); });
-      return {rank: t[0], name: t[1].replace(/\s*\(\d+\)$/, ''), v: t[2], num: parseFloat(t[2].replace(/,/g, '')), me: tr.classList.contains('me-row')};
+      return {rank: t[0], name: t[1].replace(/\s*\(\d+\)$/, ''), v: t[2], num: parseFloat(t[2].replace(/,/g, '')), me: tr.classList.contains('me-row'), hof: tr.classList.contains('hof-row')};
     });
     var me = rows.filter(function(r){ return r.me; })[0]; if(!me) return null;
     if(rows.length > 21) rows = rows.slice(0, 20).concat(rows.indexOf(me) >= 20 ? [me] : []); // the table now lists everyone ahead of Allen; the card's mountain stays at the top 20

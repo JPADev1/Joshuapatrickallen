@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Josh Allen Stats &amp; Records Tracker">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://notjoshingaround.com/#site","url":"https://notjoshingaround.com/","name":"Not Joshing Around","alternateName":["NJA","Josh Allen Stats & Records Tracker"],"description":"Live Josh Allen stats and records tracker: season-by-season career stats, every Bills franchise and NFL record he holds or is chasing, his NFL firsts, and a live records watch on game day.","inLanguage":"en-US"},{"@type":"WebPage","@id":"https://notjoshingaround.com/#page","url":"https://notjoshingaround.com/","name":"Josh Allen Stats & Records Tracker | Live Bills and NFL Records","isPartOf":{"@id":"https://notjoshingaround.com/#site"},"about":{"@type":"Person","name":"Josh Allen","alternateName":"Joshua Patrick Allen","jobTitle":"Quarterback","memberOf":{"@type":"SportsTeam","name":"Buffalo Bills"},"sameAs":["https://en.wikipedia.org/wiki/Josh_Allen_(quarterback)"]},"primaryImageOfPage":"https://notjoshingaround.com/images/og.jpg"}]}</script>
-<link rel="stylesheet" href="css/site.css?v=48">
+<link rel="stylesheet" href="css/site.css?v=51">
 </head>
 <body>
 <header class="hero"><div class="wrap">
@@ -56,7 +56,7 @@
   <p class="note" id="statnote"></p>
 
   <h2 class="sec rec-h" id="records">Records</h2>
-  <p class="note" style="margin:0 0 12px" id="rec-sub"></p>
+  <p class="note" style="margin:0 0 12px"><span id="rec-sub"></span> <span class="hofkey"><span class="hof-j" role="img" aria-label="Gold jacket"></span>= Pro Football Hall of Famer</span></p>
   <div class="tabs scope" id="scopeTabs" role="group" aria-label="Record type"></div>
   <div class="tabs" id="tabs" role="group" aria-label="Category"></div>
   <div id="cards"></div>
@@ -81,11 +81,12 @@
   <p class="note" id="h-notes"></p>
 </main>
 <footer id="foot"></footer>
+<script src="scripts/hof.js?v=2"></script>
 <script src="scripts/wincard.js?v=6"></script>
 <script src="scripts/mp4.js?v=3"></script>
-<script src="scripts/share.js?v=15"></script>
+<script src="scripts/share.js?v=17"></script>
 <script src="scripts/reactions.js?v=2"></script>
-<script src="scripts/live.js?v=17"></script>
+<script src="scripts/live.js?v=18"></script>
 <script src="scripts/shutup.js?v=3"></script>
 <script src="scripts/holiday.js?v=1"></script>
 <script>
@@ -328,7 +329,7 @@ function render(){
     var chip = r.chip ? '<span class="chip hold">' + r.chip + '</span>' : me > best ? '<span class="chip hold">Allen holds the record</span>' : me === best ? '<span class="chip hold">Tied for the record</span><span class="chip">1 to break</span>' : '<span class="chip">' + fmt(best-me) + ' to tie, ' + fmt(best-me+1) + ' to break</span>';
     var st = r.status==="verified" ? '<span class="chip ok">Verified</span>' : '<span class="chip chk">Needs a second check</span>';
     // Highest value on top, so the record holder (Allen included) always leads; ties keep their listed order.
-    var rows = r.entries.slice().sort(function(a,b){return b[1]-a[1];}).map(function(e){return '<div class="row' + (isMe(e[0])?' me':'') + '"><span>' + e[0] + '</span><span class="bar"><u style="width:' + (e[1]/top*100) + '%"></u></span><b>' + fmt(e[1]) + '</b></div>';}).join('');
+    var rows = r.entries.slice().sort(function(a,b){return b[1]-a[1];}).map(function(e){return '<div class="row' + (isMe(e[0])?' me':'') + '"><span>' + (window.JPAHof ? JPAHof.mark(e[0]) : e[0]) + '</span><span class="bar"><u style="width:' + (e[1]/top*100) + '%"></u></span><b>' + fmt(e[1]) + '</b></div>';}).join('');
     var sc = scopeOf(r)==="nfl" ? '<span class="chip scope nfl">NFL</span>' : '<span class="chip scope bills">Bills</span>';
     return '<div class="card"><div class="head"><h2>' + r.cat + ': ' + r.title + '</h2><div class="chips">' + sc + chip + st + shareBtn(recShare(r,me,best,others), r.title) + '</div></div>' + rows + '<p class="note">' + r.note + '</p></div>';
   }).join('');
@@ -365,6 +366,7 @@ else if(location.hash==='#nfl'||location.hash==='#bills'){SCOPE=location.hash.sl
       return '<li><div class="fwhen">'+esc(when(f.date))+shareBtn({chip:"NFL First", kicker:when(f.date), title:f.text, line:f.line||f.game||'', foot:"Every Josh Allen NFL first, on the site", url:"#firsts", bg:f.bg||""}, f.text)+'</div><div class="fbody"><b>'+esc(f.text)+'</b>'
         +(f.line?'<span class="fline">'+esc(f.line)+'</span>':'')
         +'<span class="fmeta">'+esc(f.game)+(f.url?' · <a href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">'+esc(f.source)+'</a>':'')+'</span></div></li>';}).join('');
+    if(window.JPAHof) JPAHof.decorate(document.getElementById('firsts'));
   }).catch(function(){ document.getElementById('firsts').innerHTML='<li><div class="fbody">The NFL firsts list could not be loaded. Please refresh.</div></li>'; });
 })();
 // Weekly Record Recap: only the records and milestones Allen reached in his most recent game.
@@ -395,6 +397,7 @@ function renderRecap(){
         + (x.line ? '<span class="fmeta">' + esc(x.line) + '</span>' : '') + '</div></li>'; }).join('') + '</ol>')
     + (!R.items.length ? '' : '<p class="note">Only what he did in this game. ' + (R.official ? 'Checked against the official stats.' : 'Numbers are unofficial until the official stats are in.') + '</p>');
   el.hidden = false;
+  if(window.JPAHof) JPAHof.decorate(el.querySelector('ol.recap'));
   // The full game's win-chance chart (scripts/live.js draws it; its Share button makes the image or video)
   var wpEl = document.getElementById('recap-wp');
   if(wpEl && !(window.JPALive && JPALive.chart(wpEl, {date:R.date, opp:R.opp, oppNick:R.oppNick, oppColor:R.oppColor, home:R.home,

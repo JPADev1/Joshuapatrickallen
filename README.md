@@ -81,3 +81,9 @@ and it slows down if the month's remaining calls run short for the Bills games l
 - Check it: `https://jpa-live.sterryrochester.workers.dev/?quota` (calls left from RapidAPI's own count, games left, pace).
 - Visitors' pages check the Worker every 60 seconds (`poll` in its answer). To ease Cloudflare's free 100,000 requests a day
   on a huge day, add a `CLIENT_POLL` variable (seconds, e.g. 120) in the Worker's settings; no code change needed.
+
+## Hall of Famers (`scripts/hof.js`)
+A little gold jacket follows every Pro Football Hall of Famer named on the record cards, the Records watch, the Weekly Record Recap
+and NFL firsts, and in the mountain tables and pills. On the mountains their pills also get a gold ring and a slow gold glow (also on the mountain share card).
+- The list of names is in `scripts/hof.js` (through the Class of 2026). Each August, after the enshrinement, add the new class's players.
+- Names match ignoring case, spaces and periods. The small-print notes under each record card are left plain.
