@@ -1,58 +1,62 @@
 {
- "gameId": "2026_13_BUF_NE",
+ "gameId": "2026_14_BUF_GB",
  "bills": {
-  "posted": "2:57 p.m. ET",
-  "source": "patriots.com",
+  "posted": "6:49 p.m. ET",
+  "source": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
   "players": [
    {
-    "name": "Keon Coleman",
+    "name": "Skyler Bell",
     "pos": "WR"
+   },
+   {
+    "name": "Greg Rousseau",
+    "pos": "OLB"
    },
    {
     "name": "Jalon Kilgore",
     "pos": "S"
    },
    {
-    "name": "Mike Danna",
-    "pos": "LB"
-   },
-   {
     "name": "Jude Bowry",
-    "pos": "OL"
+    "pos": "T/G"
    },
    {
-    "name": "T.J. Sanders",
+    "name": "Landon Jackson",
     "pos": "DL"
    }
   ]
  },
  "opp": {
-  "posted": "2:57 p.m. ET",
-  "source": "patriots.com",
+  "posted": "6:50 p.m. ET",
+  "source": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
   "players": [
    {
-    "name": "Carlton Davis",
+    "name": "Benjamin St-Juste",
     "pos": "CB"
    },
    {
-    "name": "Drake Maye",
-    "pos": "QB"
+    "name": "Skyy Moore",
+    "pos": "WR"
    },
    {
-    "name": "Christian Barmore",
+    "name": "MarShawn Lloyd",
+    "pos": "RB"
+   },
+   {
+    "name": "Jager Burton",
+    "pos": "C/G"
+   },
+   {
+    "name": "Aaron Banks",
+    "pos": "G"
+   },
+   {
+    "name": "Donovan Jennings",
+    "pos": "G/T"
+   },
+   {
+    "name": "Anthony Campbell",
     "pos": "DT"
-   },
-   {
-    "name": "Karon Prunty",
-    "pos": "CB"
-   },
-   {
-    "name": "Marcus Bryant",
-    "pos": "T"
-   },
-   {
-    "name": "Dametrious Crownover",
-    "pos": "T"
    }
   ]
  }
