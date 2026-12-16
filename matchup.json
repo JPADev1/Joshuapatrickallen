@@ -2379,15 +2379,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 30,
-   "wind": 10,
-   "gust": 23,
-   "rain": 0,
-   "snow": 0,
-   "pop": 13
+   "temp": 31,
+   "wind": 11,
+   "gust": 26,
+   "rain": 0.0,
+   "snow": 0.0,
+   "pop": 9
   },
   "conditions": [
-   "Game-day forecast at kickoff: 30°F, wind 10 mph (gusts 23), 13% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 31°F, wind 11 mph (gusts 26), 9% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2502,8 +2502,8 @@
   "cur": {
    "spread": -3.0,
    "total": 56.5,
-   "ml": -158.0,
-   "oppMl": 134.0
+   "ml": -154.0,
+   "oppMl": 130.0
   },
   "open": {
    "spread": -3.5,
@@ -2542,6 +2542,12 @@
     "spread": -3.0,
     "total": 56.5,
     "ml": -158.0
+   },
+   {
+    "t": "2026-12-16T19:58Z",
+    "spread": -3.0,
+    "total": 56.5,
+    "ml": -154.0
    }
   ]
  },
@@ -2563,22 +2569,22 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 73.4,
-    "win": 79.7,
-    "loss": 64.3
+    "now": 72.7,
+    "win": 79.6,
+    "loss": 63.0
    },
    "conf": {
-    "now": 33.8,
-    "win": 34.4,
-    "loss": 32.9
+    "now": 33.9,
+    "win": 34.7,
+    "loss": 32.7
    },
    "sb": {
-    "now": 17.2,
+    "now": 17.7,
     "win": 17.7,
-    "loss": 16.5
+    "loss": 17.6
    }
   },
-  "winProb": 58.9,
+  "winProb": 58.2,
   "sims": 10000,
   "asOf": "through the games of Dec. 14, 2026"
  },
@@ -2592,6 +2598,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 80% of the time with a win and 64% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 80% of the time with a win and 63% with a loss."
  }
 }
