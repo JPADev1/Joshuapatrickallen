@@ -224,11 +224,11 @@
     "dec": 0,
     "bills": {
      "v": 241,
-     "rank": 21
+     "rank": 20
     },
     "opp": {
      "v": 240,
-     "rank": 19
+     "rank": 17
     }
    },
    {
@@ -241,7 +241,7 @@
     },
     "opp": {
      "v": 137,
-     "rank": 5
+     "rank": 4
     }
    },
    {
@@ -1070,7 +1070,7 @@
      "Cleared 2+ in all 13 games.",
      "Averages 4.7 receptions a game (median 4).",
      "Steady volume: 6.7 targets a game.",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Closest call: 2 vs NO in Week 11.",
@@ -1281,7 +1281,7 @@
      "Averages 4.2 receptions a game (median 4).",
      "Cleared it in each of his last 10 games.",
      "Steady volume: 5.8 targets a game.",
-     "The Bears rank 19th of 32 against the pass, allowing 240 passing yards a game."
+     "The Bears rank 17th of 32 against the pass, allowing 240 passing yards a game."
     ],
     "cons": [
      "Missed in Week 3 vs LAC (1).",
@@ -1389,7 +1389,7 @@
      "Averages 56.2 receiving yards a game (median 58).",
      "Cleared it in each of his last 10 games.",
      "Steady volume: 5.8 targets a game.",
-     "The Bears rank 19th of 32 against the pass, allowing 240 passing yards a game."
+     "The Bears rank 17th of 32 against the pass, allowing 240 passing yards a game."
     ],
     "cons": [
      "Missed in Week 3 vs LAC (6).",
@@ -1497,7 +1497,7 @@
      "Averages 61.1 receiving yards a game (median 61).",
      "Cleared it in each of his last 3 games.",
      "Steady volume: 6.7 targets a game.",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Missed in Week 11 vs NO (10).",
@@ -1605,7 +1605,7 @@
      "Averages 65.5 receiving yards a game (median 60).",
      "Cleared it in each of his last 7 games.",
      "Steady volume: 5.9 targets a game.",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Missed in Week 6 vs ATL (39).",
@@ -1692,7 +1692,7 @@
      "Cleared 1+ in 9 of 10 games.",
      "Averages 1.7 passing tds a game (median 2).",
      "Cleared it in each of his last 8 games.",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Missed in Week 2 vs MIN (0).",
@@ -1884,7 +1884,7 @@
     "pros": [
      "Cleared 175+ in 12 of 13 games.",
      "Averages 237.0 passing yards a game (median 248).",
-     "The Bears rank 19th of 32 against the pass, allowing 240 passing yards a game."
+     "The Bears rank 17th of 32 against the pass, allowing 240 passing yards a game."
     ],
     "cons": [
      "Missed in Week 12 vs KC (81).",
@@ -1992,7 +1992,7 @@
      "Averages 3.9 receptions a game (median 4).",
      "Cleared it in each of his last 12 games.",
      "Steady volume: 5.9 targets a game.",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Missed in Week 1 vs CAR (2).",
@@ -2089,7 +2089,7 @@
      "Cleared 175+ in 9 of 10 games.",
      "Averages 252.8 passing yards a game (median 258).",
      "Cleared it in each of his last 8 games.",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Missed in Week 2 vs MIN (138)."
@@ -2179,7 +2179,7 @@
     "pros": [
      "Cleared 15+ in 9 of 10 games.",
      "Averages 20.9 completions a game (median 21.5).",
-     "The Bills rank 21st of 32 against the pass, allowing 241 passing yards a game."
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
      "Missed in Week 14 vs MIA (13).",
@@ -2373,7 +2373,7 @@
     "pros": [
      "Cleared 1+ in 11 of 12 games.",
      "Averages 2.2 receptions a game (median 1).",
-     "The Bears rank 19th of 32 against the pass, allowing 240 passing yards a game."
+     "The Bears rank 17th of 32 against the pass, allowing 240 passing yards a game."
     ],
     "cons": [
      "Missed in Week 12 vs KC (0).",
@@ -2388,13 +2388,13 @@
    "indoor": false,
    "temp": 30,
    "wind": 12,
-   "gust": 28,
+   "gust": 26,
    "rain": 0.0,
    "snow": 0.0,
-   "pop": 9
+   "pop": 8
   },
   "conditions": [
-   "Game-day forecast at kickoff: 30°F, wind 12 mph (gusts 28), 9% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 30°F, wind 12 mph (gusts 26), 8% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2600,24 +2600,24 @@
     "loss": 99.9
    },
    "seed1": {
-    "now": 73.2,
-    "win": 80.4,
-    "loss": 62.7
+    "now": 73.0,
+    "win": 80.5,
+    "loss": 61.9
    },
    "conf": {
-    "now": 33.9,
-    "win": 35.3,
-    "loss": 31.9
+    "now": 34.5,
+    "win": 36.0,
+    "loss": 32.2
    },
    "sb": {
-    "now": 17.4,
-    "win": 17.9,
-    "loss": 16.6
+    "now": 17.9,
+    "win": 18.6,
+    "loss": 16.9
    }
   },
   "winProb": 59.1,
   "sims": 10000,
-  "asOf": "through the games of Dec. 14, 2026"
+  "asOf": "through the games of Dec. 17, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 12-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to 4.5 games over the Patriots.",
@@ -2629,6 +2629,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 80% of the time with a win and 63% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 80% of the time with a win and 62% with a loss."
  }
 }
