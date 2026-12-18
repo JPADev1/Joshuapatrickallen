@@ -2,6 +2,38 @@
  "_how": "NFL firsts shown on the stats page, newest first. The live copy is on the stats-data branch (edit there to add one without a Netlify deploy); this copy on main is the fallback.",
  "items": [
   {
+   "date": "2026-12-13",
+   "game": "Week 14 at Packers (W 40-37)",
+   "text": "First player in NFL history with a rushing touchdown against 31 different teams: every team but his own.",
+   "line": "Game-winning 1-yd sneak with 21 seconds left · LaDainian Tomlinson had 30, Adrian Peterson 29",
+   "source": "Buffalo Bills",
+   "url": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-packers-week-14"
+  },
+  {
+   "date": "2026-12-13",
+   "game": "Week 14 at Packers (W 40-37)",
+   "text": "First quarterback in NFL history with 12+ rushing touchdowns in four straight seasons.",
+   "line": "15, 12, 14, 12 rushing TDs (2023-26) · joins RBs LaDainian Tomlinson, Shaun Alexander, Adrian Peterson and Derrick Henry",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-allen-joined-four-running-184735329.html"
+  },
+  {
+   "date": "2026-12-13",
+   "game": "Week 14 at Packers (W 40-37)",
+   "text": "Only player in NFL history to hold his franchise's records for both touchdown passes and touchdowns scored.",
+   "line": "240 TD passes (passed Jim Kelly's 237) · 93 TDs scored",
+   "source": "Associated Press (Boston Globe)",
+   "url": "https://www.bostonglobe.com/2026/12/14/sports/packers-bills-josh-allen/"
+  },
+  {
+   "date": "2026-11-22",
+   "game": "Week 11 vs. Dolphins (W 26-9)",
+   "text": "First player in NFL history to rank in the all-time top 50 in career passing yards, passing touchdowns and rushing touchdowns.",
+   "line": "304 passing yds moved him past Cam Newton into the top 50 in passing yards",
+   "source": "Yahoo Sports (SB Nation)",
+   "url": "https://sports.yahoo.com/articles/bills-qb-josh-allen-makes-190605271.html"
+  },
+  {
    "date": "2026-11-15",
    "game": "Week 10 at Jets (W 31-12)",
    "text": "First quarterback in NFL history with 5,000 career rushing yards and 90 career rushing touchdowns.",
@@ -54,6 +86,14 @@
    "line": "2 + 2 + 2 rushing TDs, Weeks 1-3",
    "source": "Yahoo Sports / Democrat and Chronicle",
    "url": "https://sports.yahoo.com/articles/josh-allen-doing-something-no-070100837.html"
+  },
+  {
+   "date": "2026-09-17",
+   "game": "Week 2 vs. Lions (W 41-31)",
+   "text": "First player in NFL history with 5+ passing touchdowns and 3+ rushing touchdowns through his team's first two games of a season.",
+   "line": "5 passing TDs · 4 rushing TDs in Weeks 1-2, in the first game at the new Highmark Stadium",
+   "source": "Heavy (via Bills PR)",
+   "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-josh-allen-nfl-history-lions/"
   },
   {
    "date": "2026-01-11",
