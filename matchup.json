@@ -31,12 +31,33 @@
     "name": "Keleki Latu",
     "pos": "TE",
     "injury": "Thumb",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
    },
    {
     "name": "Greg Rousseau",
     "pos": "LB",
+    "injury": "Knee",
+    "status": "Questionable",
+    "game": true
+   },
+   {
+    "name": "Ed Oliver",
+    "pos": "DE",
+    "injury": "Not injury related - resting player",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Terrel Bernard",
+    "pos": "DT",
+    "injury": "Not injury related - resting player",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "DJ Moore",
+    "pos": "WR",
     "injury": "Knee",
     "status": "Limited",
     "game": false
@@ -44,52 +65,59 @@
   ],
   "opp": [
    {
-    "name": "Austin Booker",
-    "pos": "DE",
-    "injury": "Oblique",
-    "status": "DNP",
-    "game": false
-   },
-   {
     "name": "Cam Lewis",
     "pos": "S",
     "injury": "Ankle",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
    },
    {
     "name": "Clark Phillips III",
     "pos": "CB",
     "injury": "Knee",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
    },
    {
     "name": "Colston Loveland",
     "pos": "TE",
     "injury": "Knee",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
    },
    {
     "name": "Ozzy Trapilo",
     "pos": "T",
     "injury": "Foot",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
+   },
+   {
+    "name": "Austin Booker",
+    "pos": "DE",
+    "injury": "Oblique",
+    "status": "Questionable",
+    "game": true
    },
    {
     "name": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "status": "Limited",
-    "game": false
+    "status": "Questionable",
+    "game": true
+   },
+   {
+    "name": "Hayden Large",
+    "pos": "TE",
+    "injury": "Abdomen",
+    "status": "Questionable",
+    "game": true
    }
   ],
-  "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
-  "hash": "88e0b9b76dcc",
-  "changed": "Thu. Dec. 17, 3:39 a.m. ET",
-  "changedIso": "2026-12-17T03:39-05:00"
+  "note": "Game status (Out, Doubtful, Questionable) is from the final injury report. Full participants without a game status are not listed.",
+  "hash": "3f5061fc3537",
+  "changed": "Fri. Dec. 18, 9:09 a.m. ET",
+  "changedIso": "2026-12-18T09:09-05:00"
  },
  "allenVs": {
   "wins": 1,
@@ -542,6 +570,331 @@
   "asOf": "Dec. 18, 2026",
   "items": [
    {
+    "team": "CHI",
+    "nick": "Bears",
+    "player": "Luther Burden III",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 2,
+      "opp": "MIN"
+     },
+     {
+      "wk": 3,
+      "opp": "PHI"
+     },
+     {
+      "wk": 4,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 5,
+      "opp": "@GB"
+     },
+     {
+      "wk": 6,
+      "opp": "@ATL"
+     },
+     {
+      "wk": 7,
+      "opp": "NE"
+     },
+     {
+      "wk": 8,
+      "opp": "@SEA"
+     },
+     {
+      "wk": 9,
+      "opp": "TB"
+     },
+     {
+      "wk": 11,
+      "opp": "NO"
+     },
+     {
+      "wk": 12,
+      "opp": "@DET"
+     },
+     {
+      "wk": 13,
+      "opp": "JAX"
+     },
+     {
+      "wk": 14,
+      "opp": "@MIA"
+     }
+    ],
+    "vals": [
+     5,
+     3,
+     7,
+     4,
+     4,
+     8,
+     4,
+     7,
+     7,
+     2,
+     3,
+     5,
+     2
+    ],
+    "ladder": [
+     {
+      "line": 2,
+      "hit": 13,
+      "stars": 4.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 3,
+      "hit": 11
+     }
+    ],
+    "next": {
+     "line": 4,
+     "hit": 9
+    },
+    "gameday": 0.5,
+    "pros": [
+     "Cleared 2+ in all 13 games.",
+     "Averages 4.7 receptions a game (median 4).",
+     "Steady volume: 6.7 targets a game.",
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game.",
+     "Teammate out: Colston Loveland (TE), freeing up targets."
+    ],
+    "cons": [
+     "Closest call: 2 vs NO in Week 11.",
+     "Swingy: anywhere from 2 to 8 this season.",
+     "Trending down: 3.5 a game over his last two, below his 4.7 average."
+    ],
+    "status": ""
+   },
+   {
+    "team": "CHI",
+    "nick": "Bears",
+    "player": "Luther Burden III",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 2,
+      "opp": "MIN"
+     },
+     {
+      "wk": 3,
+      "opp": "PHI"
+     },
+     {
+      "wk": 4,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 5,
+      "opp": "@GB"
+     },
+     {
+      "wk": 6,
+      "opp": "@ATL"
+     },
+     {
+      "wk": 7,
+      "opp": "NE"
+     },
+     {
+      "wk": 8,
+      "opp": "@SEA"
+     },
+     {
+      "wk": 9,
+      "opp": "TB"
+     },
+     {
+      "wk": 11,
+      "opp": "NO"
+     },
+     {
+      "wk": 12,
+      "opp": "@DET"
+     },
+     {
+      "wk": 13,
+      "opp": "JAX"
+     },
+     {
+      "wk": 14,
+      "opp": "@MIA"
+     }
+    ],
+    "vals": [
+     63,
+     32,
+     61,
+     63,
+     47,
+     95,
+     130,
+     56,
+     97,
+     10,
+     44,
+     35,
+     61
+    ],
+    "ladder": [
+     {
+      "line": 25,
+      "hit": 12,
+      "stars": 4.5
+     },
+     {
+      "line": 30,
+      "hit": 12,
+      "stars": 4.5
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 40,
+     "hit": 10
+    },
+    "gameday": 0.5,
+    "pros": [
+     "Cleared 30+ in 12 of 13 games.",
+     "Averages 61.1 receiving yards a game (median 61).",
+     "Cleared it in each of his last 3 games.",
+     "Steady volume: 6.7 targets a game.",
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 11 vs NO (10).",
+     "Swingy: anywhere from 10 to 130 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "CHI",
+    "nick": "Bears",
+    "player": "Rome Odunze",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 2,
+      "opp": "MIN"
+     },
+     {
+      "wk": 3,
+      "opp": "PHI"
+     },
+     {
+      "wk": 4,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 5,
+      "opp": "@GB"
+     },
+     {
+      "wk": 6,
+      "opp": "@ATL"
+     },
+     {
+      "wk": 7,
+      "opp": "NE"
+     },
+     {
+      "wk": 8,
+      "opp": "@SEA"
+     },
+     {
+      "wk": 9,
+      "opp": "TB"
+     },
+     {
+      "wk": 11,
+      "opp": "NO"
+     },
+     {
+      "wk": 12,
+      "opp": "@DET"
+     },
+     {
+      "wk": 13,
+      "opp": "JAX"
+     },
+     {
+      "wk": 14,
+      "opp": "@MIA"
+     }
+    ],
+    "vals": [
+     52,
+     43,
+     44,
+     94,
+     40,
+     39,
+     69,
+     87,
+     60,
+     45,
+     87,
+     129,
+     63
+    ],
+    "ladder": [
+     {
+      "line": 30,
+      "hit": 13,
+      "stars": 5.0
+     },
+     {
+      "line": 40,
+      "hit": 12,
+      "stars": 4.5
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 50,
+     "hit": 8
+    },
+    "gameday": 0.5,
+    "pros": [
+     "Cleared 40+ in 12 of 13 games.",
+     "Averages 65.5 receiving yards a game (median 60).",
+     "Cleared it in each of his last 7 games.",
+     "Steady volume: 5.9 targets a game.",
+     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 6 vs ATL (39).",
+     "Swingy: anywhere from 39 to 129 this season."
+    ],
+    "status": ""
+   },
+   {
     "team": "BUF",
     "nick": "Bills",
     "player": "James Cook",
@@ -972,114 +1325,6 @@
     "status": ""
    },
    {
-    "team": "CHI",
-    "nick": "Bears",
-    "player": "Luther Burden III",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 2,
-      "opp": "MIN"
-     },
-     {
-      "wk": 3,
-      "opp": "PHI"
-     },
-     {
-      "wk": 4,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 5,
-      "opp": "@GB"
-     },
-     {
-      "wk": 6,
-      "opp": "@ATL"
-     },
-     {
-      "wk": 7,
-      "opp": "NE"
-     },
-     {
-      "wk": 8,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 9,
-      "opp": "TB"
-     },
-     {
-      "wk": 11,
-      "opp": "NO"
-     },
-     {
-      "wk": 12,
-      "opp": "@DET"
-     },
-     {
-      "wk": 13,
-      "opp": "JAX"
-     },
-     {
-      "wk": 14,
-      "opp": "@MIA"
-     }
-    ],
-    "vals": [
-     5,
-     3,
-     7,
-     4,
-     4,
-     8,
-     4,
-     7,
-     7,
-     2,
-     3,
-     5,
-     2
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 13,
-      "stars": 4.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 3,
-      "hit": 11
-     }
-    ],
-    "next": {
-     "line": 4,
-     "hit": 9
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 2+ in all 13 games.",
-     "Averages 4.7 receptions a game (median 4).",
-     "Steady volume: 6.7 targets a game.",
-     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
-    ],
-    "cons": [
-     "Closest call: 2 vs NO in Week 11.",
-     "Swingy: anywhere from 2 to 8 this season.",
-     "Trending down: 3.5 a game over his last two, below his 4.7 average."
-    ],
-    "status": ""
-   },
-   {
     "team": "BUF",
     "nick": "Bills",
     "player": "Josh Allen",
@@ -1400,119 +1645,11 @@
    {
     "team": "CHI",
     "nick": "Bears",
-    "player": "Luther Burden III",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 2,
-      "opp": "MIN"
-     },
-     {
-      "wk": 3,
-      "opp": "PHI"
-     },
-     {
-      "wk": 4,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 5,
-      "opp": "@GB"
-     },
-     {
-      "wk": 6,
-      "opp": "@ATL"
-     },
-     {
-      "wk": 7,
-      "opp": "NE"
-     },
-     {
-      "wk": 8,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 9,
-      "opp": "TB"
-     },
-     {
-      "wk": 11,
-      "opp": "NO"
-     },
-     {
-      "wk": 12,
-      "opp": "@DET"
-     },
-     {
-      "wk": 13,
-      "opp": "JAX"
-     },
-     {
-      "wk": 14,
-      "opp": "@MIA"
-     }
-    ],
-    "vals": [
-     63,
-     32,
-     61,
-     63,
-     47,
-     95,
-     130,
-     56,
-     97,
-     10,
-     44,
-     35,
-     61
-    ],
-    "ladder": [
-     {
-      "line": 25,
-      "hit": 12,
-      "stars": 4.0
-     },
-     {
-      "line": 30,
-      "hit": 12,
-      "stars": 4.0
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 40,
-     "hit": 10
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 30+ in 12 of 13 games.",
-     "Averages 61.1 receiving yards a game (median 61).",
-     "Cleared it in each of his last 3 games.",
-     "Steady volume: 6.7 targets a game.",
-     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 11 vs NO (10).",
-     "Swingy: anywhere from 10 to 130 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "CHI",
-    "nick": "Bears",
     "player": "Rome Odunze",
     "pos": "WR",
     "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
+    "market": "Receptions",
+    "key": "rec",
     "games": [
      {
       "wk": 1,
@@ -1568,48 +1705,48 @@
      }
     ],
     "vals": [
-     52,
-     43,
-     44,
-     94,
-     40,
-     39,
-     69,
-     87,
-     60,
-     45,
-     87,
-     129,
-     63
+     2,
+     3,
+     3,
+     6,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     6,
+     5,
+     4
     ],
     "ladder": [
      {
-      "line": 30,
+      "line": 2,
       "hit": 13,
       "stars": 5.0
      },
      {
-      "line": 40,
+      "line": 3,
       "hit": 12,
       "stars": 4.0
      }
     ],
     "extra": [],
     "next": {
-     "line": 50,
+     "line": 4,
      "hit": 8
     },
-    "gameday": 0.0,
+    "gameday": 0.5,
     "pros": [
-     "Cleared 40+ in 12 of 13 games.",
-     "Averages 65.5 receiving yards a game (median 60).",
-     "Cleared it in each of his last 7 games.",
+     "Cleared 3+ in 12 of 13 games.",
+     "Averages 3.9 receptions a game (median 4).",
+     "Cleared it in each of his last 12 games.",
      "Steady volume: 5.9 targets a game.",
      "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
-     "Missed in Week 6 vs ATL (39).",
-     "Swingy: anywhere from 39 to 129 this season."
+     "Missed in Week 1 vs CAR (2).",
+     "Swingy: anywhere from 2 to 6 this season."
     ],
     "status": ""
    },
@@ -1695,6 +1832,7 @@
      "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
+     "Starting receiver out: Colston Loveland (TE).",
      "Missed in Week 2 vs MIN (0).",
      "Swingy: anywhere from 0 to 3 this season."
     ],
@@ -1895,114 +2033,6 @@
    {
     "team": "CHI",
     "nick": "Bears",
-    "player": "Rome Odunze",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 2,
-      "opp": "MIN"
-     },
-     {
-      "wk": 3,
-      "opp": "PHI"
-     },
-     {
-      "wk": 4,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 5,
-      "opp": "@GB"
-     },
-     {
-      "wk": 6,
-      "opp": "@ATL"
-     },
-     {
-      "wk": 7,
-      "opp": "NE"
-     },
-     {
-      "wk": 8,
-      "opp": "@SEA"
-     },
-     {
-      "wk": 9,
-      "opp": "TB"
-     },
-     {
-      "wk": 11,
-      "opp": "NO"
-     },
-     {
-      "wk": 12,
-      "opp": "@DET"
-     },
-     {
-      "wk": 13,
-      "opp": "JAX"
-     },
-     {
-      "wk": 14,
-      "opp": "@MIA"
-     }
-    ],
-    "vals": [
-     2,
-     3,
-     3,
-     6,
-     3,
-     3,
-     4,
-     4,
-     4,
-     4,
-     6,
-     5,
-     4
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 13,
-      "stars": 4.5
-     },
-     {
-      "line": 3,
-      "hit": 12,
-      "stars": 3.5
-     }
-    ],
-    "extra": [],
-    "next": {
-     "line": 4,
-     "hit": 8
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 3+ in 12 of 13 games.",
-     "Averages 3.9 receptions a game (median 4).",
-     "Cleared it in each of his last 12 games.",
-     "Steady volume: 5.9 targets a game.",
-     "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 1 vs CAR (2).",
-     "Swingy: anywhere from 2 to 6 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "CHI",
-    "nick": "Bears",
     "player": "Caleb Williams",
     "pos": "QB",
     "cat": "Passing",
@@ -2092,6 +2122,7 @@
      "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
+     "Starting receiver out: Colston Loveland (TE).",
      "Missed in Week 2 vs MIN (138)."
     ],
     "status": ""
@@ -2182,6 +2213,7 @@
      "The Bills rank 20th of 32 against the pass, allowing 241 passing yards a game."
     ],
     "cons": [
+     "Starting receiver out: Colston Loveland (TE).",
      "Missed in Week 14 vs MIA (13).",
      "Trending down: 15.0 a game over his last two, below his 20.9 average."
     ],
@@ -2386,16 +2418,16 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 30,
-   "wind": 12,
-   "gust": 26,
-   "rain": 0.0,
-   "snow": 0.0,
-   "pop": 8
+   "temp": 29,
+   "wind": 11,
+   "gust": 31,
+   "rain": 0,
+   "snow": 0,
+   "pop": 13
   },
   "conditions": [
-   "Game-day forecast at kickoff: 30°F, wind 12 mph (gusts 26), 8% chance of precipitation. Nothing in it changes the ratings.",
-   "Final injury report: not out yet (usually Friday); ratings will update with it."
+   "Game-day forecast at kickoff: 29°F, wind 11 mph (gusts 31), 13% chance of precipitation. Nothing in it changes the ratings.",
+   "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
  },
@@ -2505,7 +2537,7 @@
  },
  "lines": {
   "gameId": "2026_15_CHI_BUF",
-  "book": "Draft Kings",
+  "book": "DraftKings",
   "cur": {
    "spread": -3.0,
    "total": 56.5,
@@ -2600,19 +2632,19 @@
     "loss": 99.9
    },
    "seed1": {
-    "now": 73.0,
-    "win": 80.5,
+    "now": 72.4,
+    "win": 79.6,
     "loss": 61.9
    },
    "conf": {
-    "now": 34.5,
-    "win": 36.0,
-    "loss": 32.2
+    "now": 33.5,
+    "win": 35.1,
+    "loss": 31.2
    },
    "sb": {
-    "now": 17.9,
-    "win": 18.6,
-    "loss": 16.9
+    "now": 17.2,
+    "win": 18.2,
+    "loss": 15.7
    }
   },
   "winProb": 59.1,
