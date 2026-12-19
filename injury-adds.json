@@ -1,3 +1,25 @@
-{"gameId": "2026_12_KC_BUF",
- "bills": [{"name": "Dalton Kincaid", "pos": "TE", "injury": "Thumb, Ankle", "status": "Questionable"}],
- "opp": []}
+{
+ "gameId": "2026_15_CHI_BUF",
+ "_note": "2026-12-18: positions set to the Bills' official roster labels (feed had Rousseau LB, Oliver DE, Bernard DT).",
+ "bills": [
+  {
+   "name": "Greg Rousseau",
+   "pos": "OLB",
+   "injury": "Knee",
+   "status": "Questionable"
+  },
+  {
+   "name": "Ed Oliver",
+   "pos": "DL",
+   "injury": "Not injury related - resting player",
+   "status": "DNP"
+  },
+  {
+   "name": "Terrel Bernard",
+   "pos": "ILB",
+   "injury": "Not injury related - resting player",
+   "status": "DNP"
+  }
+ ],
+ "opp": []
+}

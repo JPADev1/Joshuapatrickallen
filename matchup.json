@@ -36,24 +36,24 @@
    },
    {
     "name": "Greg Rousseau",
-    "pos": "LB",
+    "pos": "OLB",
     "injury": "Knee",
     "status": "Questionable",
     "game": true
    },
    {
     "name": "Ed Oliver",
-    "pos": "DE",
+    "pos": "DL",
     "injury": "Not injury related - resting player",
     "status": "DNP",
-    "game": false
+    "game": true
    },
    {
     "name": "Terrel Bernard",
-    "pos": "DT",
+    "pos": "ILB",
     "injury": "Not injury related - resting player",
     "status": "DNP",
-    "game": false
+    "game": true
    },
    {
     "name": "DJ Moore",
