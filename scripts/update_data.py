@@ -25,7 +25,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(REPO, "data")
 CACHE = os.environ.get("NFL_CACHE", "")  # optional folder of already-downloaded files (for testing)
 
 # Career playoff totals through the 2025 season, from nflverse (2019-2025 playoffs).
-POST_BASE = {"games": 15, "yds": 3915, "td": 29, "rushTD": 9}
+POST_BASE = {"games": 15, "yds": 3915, "td": 29, "rushTD": 9, "rushAtt": 135, "rushYds": 767}
 # Old team codes that are the same franchise today.
 SAME = {"OAK": "LV", "SD": "LAC", "STL": "LA"}
 # Where the home stadium actually is, when that differs from the team's region name.
@@ -192,7 +192,9 @@ def build_allen(week_rows, sched):
     p = {"games": POST_BASE["games"] + len(post),
          "yds": POST_BASE["yds"] + int(sum(num(r, "passing_yards") for r in post)),
          "td": POST_BASE["td"] + int(sum(num(r, "passing_tds") for r in post)),
-         "rushTD": POST_BASE["rushTD"] + int(sum(num(r, "rushing_tds") for r in post))}
+         "rushTD": POST_BASE["rushTD"] + int(sum(num(r, "rushing_tds") for r in post)),
+         "rushAtt": POST_BASE["rushAtt"] + int(sum(num(r, "carries") for r in post)),
+         "rushYds": POST_BASE["rushYds"] + int(sum(num(r, "rushing_yards") for r in post))}
 
     old = load("allen-2026.json")
     if old and old.get("now"):

@@ -149,6 +149,8 @@ var RECORDS = [
   note:"Allen's total is as of January 2025. Later playoff games not yet added."},
  {cat:"Postseason", title:"Rushing touchdowns", status:"check", entries:[["Thurman Thomas",16],["Josh Allen",9]],
   note:"Allen ranks second in Bills playoff history, behind Hall of Famer Thurman Thomas (16 in 21 playoff games)."},
+ {cat:"Postseason", scope:"nfl", title:"Rushing yards per carry (min. 100 carries)", status:"verified", entries:[["Josh Allen",5.68],["Terrell Davis",5.59],["Patrick Mahomes",5.41],["Saquon Barkley",5.33]],
+  note:"NFL record. Allen: 767 yards on 135 carries in 15 playoff games. Davis: 1,140 on 204 (1996-98). Mahomes 606 on 112, Barkley 719 on 135, through the 2025 playoffs. Lamar Jackson averages more (6.8) but has 94 carries. Per StatMuse and our nflverse count."},
  {cat:"Honors", title:"NFL Most Valuable Player (AP)", status:"verified", chip:"2024 NFL MVP", entries:[["Josh Allen (2024)",1],["Thurman Thomas (1991)",1],["O.J. Simpson (1973)",1]],
   note:"Allen won the 2024 AP NFL MVP, the third Bills player to win it, after O.J. Simpson (1973) and Thurman Thomas (1991)."},
  {cat:"Honors", title:"AFC Offensive Player of the Week awards", status:"verified", entries:[["Josh Allen",20],["Jim Kelly",10],["Thurman Thomas",5]],
@@ -229,6 +231,8 @@ function applyNow(){
   setRec("Postseason","Rushing touchdowns",prt,"Allen: "+prt+" in "+pg+" playoff games, "+(prt>16?"the most in Bills playoff history, ahead of Hall of Famer Thurman Thomas (16).":prt===16?"tied with Hall of Famer Thurman Thomas (16) for the most in Bills playoff history.":"second in Bills playoff history, behind Hall of Famer Thurman Thomas (16 in 21 playoff games)."));
   if(POST){
     setRec("Postseason","Passing touchdowns",POST.td,"Allen: "+POST.td+" in "+POST.games+" playoff games, from nflverse game logs, updated automatically.");
+    if(POST.rushAtt){ var ypc=Math.round(POST.rushYds/POST.rushAtt*100)/100;
+      setRec("Postseason","Rushing yards per carry (min. 100 carries)",ypc,"NFL record"+(ypc>5.59?"":" chase")+". Allen: "+fmt(POST.rushYds)+" yards on "+POST.rushAtt+" carries in "+POST.games+" playoff games, updated automatically. Davis: 1,140 on 204 (1996-98). Mahomes 606 on 112, Barkley 719 on 135, through the 2025 playoffs. Lamar Jackson averages more (6.8) but has 94 carries. Per StatMuse and our nflverse count."); }
     setRec("Postseason","Passing yards",POST.yds,"Allen: "+fmt(POST.yds)+" in "+POST.games+" playoff games, from nflverse game logs, updated automatically. Kelly's 3,863 is his career playoff total.");
   }
   setRec("Streaks","Consecutive regular-season starts (quarterback)",BASE.starts+NOW.gs,"Allen: "+BASE.starts+" entering 2026 plus "+NOW.gs+" starts through "+th+". The streak began Nov. 25, 2018, after he missed four games as a rookie. Including playoffs it was 135 as of the 2025 finale. Favre's 297 is from my own knowledge and needs confirming. The Bills' own franchise record for consecutive starts has not been found yet.");
