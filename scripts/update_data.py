@@ -577,9 +577,10 @@ def ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
-def add_extra_watch(w, allen, extra):
-    """Records added by hand in watch-extra.json (stats-data branch), each {title, k, target, goal, done, detail?, top?}.
-    k is a career stat (passTD, rushTD, totalTD, passYds, rushYds); target is the career total that sets the mark.
+def add_extra_watch(w, allen, extra, wins=None):
+    """Records added by hand in watch-extra.json (stats-data branch), each {title, k, target, goal, done, detail?, ctx?, top?}.
+    k is a career stat (passTD, rushTD, totalTD, passYds, rushYds) or "win" (career regular-season wins as the starter);
+    target is the career total that sets the mark. A "win" item is listed only when a win in the next game reaches it.
     The item counts down live like the others, and drops off on its own once his official total reaches the target."""
     if not extra or not extra.get("items"):
         return
@@ -589,9 +590,19 @@ def add_extra_watch(w, allen, extra):
     cur["totalTD"] = cur["passTD"] + cur["rushTD"] + A["recTD"] + now.get("recTD", 0)
     unit = {"passYds": ("passing yard", "passing yards"), "passTD": ("passing TD", "passing TDs"),
             "rushYds": ("rushing yard", "rushing yards"), "rushTD": ("rushing TD", "rushing TDs"), "totalTD": ("total TD", "total TDs")}
+    if wins is not None:
+        cur["win"] = wins
     add = []
     for x in extra["items"]:
         k = x.get("k")
+        if k == "win" and k in cur and x.get("target") is not None:
+            if int(x["target"]) - cur["win"] == 1:  # one game adds at most one win
+                it = {"title": x["title"], "k": "win", "need": 1, "goal": x["goal"], "done": x["done"],
+                      "detail": (x.get("detail") or f"A win {x['goal']}.").replace("{have}", str(cur["win"]))}
+                if x.get("ctx"):
+                    it["ctx"] = x["ctx"]
+                add.append((x.get("top", True), it))
+            continue
         if k not in cur or x.get("target") is None:
             continue
         need = int(x["target"]) - cur[k]
@@ -1536,7 +1547,7 @@ def main():
             else:
                 w = build_watch(allen, ranks, week26, m)
             try:  # hand-added records (watch-extra.json on the stats-data branch; editing it never redeploys the site)
-                add_extra_watch(w, allen, load("watch-extra.json"))
+                add_extra_watch(w, allen, load("watch-extra.json"), ranks.get("allen", {}).get("wins"))
             except Exception as e:
                 print("extra watch items skipped:", e)
             m["watch"] = w
