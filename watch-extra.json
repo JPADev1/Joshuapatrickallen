@@ -1,6 +1,15 @@
 {
- "_how": "Hand-added records watch items. Each: title, k (passTD, rushTD, totalTD, passYds, rushYds), target (the career total that sets the mark), goal (text before), done (text after it happens), optional detail ({need} and {have} fill in), optional top (false = list it last). Items drop off once his official total reaches the target. Editing this file never redeploys the site.",
+ "_how": "Hand-added records watch items. Each: title, k (passTD, rushTD, totalTD, passYds, rushYds, or win = career regular-season wins), target (the career total that sets the mark), goal (text before; for win it follows 'A win'), done (text after it happens), optional detail ({need} and {have} fill in), optional ctx (a line under a win item), optional top (false = list it last). A win item shows only when one win reaches the target. Items drop off once his official total reaches the target. Editing this file never redeploys the site.",
  "items": [
+  {
+   "title": "NFL record: youngest QB to 100 regular-season wins",
+   "k": "win",
+   "target": 100,
+   "goal": "is his 100th regular-season win, making him the youngest QB ever to get there (Patrick Mahomes was 31 years, 31 days old)",
+   "done": "Win! That's his 100th regular-season win, and at 30 he's the youngest QB in NFL history to get there. Patrick Mahomes held the mark at 31 years, 31 days old, set this October.",
+   "detail": "He has {have} regular-season wins. A win makes 100, and at 30 he'd be the youngest QB in NFL history to get there. Patrick Mahomes is the youngest now: 31 years, 31 days old when he won his 100th this October.",
+   "ctx": "It would also leave him 1 behind Jim Kelly's Bills record of 101."
+  },
   {
    "title": "NFL record: most total TDs in a player's first 10 seasons",
    "k": "totalTD",
