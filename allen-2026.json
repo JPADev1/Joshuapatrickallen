@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-19",
  "source": "nflverse weekly player stats (play-by-play based)",
  "thru": "Week 14 (Dec. 13, 2026)",
  "now": {
@@ -24,7 +24,9 @@
   "games": 15,
   "yds": 3915,
   "td": 29,
-  "rushTD": 9
+  "rushTD": 9,
+  "rushAtt": 135,
+  "rushYds": 767
  },
  "games": [
   {
