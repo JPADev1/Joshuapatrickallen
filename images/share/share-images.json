@@ -38,10 +38,10 @@
   },
   "share-bg-redhelmet": {
    "team": "BUF",
-   "subject": "Default Allen image with the red helmet: glossy Bills red shell (color sampled from the user's photo), white-red-blue-red-white center stripe, white front bumper, white facemask; royal home jersey unchanged",
+   "subject": "Allen in the red helmet (white-blue-white stripe, white facemask) and royal home jersey, holding out a football; owner-supplied art",
    "use": "Default background on red-helmet game days via theme.json bg (first: Week 15 vs Bears, 2026-12-19: red helmets, royal jerseys, white pants)",
-   "added": "2026-12-18",
-   "notes": "v2 2026-12-18 per the user's reference photo: added the thin red stripes, kept the front bumper white, deeper glossy red with smoothed shading. Generated from images/share-bg.webp. No logos added."
+   "added": "2026-12-19",
+   "notes": "v3 2026-12-19: the owner's own image (made with another tool) replaces my recolors. Nike swoosh on the left shoulder removed (inpainted, shoulder outline restored); 1122x1402 resized to 1080x1350. Original kept in originals/share-bg-redhelmet-original.png."
   }
  }
 }
