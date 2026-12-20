@@ -579,7 +579,7 @@ def ordinal(n):
 
 def add_extra_watch(w, allen, extra, wins=None):
     """Records added by hand in watch-extra.json (stats-data branch), each {title, k, target, goal, done, detail?, ctx?, top?}.
-    k is a career stat (passTD, rushTD, totalTD, passYds, rushYds) or "win" (career regular-season wins as the starter);
+    k is a career stat (passTD, rushTD, totalTD, passYds, rushYds, cmp = completions) or "win" (career regular-season wins as the starter);
     target is the career total that sets the mark. A "win" item is listed only when a win in the next game reaches it.
     The item counts down live like the others, and drops off on its own once his official total reaches the target."""
     if not extra or not extra.get("items"):
@@ -588,8 +588,11 @@ def add_extra_watch(w, allen, extra, wins=None):
     cur = {"passYds": A["passYds"] + now["yds"], "passTD": A["passTD"] + now["td"], "rushTD": A["rushTD"] + now["rushTD"],
            "rushYds": A["rushYds"] + now["rushYds"]}
     cur["totalTD"] = cur["passTD"] + cur["rushTD"] + A["recTD"] + now.get("recTD", 0)
+    if A.get("cmp") is not None:
+        cur["cmp"] = A["cmp"] + now.get("cmp", 0)
     unit = {"passYds": ("passing yard", "passing yards"), "passTD": ("passing TD", "passing TDs"),
-            "rushYds": ("rushing yard", "rushing yards"), "rushTD": ("rushing TD", "rushing TDs"), "totalTD": ("total TD", "total TDs")}
+            "rushYds": ("rushing yard", "rushing yards"), "rushTD": ("rushing TD", "rushing TDs"), "totalTD": ("total TD", "total TDs"),
+            "cmp": ("completion", "completions")}
     if wins is not None:
         cur["win"] = wins
     add = []
@@ -878,7 +881,8 @@ def espn_final(game):
 # The watch it was built from is kept in recap.json ("_src"), since the Next game page moves on to the next opponent.
 WORKER = "https://jpa-live.sterryrochester.workers.dev/"
 RECAP_UNIT = {"passTD": ("passing TD", "passing TDs"), "rushTD": ("rushing TD", "rushing TDs"), "totalTD": ("total TD", "total TDs"),
-              "passYds": ("passing yard", "passing yards"), "rushYds": ("rushing yard", "rushing yards")}
+              "passYds": ("passing yard", "passing yards"), "rushYds": ("rushing yard", "rushing yards"),
+              "cmp": ("completion", "completions")}
 
 
 def recap_items(items, s, won, nick):
@@ -886,7 +890,7 @@ def recap_items(items, s, won, nick):
     fmt = lambda n: f"{n:,}"
     unit = lambda k, n: RECAP_UNIT[k][0 if n == 1 else 1]
     vals = {"passTD": s.get("td", 0), "rushTD": s.get("rushTD", 0), "passYds": s.get("yds", 0), "rushYds": s.get("rushYds", 0),
-            "totalTD": s.get("td", 0) + s.get("rushTD", 0) + s.get("recTD", 0)}
+            "totalTD": s.get("td", 0) + s.get("rushTD", 0) + s.get("recTD", 0), "cmp": s.get("cmp", 0)}
     out = []
     for x in items:
         k, title = x.get("k"), x.get("title", "")
@@ -895,6 +899,8 @@ def recap_items(items, s, won, nick):
             tag, scope, title = "NFL first", "nfl", title[len("NFL first:"):].strip()
         elif title.startswith("NFL record:"):
             tag, scope, title = "NFL record", "nfl", title[len("NFL record:"):].strip()
+        elif title.startswith("Bills record:"):
+            tag, scope, title = "Bills record", "bills", title[len("Bills record:"):].strip()
         title = title[:1].upper() + title[1:]
         if k == "both":
             if s.get("td", 0) >= 1 and s.get("rushTD", 0) >= 1:
