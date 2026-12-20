@@ -1614,7 +1614,7 @@
  },
  "lines": {
   "gameId": "2026_16_BUF_DEN",
-  "book": "Draft Kings",
+  "book": "DraftKings",
   "cur": {
    "spread": -3.0,
    "total": 48.5,
@@ -1667,19 +1667,19 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 81.0,
+    "now": 80.7,
     "win": 99.2,
-    "loss": 55.7
+    "loss": 55.3
    },
    "conf": {
-    "now": 36.0,
-    "win": 38.9,
-    "loss": 31.9
+    "now": 35.8,
+    "win": 38.8,
+    "loss": 31.7
    },
    "sb": {
-    "now": 19.2,
-    "win": 20.8,
-    "loss": 16.9
+    "now": 19.0,
+    "win": 20.4,
+    "loss": 17.0
    }
   },
   "winProb": 58.2,
@@ -1696,6 +1696,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 56% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 55% with a loss."
  }
 }
