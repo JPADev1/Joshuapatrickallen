@@ -1,5 +1,5 @@
 {
-    "_how": "Share-card theme by game date (America/New_York). Dates in \"rivalry\" use the white rivalry-jersey look: <key>-rivalry.webp backgrounds, icy white fade, royal-blue type, jersey-style numerals. Remove the date (or leave it; it only matches that day) to go back to the usual look. Dates in \"bg\" swap the default Allen image for that day's background key (e.g. share-bg-thanksgiving); needs the share.js day-background update. share-bg-road is the white road jersey look (white jersey, royal numbers/stripes, white helmet) for road games in whites (also used for all-white days, e.g. 2026-12-13 at Packers: white helmet, jersey and pants; pants aren't in frame). share-bg-redhelmet is the red throwback helmet (red shell, white-blue-white center stripe, white facemask) with the royal home jersey, e.g. 2026-12-19 vs Bears (red helmets, royal jerseys, white pants; pants aren't in frame).",
+    "_how": "Share-card theme by game date (America/New_York). Dates in \"rivalry\" use the white rivalry-jersey look: <key>-rivalry.webp backgrounds, icy white fade, royal-blue type, jersey-style numerals. Remove the date (or leave it; it only matches that day) to go back to the usual look. Dates in \"bg\" swap the default Allen image for that day's background key (e.g. share-bg-thanksgiving); needs the share.js day-background update. share-bg-road is the white road jersey look (white jersey, royal numbers/stripes, white helmet) for road games in whites (also used for all-white days, e.g. 2026-12-13 at Packers: white helmet, jersey and pants; pants aren't in frame). share-bg-redhelmet is the red throwback helmet (red shell, white-blue-white center stripe, white facemask) with the royal home jersey, e.g. 2026-12-19 vs Bears (red helmets, royal jerseys, white pants; pants aren't in frame). share-bg-white-redhelmet is the white road jersey with the red helmet, e.g. 2026-12-25 at Broncos.",
     "rivalry": [
         "2026-11-22"
     ],
@@ -8,6 +8,7 @@
         "2026-12-06": "share-bg-road",
         "2026-12-13": "share-bg-road",
         "2026-12-19": "share-bg-redhelmet",
-        "2026-12-18": "share-bg-redhelmet"
+        "2026-12-18": "share-bg-redhelmet",
+        "2026-12-25": "share-bg-white-redhelmet"
     }
 }

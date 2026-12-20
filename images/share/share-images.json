@@ -42,6 +42,13 @@
    "use": "Default background on red-helmet game days via theme.json bg (first: Week 15 vs Bears, 2026-12-19: red helmets, royal jerseys, white pants)",
    "added": "2026-12-19",
    "notes": "v3 2026-12-19: the owner's own image (made with another tool) replaces my recolors. Nike swoosh on the left shoulder removed (inpainted, shoulder outline restored); 1122x1402 resized to 1080x1350. Original kept in originals/share-bg-redhelmet-original.png."
+  },
+  "share-bg-white-redhelmet": {
+   "team": "BUF",
+   "subject": "Allen in the white road jersey with the red helmet (white-blue-white stripe, white facemask), holding out a football",
+   "use": "Default background on red-helmet road-whites game days via theme.json bg (first: Week 16 at Broncos, 2026-12-25)",
+   "added": "2026-12-20",
+   "notes": "share-bg-road with the helmet from the owner's share-bg-redhelmet art laid in (aligned within 4 px; backdrop masked out, soft edge at the neck). No logos."
   }
  }
 }
