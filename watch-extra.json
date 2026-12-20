@@ -1,6 +1,14 @@
 {
- "_how": "Hand-added records watch items. Each: title, k (passTD, rushTD, totalTD, passYds, rushYds, or win = career regular-season wins), target (the career total that sets the mark), goal (text before; for win it follows 'A win'), done (text after it happens), optional detail ({need} and {have} fill in), optional ctx (a line under a win item), optional top (false = list it last). A win item shows only when one win reaches the target. Items drop off once his official total reaches the target. Editing this file never redeploys the site.",
+ "_how": "Hand-added records watch items. Each: title (start with \"Bills record:\", \"NFL record:\" or \"NFL first:\" to tag it in the recap), k (passTD, rushTD, totalTD, passYds, rushYds, cmp = completions, or win = career regular-season wins), target (the career total that sets the mark), goal (text before; for win it follows 'A win'), done (text after it happens), optional detail ({need} and {have} fill in), optional ctx (a line under a win item), optional top (false = list it last). A win item shows only when one win reaches the target. Items drop off once his official total reaches the target. Editing this file never redeploys the site.",
  "items": [
+  {
+   "title": "Bills record: career pass completions",
+   "k": "cmp",
+   "target": 2875,
+   "goal": "to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history",
+   "done": "He passed Hall of Famer Jim Kelly (2,874) for the most completions in Bills history.",
+   "detail": "Needs {need} completions to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history. He has {have}."
+  },
   {
    "title": "NFL record: youngest QB to 100 regular-season wins",
    "k": "win",
