@@ -86,7 +86,7 @@
 <script src="scripts/mp4.js?v=3"></script>
 <script src="scripts/share.js?v=17"></script>
 <script src="scripts/reactions.js?v=2"></script>
-<script src="scripts/live.js?v=18"></script>
+<script src="scripts/live.js?v=19"></script>
 <script src="scripts/shutup.js?v=3"></script>
 <script src="scripts/holiday.js?v=1"></script>
 <script>
@@ -223,7 +223,8 @@ function applyNow(){
   var ppt = POST ? POST.td : 29;
   setRec("Career","Passing touchdowns, regular season + playoffs",pt+ppt,"Allen: "+pt+" regular season + "+ppt+" playoffs. Kelly: 237 regular season + 21 playoffs. Allen tied Kelly on Oct. 18, 2026, at Las Vegas.");
   setRec("Career","Passing touchdowns",pt,"Allen: "+BASE.passTD+" through 2025 plus "+NOW.td+" in "+wk+".");
-  setRec("Career","Pass completions",BASE.cmp+NOW.cmp,"Allen: "+fmt(BASE.cmp)+" through 2025 plus "+NOW.cmp+" in "+wk+".");
+  var cmpT = BASE.cmp+NOW.cmp;
+  setRec("Career","Pass completions",cmpT,(cmpT>2874?"Bills record. Allen passed Hall of Famer Jim Kelly (2,874) for the most completions in franchise history on Dec. 19, 2026, vs the Bears. ":"")+"Allen: "+fmt(BASE.cmp)+" through 2025 plus "+NOW.cmp+" in "+wk+".");
   setRec("Career","Rushing touchdowns",rt,"Allen passed Thomas in 2025; "+rt+" through "+th+" of 2026.");
   setRec("Career","Total touchdowns (passing + rushing + receiving)",tot,"Allen: "+pt+" passing + "+rt+" rushing + "+rec+" receiving, all through "+th+". The Bills media guide lists him as the franchise's all-time leader in total touchdowns. Kelly's rushing and receiving scores are not included in his bar.");
   setRec("Career","Touchdowns scored (rushing + receiving)",rt+rec,"Allen: "+rt+" rushing + "+rec+" receiving. He passed Reed and Thomas in Week 4 of 2026.");

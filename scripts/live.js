@@ -133,13 +133,13 @@
   function esc(x){ return String(x == null ? '' : x).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function fmt(v){ return Number(v).toLocaleString('en-US'); }
   var UNIT = { passTD:['passing TD','passing TDs'], rushTD:['rushing TD','rushing TDs'], totalTD:['total TD','total TDs'],
-    passYds:['passing yard','passing yards'], rushYds:['rushing yard','rushing yards'] };
+    passYds:['passing yard','passing yards'], rushYds:['rushing yard','rushing yards'], cmp:['completion','completions'] };
   // "Very close": this many or fewer left (lights come on)
-  var CLOSE = { passTD:1, rushTD:1, totalTD:1, passYds:30, rushYds:15 };
+  var CLOSE = { passTD:1, rushTD:1, totalTD:1, passYds:30, rushYds:15, cmp:3 };
   function u(k, n){ return UNIT[k][n === 1 ? 0 : 1]; }
   function liveVal(k, s){
     if(k === 'totalTD') return s.td + s.rushTD + (s.recTD || 0);
-    return { passTD:s.td, rushTD:s.rushTD, passYds:s.yds, rushYds:s.rushYds }[k] || 0;
+    return { passTD:s.td, rushTD:s.rushTD, passYds:s.yds, rushYds:s.rushYds, cmp:s.cmp }[k] || 0;
   }
   // One records-watch line during (or after) the game: {cls: 'done'|'close'|'', html}
   function liveItem(x, L){
