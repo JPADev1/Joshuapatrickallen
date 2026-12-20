@@ -1495,15 +1495,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 43,
-   "wind": 2,
-   "gust": 2,
+   "temp": 45,
+   "wind": 3,
+   "gust": 8,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 43°F, wind 2 mph (gusts 2), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 45°F, wind 3 mph (gusts 8), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -1618,8 +1618,8 @@
   "cur": {
    "spread": -3.0,
    "total": 48.5,
-   "ml": -154.0,
-   "oppMl": 130.0
+   "ml": null,
+   "oppMl": null
   },
   "open": {
    "spread": -1.5,
@@ -1646,6 +1646,12 @@
     "spread": -3.0,
     "total": 48.5,
     "ml": -154.0
+   },
+   {
+    "t": "2026-12-20T19:26Z",
+    "spread": -3.0,
+    "total": 48.5,
+    "ml": null
    }
   ]
  },
@@ -1668,21 +1674,21 @@
    },
    "seed1": {
     "now": 80.7,
-    "win": 99.2,
-    "loss": 55.3
+    "win": 99.0,
+    "loss": 54.9
    },
    "conf": {
-    "now": 35.8,
-    "win": 38.8,
-    "loss": 31.7
+    "now": 35.6,
+    "win": 37.8,
+    "loss": 32.6
    },
    "sb": {
     "now": 19.0,
-    "win": 20.4,
-    "loss": 17.0
+    "win": 19.7,
+    "loss": 18.1
    }
   },
-  "winProb": 58.2,
+  "winProb": 57.7,
   "sims": 10000,
   "asOf": "through the games of Dec. 19, 2026"
  },
