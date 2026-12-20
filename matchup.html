@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Josh Allen Stats &amp; Records Tracker">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/site.css?v=51">
+<link rel="stylesheet" href="css/site.css?v=52">
 </head>
 <body>
 <header class="hero slim"><div class="wrap">
@@ -111,8 +111,15 @@ Promise.all([load('matchup.json'),load('allen-2026.json')]).then(function(res){
   if(m.primetime){var P=document.getElementById('pt'); P.hidden=false;
     // Thanksgiving: the matchup as the title, and a Thanksgiving dinner table across the bottom of the billboard
     var tg=m.primetime.kind==='Thanksgiving', night=/^([7-9]|1[01]):\d\d p\.m\./.test(m.time||''), oppN=(m.opp&&m.opp.nick)||'';
-    var ptk=tg?(night?'Thanksgiving Primetime':'Thanksgiving'):'Primetime', ptt=tg&&oppN?(m.home?oppN+' at Bills':'Bills at '+oppN):m.primetime.title;
-    P.innerHTML=(tg?'<img class="tggar b" src="/images/garland-back.webp" alt="" width="1040" height="160">':'')
+    // Christmas: a wreath in place of the flood lights, a garland strung with C9 bulbs over the top and down the sides, presents at the bottom
+    var xm=m.primetime.kind==='Christmas'||/[?&]xmas\b/.test(location.search);
+    var ptk=tg?(night?'Thanksgiving Primetime':'Thanksgiving'):xm?(night?'Christmas Primetime':'Christmas Day'):'Primetime', ptt=(tg||xm)&&oppN?(m.home?oppN+' at Bills':'Bills at '+oppN):m.primetime.title;
+    P.classList.toggle('xmw',xm);
+    if(xm) P.innerHTML='<img class="xmwr" src="/images/xmas-wreath.webp" alt="" width="240" height="260">'
+      +'<div class="pt xm"><span class="ptk">'+ptk+'</span><b>'+esc(ptt)+'</b>'+(m.primetime.sub||m.tv?'<span class="ptn">'+esc(m.primetime.sub||m.tv)+' &middot; '+esc(m.time)+'</span>':'')+'</div>'
+      +'<img class="xmglow" src="/images/xmas-glow.webp" alt="" width="1120" height="248"><img class="xmgar" src="/images/xmas-garland.webp" alt="" width="1120" height="248">'
+      +'<img class="xmgift" src="/images/xmas-presents.webp" alt="" width="600" height="192">';
+    else P.innerHTML=(tg?'<img class="tggar b" src="/images/garland-back.webp" alt="" width="1040" height="160">':'')
       +'<div class="lamps" aria-hidden="true"><span class="rail"></span>'+[0,1,2].map(lamp).join('')+'</div>'
       +(tg?'<img class="tggar f" src="/images/garland-front.webp" alt="" width="1040" height="160">':'')
       +'<div class="pt'+(tg?' tg':'')+'"><span class="ptb" aria-hidden="true"><i></i><i></i><i></i></span><span class="ptk">'+ptk+'</span><b>'+esc(ptt)+'</b>'+(m.primetime.sub||m.tv?'<span class="ptn">'+esc(m.primetime.sub||m.tv)+' &middot; '+esc(m.time)+'</span>':'')
