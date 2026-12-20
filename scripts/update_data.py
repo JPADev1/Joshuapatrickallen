@@ -942,7 +942,9 @@ def recap_items(items, s, won, nick):
             tag = "Moved up"
             title = f"{title}: {'tied for' if ' tied ' in ' ' + text and not reached2 and not passed else 'up to'} No. {sp.group(1)}"
         line = f"{fmt(v)} {unit(k, v)} vs the {nick}"
-        if nxt:
+        if nxt and nxt['tie'] - v <= 0:
+            line += f" · Tied with {nxt['who']}; {fmt(nxt['pass'] - v)} more {unit(k, nxt['pass'] - v)} to pass"
+        elif nxt:
             line += f" · Next up: {nxt['who']}, {fmt(nxt['tie'] - v)} {unit(k, nxt['tie'] - v)} to tie"
         elif need2 is not None and not reached2:
             line += f" · {fmt(need2 - v)} more {unit(k, need2 - v)} {x.get('goal2', '')}".rstrip()
@@ -970,10 +972,16 @@ def auto_recap(w, allen, mt):
     if old.get("manual"):  # a hand-written recap wins
         return
     src = None
+    pend = load("recap-src.json") or {}  # the records watch as it stood before the last game (see keep_recap_src)
+    played = {x.get("date") for x in allen.get("games", []) if x.get("started") and x.get("result")}
     if w and w.get("held") and w.get("final"):
         src = {"gameId": w.get("gameId"), "gameday": w.get("gameday"), "items": w.get("items", []),
                "week": mt.get("week"), "opp": mt["opp"]["abbr"], "oppNick": mt["opp"]["nick"],
                "oppColor": (mt.get("colors") or {}).get("opp", ""), "home": mt.get("home")}
+    elif pend.get("gameday") in played and pend.get("gameday") != old.get("date"):
+        # the official stats came in before a job run caught the held watch with ESPN's final line (hourly runs get
+        # delayed), so build the recap from the saved pre-game watch instead of skipping the game
+        src = pend
     elif (old.get("_src") or {}).get("gameday") == old.get("date"):
         src = old["_src"]
     if not src or not src.get("gameday"):
@@ -1004,6 +1012,26 @@ def auto_recap(w, allen, mt):
     if wp:
         out["wp"] = wp
     save("recap.json", out)
+
+
+def keep_recap_src(w, mt, allen):
+    """Save the upcoming game's records watch (items as of before kickoff) to recap-src.json, so the Weekly Record Recap
+    can be built from it whenever Allen's official stats for that game arrive. Never overwrites the source of a game
+    that has been played but has no recap yet."""
+    if not w or w.get("held") or not w.get("gameday"):
+        return
+    pend = load("recap-src.json") or {}
+    played = {x.get("date") for x in allen.get("games", []) if x.get("started") and x.get("result")}
+    rec = load("recap.json") or {}
+    if pend.get("gameday") and pend["gameday"] != w["gameday"] and pend["gameday"] in played and rec.get("date") != pend["gameday"]:
+        return  # its recap hasn't been written yet
+    if w["gameday"] in played:
+        return  # that game is already in the official stats: its watch is no longer the pre-game one
+    save("recap-src.json", {"_how": "Records watch for the next game as it stood before kickoff (written by scripts/update_data.py, "
+                                    "keep_recap_src). The Weekly Record Recap is built from it once Allen's official stats for that game are in.",
+                            "gameId": w.get("gameId") or mt.get("gameId"), "gameday": w["gameday"], "items": w.get("items", []),
+                            "week": mt.get("week"), "opp": mt["opp"]["abbr"], "oppNick": mt["opp"]["nick"],
+                            "oppColor": (mt.get("colors") or {}).get("opp", ""), "home": mt.get("home")})
 
 
 # ---------- 5. 90%+ props (Next game page) ----------
@@ -1561,6 +1589,10 @@ def main():
                 auto_recap(w, allen, prev if held else m)
             except Exception as e:
                 print("weekly record recap skipped:", e)
+            try:  # remember this watch for the recap, in case the official stats beat the held watch
+                keep_recap_src(w, m, allen)
+            except Exception as e:
+                print("recap source not saved:", e)
         except Exception as e:  # never let the watch list block the rest of the page
             print("records watch skipped:", e)
         try:
