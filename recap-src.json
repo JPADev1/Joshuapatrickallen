@@ -1,0 +1,156 @@
+{
+ "_how": "Records watch for the next game as it stood before kickoff (written by scripts/update_data.py, keep_recap_src). The Weekly Record Recap is built from it once Allen's official stats for that game are in.",
+ "gameId": "2026_15_CHI_BUF",
+ "gameday": "2026-12-19",
+ "items": [
+  {
+   "title": "Bills record: career pass completions",
+   "k": "cmp",
+   "need": 10,
+   "goal": "to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history",
+   "done": "He passed Hall of Famer Jim Kelly (2,874) for the most completions in Bills history.",
+   "detail": "Needs 10 completions to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history. He has 2,865."
+  },
+  {
+   "title": "NFL record: youngest QB to 100 regular-season wins",
+   "k": "win",
+   "need": 1,
+   "goal": "is his 100th regular-season win, making him the youngest QB ever to get there (Patrick Mahomes was 31 years, 31 days old)",
+   "done": "Win! That's his 100th regular-season win, and at 30 he's the youngest QB in NFL history to get there. Patrick Mahomes held the mark at 31 years, 31 days old, set this October.",
+   "detail": "He has 99 regular-season wins. A win makes 100, and at 30 he'd be the youngest QB in NFL history to get there. Patrick Mahomes is the youngest now: 31 years, 31 days old when he won his 100th this October.",
+   "ctx": "It would also leave him 1 behind Jim Kelly's Bills record of 101."
+  },
+  {
+   "title": "NFL career total touchdowns",
+   "detail": "Needs 1 total TD (career high in a game: 6). Ties John Elway (334) for No. 15; 2 passes him.",
+   "k": "totalTD",
+   "need": 1,
+   "goal": "to tie John Elway (334) for No. 15",
+   "done": "He tied John Elway (334) for No. 15.",
+   "next": [
+    {
+     "who": "Kirk Cousins (345)",
+     "spot": 14,
+     "tie": 12,
+     "pass": 13
+    },
+    {
+     "who": "Eli Manning (373)",
+     "spot": 13,
+     "tie": 40,
+     "pass": 41
+    },
+    {
+     "who": "Fran Tarkenton (374)",
+     "spot": 12,
+     "tie": 41,
+     "pass": 42
+    }
+   ],
+   "need2": 2,
+   "goal2": "to pass him",
+   "done2": "He passed John Elway (334) and moved up to No. 15."
+  },
+  {
+   "title": "NFL record: most wins by a QB in his first 9 seasons",
+   "detail": "He has 99 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 100.",
+   "k": "win",
+   "need": 1,
+   "goal": "extends his record to 100",
+   "ctx": "Russell Wilson is 2nd with 98 (2012-20).",
+   "done": "Win! He extends his NFL record to 100 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
+   "st": "Most regular-season wins by a QB in his first 9 seasons",
+   "sb": "100",
+   "sk": "Wins as a starter, 2018-26",
+   "sl": "Russell Wilson is 2nd with 98 (2012-20)",
+   "wst": "A win extends his record for most regular-season wins by a QB in his first 9 seasons",
+   "wsb": "100",
+   "wsk": "Josh Allen vs the Bears today",
+   "wsl": "Now 99 · Russell Wilson is 2nd with 98 (2012-20)"
+  },
+  {
+   "title": "NFL record: games with a passing TD and a rushing TD",
+   "detail": "Needs at least one of each to extend his record to 58 (regular season). Next closest: Cam Newton, 45.",
+   "k": "both",
+   "need": 1,
+   "goal": "to extend his record to 58",
+   "ctx": "Next closest: Cam Newton, 45.",
+   "done": "Record extended to 58 games (regular season). Next closest: Cam Newton, 45."
+  },
+  {
+   "title": "NFL career passing touchdowns",
+   "detail": "Needs 2 passing TDs (career high in a game: 5). Ties Y.A. Tittle (242) for No. 34; 3 passes him.",
+   "k": "passTD",
+   "need": 2,
+   "goal": "to tie Y.A. Tittle (242) for No. 34",
+   "done": "He tied Y.A. Tittle (242) for No. 34.",
+   "next": [
+    {
+     "who": "John Hadl (244)",
+     "spot": 33,
+     "tie": 4,
+     "pass": 5
+    },
+    {
+     "who": "Boomer Esiason (247)",
+     "spot": 32,
+     "tie": 7,
+     "pass": 8
+    },
+    {
+     "who": "Tony Romo (248)",
+     "spot": 31,
+     "tie": 8,
+     "pass": 9
+    }
+   ],
+   "need2": 3,
+   "goal2": "to pass him",
+   "done2": "He passed Y.A. Tittle (242) and moved up to No. 34."
+  },
+  {
+   "title": "Record against the Bears",
+   "detail": "A win makes him 2-0 as a starter against them in the regular season.",
+   "k": "win",
+   "need": 1,
+   "goal": "to go 2-0 against them",
+   "done": "Win! He's 2-0 as a starter against the Bears in the regular season."
+  },
+  {
+   "title": "NFL career passing yards",
+   "detail": "Needs 279 passing yards (career high in a game: 424). Ties Phil Simms (33,462) for No. 44; 280 passes him.",
+   "k": "passYds",
+   "need": 279,
+   "goal": "to tie Phil Simms (33,462) for No. 44",
+   "done": "He tied Phil Simms (33,462) for No. 44.",
+   "next": [
+    {
+     "who": "John Hadl (33,503)",
+     "spot": 43,
+     "tie": 320,
+     "pass": 321
+    },
+    {
+     "who": "the No. 42 mark (34,183)",
+     "spot": 42,
+     "tie": 1000,
+     "pass": 1001
+    },
+    {
+     "who": "Steve DeBerg (34,241)",
+     "spot": 41,
+     "tie": 1058,
+     "pass": 1059
+    }
+   ],
+   "need2": 280,
+   "goal2": "to pass him",
+   "done2": "He passed Phil Simms (33,462) and moved up to No. 44."
+  }
+ ],
+ "week": 15,
+ "opp": "CHI",
+ "oppNick": "Bears",
+ "oppColor": "#0B162A",
+ "home": true
+}
