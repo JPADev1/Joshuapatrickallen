@@ -419,6 +419,10 @@ def significance(reg, info, game, odds):
         return {"rec": r, "bestNFL": bp > best + 1e-9, "tiedBestNFL": abs(bp - best) < 1e-9, "seed": seed,
                 "divFirst": dorder[0] == BILLS, "divLead": lead, "divRival": info[second]["nick"] if dorder[0] == BILLS else info[dorder[0]]["nick"]}
     now = facts(T, None); W = facts(after(True), True); L = facts(after(False), False)
+    # division already won: no division rival can catch the Bills even by winning out (ties and tiebreakers ignored)
+    left = lambda t: sum(1 for g in reg if g["home_score"] == "" and t in (g["home_team"], g["away_team"]))
+    bw = wl(T, BILLS)[0]
+    clinched = all(wl(T, t)[0] + left(t) < bw for t in info if t != BILLS and info[t]["div"] == div)
     on = info[opp]["nick"]; ow, ol, _ = wl(T, opp)
 
     def seed_txt(s): return f"the AFC's No. {s} seed" if s else "outside the AFC playoff field"
@@ -439,6 +443,8 @@ def significance(reg, info, game, odds):
             g = W["divLead"]
             if not now["divFirst"]:
                 s += f" It would put them in 1st place in the {div}" + (f", {g:g} game{'s' if g != 1 else ''} ahead of the {W['divRival']}." if g > 0 else ", holding the tiebreaker.")
+            elif clinched:
+                s += f" Their {div} lead would grow to an irrelevant number because the Bills are the {game['season']} {div} Champions!"
             elif g > now["divLead"]:
                 s += f" Their {div} lead would grow to {g:g} game{'s' if g != 1 else ''} over the {W['divRival']}."
         if ol <= 1 and ow >= 4:
