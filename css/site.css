@@ -891,7 +891,9 @@ html.shr-open{overflow:hidden}
 .pill-m .hof-j{margin:0 .05em 0 .25em;width:1.05em;height:1.05em;vertical-align:-.18em}
 /* Christmas (scripts/xmas_decor.py renders the images): a wreath where the flood lights hang, a pine garland strung with
    C9 bulbs across the top and draped down the sides, the bulbs' glow on the sign, and a pile of presents on the snow below */
-.ptw.xmw{padding-top:9%}
+.ptw.xmw{padding-top:0}
+/* the room above the sign for the wreath: a spacer sized off the billboard's own width (padding % on .ptw would use the header's width) */
+.ptw.xmw::before{content:"";display:block;padding-top:9%}
 .ptw.xmw .xmwr{position:absolute;left:42%;top:0;width:16%;height:auto;z-index:4;pointer-events:none}
 .ptw.xmw .xmgar,.ptw.xmw .xmglow{position:absolute;left:-3.846%;width:107.69%;height:auto;top:0;margin-top:6.308%;pointer-events:none}
 .ptw.xmw .xmgar{z-index:3}
@@ -899,3 +901,5 @@ html.shr-open{overflow:hidden}
 .ptw.xmw .xmgift{position:absolute;right:-4%;bottom:0;width:40%;height:auto;transform:translateY(13%);z-index:4;pointer-events:none}
 .pt.xm{padding:6.6% 16px 7%;background:radial-gradient(60% 80% at 50% 0%,rgba(255,214,160,.18),transparent 70%),linear-gradient(180deg,#0a0e1c,#14204a)}
 .ptw.xmw .ptcap{display:none}
+/* the falling snow reaches past the billboard's edges; keep it from widening the page on phones */
+header.hero{overflow-x:clip}
