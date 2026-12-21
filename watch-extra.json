@@ -2,6 +2,15 @@
  "_how": "Hand-added records watch items. Each: title (start with \"Bills record:\", \"NFL record:\" or \"NFL first:\" to tag it in the recap), k (passTD, rushTD, totalTD, passYds, rushYds, cmp = completions, or win = career regular-season wins), target (the career total that sets the mark), goal (text before; for win it follows 'A win'), done (text after it happens), optional detail ({need} and {have} fill in), optional ctx (a line under a win item), optional top (false = list it last). A win item shows only when one win reaches the target. Items drop off once his official total reaches the target. Editing this file never redeploys the site.",
  "items": [
   {
+   "title": "Bills record: career wins as a starter",
+   "k": "win",
+   "target": 101,
+   "goal": "ties Hall of Famer Jim Kelly (101) for the most regular-season wins in Bills history",
+   "done": "Win! That's his 101st regular-season win, tying Hall of Famer Jim Kelly for the most in Bills history.",
+   "detail": "He has {have} regular-season wins as the Bills' starter. A win makes 101, tying Hall of Famer Jim Kelly for the most in franchise history.",
+   "ctx": "Kelly won 101 from 1986 to 1996. One more win after this one and the record is Allen's alone."
+  },
+  {
    "title": "Bills record: career pass completions",
    "k": "cmp",
    "target": 2875,
