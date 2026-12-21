@@ -524,6 +524,14 @@
     "ctx": "Kelly won 101 from 1986 to 1996. One more win after this one and the record is Allen's alone."
    },
    {
+    "title": "NFL record: most seasons with 40+ total TDs",
+    "k": "totalTD",
+    "need": 4,
+    "goal": "for 40 this season, tying Aaron Rodgers (6) for the most 40-TD seasons in NFL history",
+    "done": "40 total TDs this season! That's his 6th 40-TD season, tying Aaron Rodgers for the most in NFL history.",
+    "detail": "Needs 4 total TDs (passing, rushing or receiving) to reach 40 this season. A 6th 40-TD season ties Aaron Rodgers for the most in NFL history; Allen's first five came in a row (2020-24)."
+   },
+   {
     "title": "NFL career passing yards",
     "detail": "Needs 24 passing yards (career high in a game: 424). Ties John Hadl (33,503) for No. 43; 25 passes him.",
     "k": "passYds",
@@ -2015,7 +2023,7 @@
  },
  "lines": {
   "gameId": "2026_16_BUF_DEN",
-  "book": "Draft Kings",
+  "book": "DraftKings",
   "cur": {
    "spread": -3.5,
    "total": 49.5,
