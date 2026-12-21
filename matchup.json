@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "gameId": "2026_16_BUF_DEN",
  "week": 16,
  "label": "Week 16",
@@ -11,7 +11,7 @@
   "name": "Denver Broncos",
   "abbr": "DEN",
   "nick": "Broncos",
-  "record": "10-3"
+  "record": "11-3"
  },
  "home": false,
  "gameday": "2026-12-25",
@@ -275,7 +275,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 20, 2026",
+  "asOf": "Dec. 21, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -288,7 +288,7 @@
     },
     "opp": {
      "v": 24,
-     "rank": 13
+     "rank": 12
     }
    },
    {
@@ -301,7 +301,7 @@
     },
     "opp": {
      "v": 21,
-     "rank": 9
+     "rank": 11
     }
    },
    {
@@ -313,8 +313,8 @@
      "rank": 11
     },
     "opp": {
-     "v": 208,
-     "rank": 27
+     "v": 217,
+     "rank": 24
     }
    },
    {
@@ -323,11 +323,11 @@
     "dec": 0,
     "bills": {
      "v": 252,
-     "rank": 28
+     "rank": 27
     },
     "opp": {
      "v": 230,
-     "rank": 13
+     "rank": 11
     }
    },
    {
@@ -339,7 +339,7 @@
      "rank": 1
     },
     "opp": {
-     "v": 94,
+     "v": 92,
      "rank": 27
     }
    },
@@ -352,8 +352,8 @@
      "rank": 8
     },
     "opp": {
-     "v": 120,
-     "rank": 20
+     "v": 124,
+     "rank": 24
     }
    },
    {
@@ -375,11 +375,11 @@
     "dec": 0,
     "bills": {
      "v": 34,
-     "rank": 17
+     "rank": 16
     },
     "opp": {
-     "v": 37,
-     "rank": 5
+     "v": 42,
+     "rank": 3
     }
    },
    {
@@ -388,11 +388,11 @@
     "dec": 0,
     "bills": {
      "v": 14,
-     "rank": 25
+     "rank": 26
     },
     "opp": {
-     "v": 8,
-     "rank": 11
+     "v": 10,
+     "rank": 15
     }
    },
    {
@@ -404,7 +404,7 @@
      "rank": 21
     },
     "opp": {
-     "v": 9,
+     "v": 10,
      "rank": 16
     }
    }
@@ -492,10 +492,16 @@
    "opp": "Jets",
    "home": false,
    "result": "W 24-22"
+  },
+  {
+   "week": 15,
+   "opp": "Raiders",
+   "home": false,
+   "result": "W 31-30"
   }
  ],
  "watch": {
-  "asOf": "Dec. 20, 2026",
+  "asOf": "Dec. 21, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -508,6 +514,15 @@
   "opp": "Broncos",
   "home": false,
   "items": [
+   {
+    "title": "Bills record: career wins as a starter",
+    "k": "win",
+    "need": 1,
+    "goal": "ties Hall of Famer Jim Kelly (101) for the most regular-season wins in Bills history",
+    "done": "Win! That's his 101st regular-season win, tying Hall of Famer Jim Kelly for the most in Bills history.",
+    "detail": "He has 100 regular-season wins as the Bills' starter. A win makes 101, tying Hall of Famer Jim Kelly for the most in franchise history.",
+    "ctx": "Kelly won 101 from 1986 to 1996. One more win after this one and the record is Allen's alone."
+   },
    {
     "title": "NFL career passing yards",
     "detail": "Needs 24 passing yards (career high in a game: 424). Ties John Hadl (33,503) for No. 43; 25 passes him.",
@@ -607,7 +622,7 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 20, 2026",
+  "asOf": "Dec. 21, 2026",
   "items": [
    {
     "team": "BUF",
@@ -717,7 +732,7 @@
      "Cleared 50+ in all 14 games.",
      "Averages 102.9 rushing yards a game (median 101.5).",
      "Steady workload: 20.7 carries a game.",
-     "The Broncos rank 20th of 32 against the run, allowing 120 rushing yards a game."
+     "The Broncos rank 24th of 32 against the run, allowing 124 rushing yards a game."
     ],
     "cons": [
      "Closest call: 53 vs NE in Week 13.",
@@ -828,7 +843,7 @@
     "pros": [
      "Cleared 12+ in all 14 games.",
      "Averages 20.7 rushing attempts a game (median 21).",
-     "The Broncos rank 20th of 32 against the run, allowing 120 rushing yards a game."
+     "The Broncos rank 24th of 32 against the run, allowing 124 rushing yards a game."
     ],
     "cons": [
      "Closest call: 12 vs NE in Week 4."
@@ -895,6 +910,10 @@
      {
       "wk": 14,
       "opp": "@NYJ"
+     },
+     {
+      "wk": 15,
+      "opp": "@LV"
      }
     ],
     "vals": [
@@ -910,33 +929,225 @@
      19,
      22,
      23,
-     24
+     24,
+     30
     ],
     "ladder": [
      {
       "line": 12,
-      "hit": 13,
+      "hit": 14,
       "stars": 5.0
      },
      {
       "line": 15,
-      "hit": 13,
+      "hit": 14,
       "stars": 4.5
      }
     ],
     "extra": [],
     "next": {
      "line": 18,
-     "hit": 8
+     "hit": 9
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 15+ in all 13 games.",
-     "Averages 20.2 completions a game (median 20).",
-     "The Bills rank 28th of 32 against the pass, allowing 252 passing yards a game."
+     "Cleared 15+ in all 14 games.",
+     "Averages 20.9 completions a game (median 21).",
+     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
     ],
     "cons": [
      "Closest call: 15 vs ARI in Week 7."
+    ],
+    "status": ""
+   },
+   {
+    "team": "DEN",
+    "nick": "Broncos",
+    "player": "Pat Bryant",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@KC"
+     },
+     {
+      "wk": 2,
+      "opp": "JAX"
+     },
+     {
+      "wk": 3,
+      "opp": "LA"
+     },
+     {
+      "wk": 4,
+      "opp": "@SF"
+     },
+     {
+      "wk": 9,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 11,
+      "opp": "LV"
+     },
+     {
+      "wk": 12,
+      "opp": "@PIT"
+     },
+     {
+      "wk": 13,
+      "opp": "MIA"
+     },
+     {
+      "wk": 14,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 15,
+      "opp": "@LV"
+     }
+    ],
+    "vals": [
+     4,
+     0,
+     2,
+     3,
+     4,
+     3,
+     4,
+     8,
+     4,
+     7
+    ],
+    "ladder": [
+     {
+      "line": 2,
+      "hit": 9,
+      "stars": 4.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 3,
+      "hit": 8
+     }
+    ],
+    "next": {
+     "line": 4,
+     "hit": 6
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 2+ in 9 of 10 games.",
+     "Averages 3.9 receptions a game (median 4).",
+     "Cleared it in each of his last 8 games.",
+     "Steady volume: 5.1 targets a game.",
+     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 2 vs JAX (0).",
+     "Swingy: anywhere from 0 to 8 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "DEN",
+    "nick": "Broncos",
+    "player": "Pat Bryant",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@KC"
+     },
+     {
+      "wk": 2,
+      "opp": "JAX"
+     },
+     {
+      "wk": 3,
+      "opp": "LA"
+     },
+     {
+      "wk": 4,
+      "opp": "@SF"
+     },
+     {
+      "wk": 9,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 11,
+      "opp": "LV"
+     },
+     {
+      "wk": 12,
+      "opp": "@PIT"
+     },
+     {
+      "wk": 13,
+      "opp": "MIA"
+     },
+     {
+      "wk": 14,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 15,
+      "opp": "@LV"
+     }
+    ],
+    "vals": [
+     42,
+     0,
+     44,
+     47,
+     56,
+     32,
+     42,
+     115,
+     79,
+     84
+    ],
+    "ladder": [
+     {
+      "line": 25,
+      "hit": 9,
+      "stars": 4.5
+     },
+     {
+      "line": 30,
+      "hit": 9,
+      "stars": 4.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 40,
+      "hit": 8
+     }
+    ],
+    "next": {
+     "line": 50,
+     "hit": 4
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 30+ in 9 of 10 games.",
+     "Averages 54.1 receiving yards a game (median 45.5).",
+     "Cleared it in each of his last 8 games.",
+     "Steady volume: 5.1 targets a game.",
+     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 2 vs JAX (0).",
+     "Swingy: anywhere from 0 to 115 this season."
     ],
     "status": ""
    },
@@ -1039,7 +1250,7 @@
      "Cleared 4+ in 13 of 14 games.",
      "Averages 7.0 rushing attempts a game (median 7).",
      "Cleared it in each of his last 4 games.",
-     "The Broncos rank 20th of 32 against the run, allowing 120 rushing yards a game."
+     "The Broncos rank 24th of 32 against the run, allowing 124 rushing yards a game."
     ],
     "cons": [
      "Missed in Week 11 vs MIA (0).",
@@ -1155,7 +1366,7 @@
     ],
     "cons": [
      "Missed in Week 3 vs LAC (1).",
-     "The Broncos rank 13th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
      "Swingy: anywhere from 1 to 9 this season."
     ],
     "status": ""
@@ -1268,7 +1479,7 @@
     ],
     "cons": [
      "Missed in Week 3 vs LAC (6).",
-     "The Broncos rank 13th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
      "Swingy: anywhere from 6 to 130 this season."
     ],
     "status": ""
@@ -1385,8 +1596,198 @@
     ],
     "cons": [
      "Missed in Week 12 vs KC (81).",
-     "The Broncos rank 13th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
      "Swingy: anywhere from 81 to 334 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "DEN",
+    "nick": "Broncos",
+    "player": "Jonah Coleman",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing yards",
+    "key": "rushYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@KC"
+     },
+     {
+      "wk": 2,
+      "opp": "JAX"
+     },
+     {
+      "wk": 7,
+      "opp": "@ARI"
+     },
+     {
+      "wk": 8,
+      "opp": "KC"
+     },
+     {
+      "wk": 9,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 11,
+      "opp": "LV"
+     },
+     {
+      "wk": 12,
+      "opp": "@PIT"
+     },
+     {
+      "wk": 13,
+      "opp": "MIA"
+     },
+     {
+      "wk": 14,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 15,
+      "opp": "@LV"
+     }
+    ],
+    "vals": [
+     0,
+     39,
+     54,
+     41,
+     57,
+     111,
+     26,
+     90,
+     39,
+     48
+    ],
+    "ladder": [
+     {
+      "line": 25,
+      "hit": 9,
+      "stars": 3.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 30,
+      "hit": 8
+     }
+    ],
+    "next": {
+     "line": 40,
+     "hit": 6
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 25+ in 9 of 10 games.",
+     "Averages 50.5 rushing yards a game (median 44.5).",
+     "Cleared it in each of his last 9 games.",
+     "Steady workload: 12.8 carries a game."
+    ],
+    "cons": [
+     "Missed in Week 1 vs KC (0).",
+     "The Bills rank 8th of 32 against the run, allowing 100 rushing yards a game.",
+     "Swingy: anywhere from 0 to 111 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "DEN",
+    "nick": "Broncos",
+    "player": "Jonah Coleman",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing attempts",
+    "key": "rushAtt",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@KC"
+     },
+     {
+      "wk": 2,
+      "opp": "JAX"
+     },
+     {
+      "wk": 7,
+      "opp": "@ARI"
+     },
+     {
+      "wk": 8,
+      "opp": "KC"
+     },
+     {
+      "wk": 9,
+      "opp": "@CAR"
+     },
+     {
+      "wk": 11,
+      "opp": "LV"
+     },
+     {
+      "wk": 12,
+      "opp": "@PIT"
+     },
+     {
+      "wk": 13,
+      "opp": "MIA"
+     },
+     {
+      "wk": 14,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 15,
+      "opp": "@LV"
+     }
+    ],
+    "vals": [
+     0,
+     10,
+     9,
+     11,
+     17,
+     24,
+     15,
+     18,
+     14,
+     10
+    ],
+    "ladder": [
+     {
+      "line": 6,
+      "hit": 9,
+      "stars": 3.5
+     },
+     {
+      "line": 8,
+      "hit": 9,
+      "stars": 3.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 10,
+      "hit": 8
+     }
+    ],
+    "next": {
+     "line": 12,
+     "hit": 5
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 8+ in 9 of 10 games.",
+     "Averages 12.8 rushing attempts a game (median 12.5).",
+     "Cleared it in each of his last 9 games."
+    ],
+    "cons": [
+     "Missed in Week 1 vs KC (0).",
+     "The Bills rank 8th of 32 against the run, allowing 100 rushing yards a game.",
+     "Swingy: anywhere from 0 to 24 this season."
     ],
     "status": ""
    },
@@ -1486,7 +1887,7 @@
     ],
     "cons": [
      "Missed in Week 12 vs KC (0).",
-     "The Broncos rank 13th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
      "Swingy: anywhere from 0 to 6 this season.",
      "The line sits close to his median (1), so there's little cushion."
     ],
@@ -1497,13 +1898,13 @@
    "indoor": false,
    "temp": 43,
    "wind": 3,
-   "gust": 8,
+   "gust": 5,
    "rain": 0,
    "snow": 0,
    "pop": 2
   },
   "conditions": [
-   "Game-day forecast at kickoff: 43°F, wind 3 mph (gusts 8), 2% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 43°F, wind 3 mph (gusts 5), 2% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -1545,12 +1946,12 @@
     {
      "abbr": "NYJ",
      "nick": "Jets",
-     "rec": "4-9",
-     "gb": "7.5",
+     "rec": "5-9",
+     "gb": "7",
      "div": "1-3",
-     "strk": "L1",
-     "pf": 266,
-     "pa": 314
+     "strk": "W1",
+     "pf": 301,
+     "pa": 328
     },
     {
      "abbr": "MIA",
@@ -1570,18 +1971,18 @@
     {
      "abbr": "DEN",
      "nick": "Broncos",
-     "rec": "10-3",
+     "rec": "11-3",
      "gb": "—",
-     "div": "3-1",
-     "strk": "W2",
-     "pf": 306,
-     "pa": 269
+     "div": "4-1",
+     "strk": "W3",
+     "pf": 337,
+     "pa": 299
     },
     {
      "abbr": "KC",
      "nick": "Chiefs",
      "rec": "9-4",
-     "gb": "1",
+     "gb": "1.5",
      "div": "3-1",
      "strk": "L1",
      "pf": 318,
@@ -1590,18 +1991,18 @@
     {
      "abbr": "LV",
      "nick": "Raiders",
-     "rec": "5-8",
-     "gb": "5",
-     "div": "1-3",
-     "strk": "L1",
-     "pf": 309,
-     "pa": 381
+     "rec": "5-9",
+     "gb": "6",
+     "div": "1-4",
+     "strk": "L2",
+     "pf": 339,
+     "pa": 412
     },
     {
      "abbr": "LAC",
      "nick": "Chargers",
      "rec": "2-12",
-     "gb": "8.5",
+     "gb": "9",
      "div": "1-3",
      "strk": "L1",
      "pf": 252,
@@ -1610,16 +2011,16 @@
    ]
   },
   "billsPlace": "1st in the AFC East, 4.5 games ahead",
-  "oppPlace": "1st in the AFC West, 1 game ahead"
+  "oppPlace": "1st in the AFC West, 1.5 games ahead"
  },
  "lines": {
   "gameId": "2026_16_BUF_DEN",
   "book": "Draft Kings",
   "cur": {
-   "spread": -3.0,
+   "spread": -3.5,
    "total": 49.5,
-   "ml": -169.0,
-   "oppMl": 142.0
+   "ml": -191.0,
+   "oppMl": 160.0
   },
   "open": {
    "spread": -1.5,
@@ -1658,6 +2059,12 @@
     "spread": -3.0,
     "total": 49.5,
     "ml": -169.0
+   },
+   {
+    "t": "2026-12-21T01:25Z",
+    "spread": -3.5,
+    "total": 49.5,
+    "ml": -191.0
    }
   ]
  },
@@ -1679,35 +2086,35 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 82.5,
-    "win": 99.0,
-    "loss": 56.9
+    "now": 78.0,
+    "win": 99.2,
+    "loss": 42.7
    },
    "conf": {
-    "now": 36.8,
-    "win": 39.5,
-    "loss": 32.5
+    "now": 36.6,
+    "win": 39.6,
+    "loss": 31.6
    },
    "sb": {
-    "now": 19.2,
-    "win": 20.4,
-    "loss": 17.4
+    "now": 19.5,
+    "win": 21.0,
+    "loss": 17.0
    }
   },
-  "winProb": 60.3,
+  "winProb": 63.1,
   "sims": 10000,
   "asOf": "through the games of Dec. 20, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 13-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
-  "loss": "A loss would drop them to 12-3. They would still lead the AFC East by 4 games.",
+  "loss": "A loss would drop them to 12-3 and out of the No. 1 seed (to No. 2). They would still lead the AFC East by 4 games.",
   "note": "Based on the standings right now; other games this week can still change it.",
   "now": {
    "rec": "12-2",
    "seed": 1
   },
   "seedWin": 1,
-  "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 57% with a loss."
+  "seedLoss": 2,
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 43% with a loss."
  }
 }
