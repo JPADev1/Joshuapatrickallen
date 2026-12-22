@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "gameId": "2026_16_BUF_DEN",
  "week": 16,
  "label": "Week 16",
@@ -275,7 +275,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 21, 2026",
+  "asOf": "Dec. 22, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -501,7 +501,7 @@
   }
  ],
  "watch": {
-  "asOf": "Dec. 21, 2026",
+  "asOf": "Dec. 22, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -630,7 +630,7 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 21, 2026",
+  "asOf": "Dec. 22, 2026",
   "items": [
    {
     "team": "BUF",
@@ -1904,15 +1904,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 46,
+   "temp": 47,
    "wind": 3,
-   "gust": 6,
+   "gust": 8,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 46°F, wind 3 mph (gusts 6), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 47°F, wind 3 mph (gusts 8), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2023,11 +2023,11 @@
  },
  "lines": {
   "gameId": "2026_16_BUF_DEN",
-  "book": "DraftKings",
+  "book": "Draft Kings",
   "cur": {
    "spread": -3.0,
    "total": 52.5,
-   "ml": -173.0,
+   "ml": -174.0,
    "oppMl": 146.0
   },
   "open": {
@@ -2091,6 +2091,12 @@
     "spread": -3.0,
     "total": 52.5,
     "ml": -173.0
+   },
+   {
+    "t": "2026-12-22T03:59Z",
+    "spread": -3.0,
+    "total": 52.5,
+    "ml": -174.0
    }
   ]
  },
@@ -2114,20 +2120,20 @@
    "seed1": {
     "now": 77.8,
     "win": 99.4,
-    "loss": 43.7
+    "loss": 44.1
    },
    "conf": {
-    "now": 37.4,
-    "win": 41.0,
-    "loss": 31.8
+    "now": 36.7,
+    "win": 40.5,
+    "loss": 30.9
    },
    "sb": {
-    "now": 20.2,
-    "win": 22.1,
+    "now": 19.7,
+    "win": 21.3,
     "loss": 17.2
    }
   },
-  "winProb": 60.9,
+  "winProb": 61.0,
   "sims": 10000,
   "asOf": "through the games of Dec. 20, 2026"
  },
