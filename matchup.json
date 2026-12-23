@@ -26,12 +26,77 @@
  },
  "injuries": {
   "week": 16,
-  "bills": [],
-  "opp": [],
+  "bills": [
+   {
+    "name": "Greg Gaines",
+    "pos": "DT",
+    "injury": "Ankle",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Keleki Latu",
+    "pos": "TE",
+    "injury": "Thumb",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Landon Jackson",
+    "pos": "DE",
+    "injury": "Concussion",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Greg Rousseau",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "Limited",
+    "game": false
+   }
+  ],
+  "opp": [
+   {
+    "name": "Alex Singleton",
+    "pos": "LB",
+    "injury": "Ankle",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Eyioma Uwazurike",
+    "pos": "DE",
+    "injury": "Illness",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "JL Skinner",
+    "pos": "S",
+    "injury": "Illness",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Jonathon Cooper",
+    "pos": "LB",
+    "injury": "Ankle",
+    "status": "DNP",
+    "game": false
+   },
+   {
+    "name": "Mike McGlinchey",
+    "pos": "T",
+    "injury": "Ankle",
+    "status": "Limited",
+    "game": false
+   }
+  ],
   "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
-  "hash": "6146ae8aa29f",
-  "changed": "Sun. Dec. 20, 1:36 a.m. ET",
-  "changedIso": "2026-12-20T01:36-05:00"
+  "hash": "1b79f2072ed1",
+  "changed": "Wed. Dec. 23, 2:28 a.m. ET",
+  "changedIso": "2026-12-23T02:28-05:00"
  },
  "allenVs": {
   "wins": 2,
@@ -1904,15 +1969,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 45,
+   "temp": 47,
    "wind": 3,
-   "gust": 8,
+   "gust": 7,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 45°F, wind 3 mph (gusts 8), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 47°F, wind 3 mph (gusts 7), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2023,12 +2088,12 @@
  },
  "lines": {
   "gameId": "2026_16_BUF_DEN",
-  "book": "Draft Kings",
+  "book": "DraftKings",
   "cur": {
    "spread": -3.0,
    "total": 52.5,
-   "ml": -183.0,
-   "oppMl": 153.0
+   "ml": -181.0,
+   "oppMl": 152.0
   },
   "open": {
    "spread": -1.5,
@@ -2109,6 +2174,12 @@
     "spread": -3.0,
     "total": 52.5,
     "ml": -183.0
+   },
+   {
+    "t": "2026-12-23T07:28Z",
+    "spread": -3.0,
+    "total": 52.5,
+    "ml": -181.0
    }
   ]
  },
@@ -2130,22 +2201,22 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 75.9,
-    "win": 99.4,
-    "loss": 37.4
+    "now": 76.1,
+    "win": 99.5,
+    "loss": 37.7
    },
    "conf": {
-    "now": 37.0,
-    "win": 40.5,
-    "loss": 31.2
+    "now": 36.3,
+    "win": 40.4,
+    "loss": 29.7
    },
    "sb": {
-    "now": 20.4,
-    "win": 22.2,
-    "loss": 17.5
+    "now": 19.8,
+    "win": 22.1,
+    "loss": 16.1
    }
   },
-  "winProb": 62.1,
+  "winProb": 61.9,
   "sims": 10000,
   "asOf": "through the games of Dec. 21, 2026"
  },
@@ -2159,6 +2230,6 @@
   },
   "seedWin": 1,
   "seedLoss": 2,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 37% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 38% with a loss."
  }
 }
