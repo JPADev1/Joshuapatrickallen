@@ -49,6 +49,13 @@
    "use": "Default background on red-helmet road-whites game days via theme.json bg (first: Week 16 at Broncos, 2026-12-25)",
    "added": "2026-12-20",
    "notes": "share-bg-road with the helmet from the owner's share-bg-redhelmet art laid in (aligned within 4 px; backdrop masked out, soft edge at the neck). No logos."
+  },
+  "share-bg-christmas": {
+   "team": "BUF",
+   "subject": "Allen from the waist up in a Santa hat and white road jersey, raising a glass moose mug of eggnog",
+   "use": "Default background on Christmas Day via theme.json bg (Week 16 at Broncos, 2026-12-25)",
+   "added": "2026-12-23",
+   "notes": "Owner's own art, cropped to the waist (side garland and trophies cropped out, backdrop extended). Nike swoosh on the sleeve removed. Original kept in originals/share-bg-christmas-original.jpg."
   }
  }
 }
