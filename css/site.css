@@ -684,14 +684,19 @@ html.shr-open{overflow:hidden}
 /* Message box on cards people can write on (Happy Holidays) */
 .shr-ed{align-items:flex-start}
 .shr-ed .shr-in{width:min(100%,calc((100vh - 245px)*.8),540px);min-width:min(100%,300px);margin:auto}
-.shr-edit{margin:4px 0 12px;text-align:left}
-.shr-edit[hidden],.shr-undo[hidden]{display:none}
-.shr-edit label{display:block;font-weight:800;font-size:.9rem;margin:0 0 6px}
-.shr-edit>div{display:flex;gap:8px}
-.shr-edit input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:#0b1f4f;color:#fff}
+.shr-edit{display:flex;gap:12px;align-items:center;margin:4px 0 12px;text-align:left}
+.shr-edit[hidden],.shr-undo[hidden],.shr-pics[hidden]{display:none}
+.shr-text{flex:1;min-width:0}
+.shr-lab{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:26px;margin:0 0 4px;font-weight:800;font-size:.9rem}
+.shr-pics{display:flex;gap:8px}
+.shr-pics button{padding:0;width:56px;height:70px;border:3px solid rgba(255,255,255,.3);border-radius:10px;overflow:hidden;background:#0b1f4f;cursor:pointer}
+.shr-pics button[aria-pressed="true"]{border-color:#e9c46a}
+.shr-pics button:focus-visible,.shr-undo:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.shr-pics img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;box-shadow:none}
+.shr-edit input{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:#0b1f4f;color:#fff}
 .shr-edit input::placeholder{color:#a0afd7}
 .shr-edit input:focus-visible{outline:3px solid #e9c46a;outline-offset:1px}
-.shr-undo{font:inherit;font-weight:800;font-size:.9rem;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer}
+.shr-undo{font:inherit;padding:2px 6px;border:0;background:transparent;color:#e9c46a;text-decoration:underline;cursor:pointer}
 .lwh .shr{float:right;margin:-3px 0 0 8px;text-transform:none;letter-spacing:0}
 .livebar .lwh .shr{opacity:1}
 .livebar .lwh .shr span{margin:0;opacity:1}

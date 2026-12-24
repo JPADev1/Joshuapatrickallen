@@ -332,8 +332,8 @@
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Share this record');
     box.innerHTML = '<div class="shr-in"><div class="shr-mode" role="group" aria-label="Share as" hidden><button type="button" data-m="img" aria-pressed="true">Image</button>'
       + '<button type="button" data-m="vid" aria-pressed="false">Video</button></div><img alt=""><video muted playsinline loop hidden></video><p class="shr-msg" aria-live="polite"></p>'
-      + '<div class="shr-edit" hidden><label for="shrText">Add your own message</label><div><input id="shrText" type="text" maxlength="100" autocomplete="off" enterkeyhint="done" placeholder="Type your message">'
-      + '<button type="button" class="shr-undo">Reset</button></div></div><div class="shr-btns">'
+      + '<div class="shr-edit" hidden><div class="shr-pics" role="group" aria-label="Pick a picture"></div><div class="shr-text"><div class="shr-lab"><label for="shrText">Add your own message</label><button type="button" class="shr-undo">Reset</button></div><input id="shrText" type="text" maxlength="100" autocomplete="off" enterkeyhint="done" placeholder="Type your message">'
+      + '</div></div><div class="shr-btns">'
       + '<button type="button" class="shr-go">Share</button><a class="shr-dl" download>Save image</a><button type="button" class="shr-x">Close</button></div>'
       + '<p class="shr-tip">Or press and hold the image to save it.</p></div>';
     document.body.appendChild(box);
@@ -353,15 +353,17 @@
     return box;
   }
   // Cards with edit: true get a message box. What's typed replaces d.line on the card; Reset brings the original back.
+  // d.pics: [[library key, label], ...] adds picture choices beside the message box; the pick replaces d.bg.
   // The text is only drawn on the visitor's own image; nothing is sent or saved.
   var edT = 0, edN = 0;
   function busy(on){ box.querySelector('.shr-go').disabled = on; var a = box.querySelector('.shr-dl'); a.style.pointerEvents = on ? 'none' : ''; a.style.opacity = on ? '.5' : ''; }
   function editor(d, img){
-    var ed = box.querySelector('.shr-edit'), inp = ed.querySelector('input'), un = ed.querySelector('.shr-undo'), orig = d.line || '', me = cur;
+    var ed = box.querySelector('.shr-edit'), inp = ed.querySelector('input'), un = ed.querySelector('.shr-undo'), orig = d.line || '', me = cur, bg = d.bg, pk = 0;
+    var pics = ed.querySelector('.shr-pics'), P = d.edit && d.pics || []; pics.innerHTML = ''; pics.hidden = P.length < 2;
     ed.hidden = !d.edit; box.classList.toggle('shr-ed', !!d.edit); if(!d.edit) return;
     inp.value = orig; un.hidden = true;
     function redraw(){
-      var n = ++edN, d2 = {}; for(var k in d) d2[k] = d[k]; d2.line = inp.value.trim();
+      var n = ++edN, d2 = {}; for(var k in d) d2[k] = d[k]; d2.line = inp.value.trim(); d2.bg = bg;
       draw(d2, img).toBlob(function(blob){
         if(n !== edN || cur !== me) return;
         if(!blob){ busy(false); msg('Sorry, the card could not be updated.'); return; }
@@ -370,6 +372,15 @@
       }, 'image/png');
     }
     inp.oninput = function(){ un.hidden = inp.value === orig; busy(true); edN++; clearTimeout(edT); edT = setTimeout(redraw, 200); };
+    if(P.length > 1) P.forEach(function(p){
+      var b = document.createElement('button'), t = document.createElement('img'); b.type = 'button'; b.setAttribute('aria-label', p[1]); b.setAttribute('aria-pressed', String(p[0] === bg));
+      t.alt = ''; t.crossOrigin = 'anonymous'; t.src = LIB + p[0] + '.webp'; b.appendChild(t); pics.appendChild(b);
+      b.onclick = function(){ var n = ++pk; busy(true); edN++; clearTimeout(edT); msg('');
+        cardBg({bg: p[0]}, null).then(function(im2){ if(n !== pk || cur !== me) return;
+          if(im2){ img = im2; bg = p[0]; [].forEach.call(pics.children, function(x){ x.setAttribute('aria-pressed', String(x === b)); }); }
+          else msg('That picture could not load. Try again.');
+          redraw(); }); };
+    });
     inp.onkeydown = function(e){ if(e.key === 'Enter') inp.blur(); };
     un.onclick = function(){ inp.value = orig; inp.oninput(); };
   }
