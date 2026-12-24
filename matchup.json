@@ -1995,10 +1995,10 @@
    "gust": 22,
    "rain": 0,
    "snow": 0,
-   "pop": 0
+   "pop": 1
   },
   "conditions": [
-   "Game-day forecast at kickoff: 53°F, wind 7 mph (gusts 22), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 53°F, wind 7 mph (gusts 22), 1% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2113,7 +2113,7 @@
   "cur": {
    "spread": -3.0,
    "total": 52.5,
-   "ml": -177.0,
+   "ml": -176.0,
    "oppMl": 148.0
   },
   "open": {
@@ -2231,6 +2231,12 @@
     "spread": -3.0,
     "total": 52.5,
     "ml": -177.0
+   },
+   {
+    "t": "2026-12-24T23:07Z",
+    "spread": -3.0,
+    "total": 52.5,
+    "ml": -176.0
    }
   ]
  },
@@ -2252,18 +2258,18 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 76.1,
+    "now": 75.8,
     "win": 99.5,
-    "loss": 38.3
+    "loss": 38.1
    },
    "conf": {
     "now": 36.9,
-    "win": 40.4,
-    "loss": 31.2
+    "win": 40.3,
+    "loss": 31.4
    },
    "sb": {
-    "now": 20.1,
-    "win": 22.0,
+    "now": 20.0,
+    "win": 21.9,
     "loss": 17.0
    }
   },
