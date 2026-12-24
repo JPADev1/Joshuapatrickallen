@@ -1,13 +1,17 @@
-// Holiday greeting button: on Thanksgiving (4th Thursday of November, Eastern time) a "Send a Happy Thanksgiving card"
-// button shows near the top of the stats and Next game pages. It opens the usual share card (scripts/share.js) with
-// the turkey-leg background (share library key share-bg-thanksgiving) and "Happy Thanksgiving". ?tg previews it.
+// Holiday greeting button, near the top of the stats and Next game pages. Opens the usual share card (scripts/share.js):
+//  - Thanksgiving (4th Thursday of November, Eastern time): turkey-leg background, "Happy Thanksgiving". ?tg previews it.
+//  - Happy Holidays (dates in HH below, Eastern time): Santa hat and eggnog background, "Happy Holidays". ?hh previews it.
 (function(){
   var spot = document.getElementById('holiday'); if(!spot) return;
-  var d = new Date().toLocaleDateString('en-CA', {timeZone: 'America/New_York'}).split('-'), day = +d[2];
+  var HH = ['2026-12-24', '2026-12-27']; // first and last day the Happy Holidays button shows
+  var today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/New_York'}), d = today.split('-'), day = +d[2], q = location.search;
   var tg = d[1] === '11' && day >= 22 && day <= 28 && new Date(+d[0], 10, day).getDay() === 4;
-  if(!tg && !/[?&]tg\b/.test(location.search)) return;
-  var card = {title: 'Happy Thanksgiving', bg: 'share-bg-thanksgiving', url: '', share: 'Happy Thanksgiving from Not Joshing Around 🦃'};
+  var hh = today >= HH[0] && today <= HH[1];
+  if(/[?&]tg\b/.test(q)){ tg = true; hh = false; } else if(/[?&]hh\b/.test(q)){ hh = true; tg = false; }
+  if(!tg && !hh) return;
+  var g = tg ? {name: 'Happy Thanksgiving', bg: 'share-bg-thanksgiving', icon: '🦃'} : {name: 'Happy Holidays', bg: 'share-bg-christmas', icon: '🎄'};
+  var card = {title: g.name, bg: g.bg, url: '', share: g.name + ' from Not Joshing Around ' + g.icon};
   spot.innerHTML = '<button type="button" class="tgsend" data-share=\'' + JSON.stringify(card).replace(/'/g, '&#39;') + '\'>'
-    + '<span aria-hidden="true">🦃</span> Send a Happy Thanksgiving card</button>';
+    + '<span aria-hidden="true">' + g.icon + '</span> Send a ' + g.name + ' card</button>';
   spot.hidden = false;
 })();
