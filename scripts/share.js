@@ -104,7 +104,7 @@
     var kick = d.kicker ? fit(c, d.kicker, 1, 500, 44, 30, wide, 1) : null;
     var title = fit(c, d.title || '', 0, 700, d.big ? 54 : 66, 34, wide, d.big ? 2 : 3);
     var big = d.big ? fit(c, d.big, 0, 700, 170, 70, wide, 1) : null;
-    var line = d.line ? fit(c, d.line, 1, 500, 32, 22, wide, 2) : null;
+    var line = d.line ? fit(c, d.line, 1, 500, 32, 22, wide, d.edit ? 3 : 2) : null;
     var h = (kick ? kick.lh + 10 : 0) + title.lines.length * title.lh + (big ? big.size * 1.02 + 10 : 24) + 26 + (line ? line.lines.length * line.lh : 0);
     var y = Math.min(1268 - h, 1010);
     c.textAlign = 'center';
@@ -122,7 +122,7 @@
     else y += 18;
     c.strokeStyle = R ? ROY : GOLD; c.lineWidth = R ? 3 : 2; c.beginPath(); c.moveTo(cx - 220, y + 8); c.lineTo(cx + 220, y + 8); c.stroke();
     y += 26;
-    if(line){ c.font = F(1, 500, line.size); c.fillStyle = R ? SLATE : SOFT; line.lines.forEach(function(l, i){ c.fillText(l, cx, y + i * line.lh); }); }
+    if(line){ c.font = F(1, 500, line.size); c.fillStyle = R ? SLATE : SOFT; line.lines.forEach(function(l, i){ c.fillText(l, cx, y + i * line.lh, wide); }); }
     if(d.foot){ c.font = F(0, 500, 24); c.fillStyle = R ? '#5d6d8e' : MUTE; c.fillText(d.foot, cx, 1300); }
     return cv;
   }
@@ -331,11 +331,13 @@
     box = document.createElement('div'); box.className = 'shr-box'; box.hidden = true;
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Share this record');
     box.innerHTML = '<div class="shr-in"><div class="shr-mode" role="group" aria-label="Share as" hidden><button type="button" data-m="img" aria-pressed="true">Image</button>'
-      + '<button type="button" data-m="vid" aria-pressed="false">Video</button></div><img alt=""><video muted playsinline loop hidden></video><p class="shr-msg" aria-live="polite"></p><div class="shr-btns">'
+      + '<button type="button" data-m="vid" aria-pressed="false">Video</button></div><img alt=""><video muted playsinline loop hidden></video><p class="shr-msg" aria-live="polite"></p>'
+      + '<div class="shr-edit" hidden><label for="shrText">Add your own message</label><div><input id="shrText" type="text" maxlength="100" autocomplete="off" enterkeyhint="done" placeholder="Type your message">'
+      + '<button type="button" class="shr-undo">Reset</button></div></div><div class="shr-btns">'
       + '<button type="button" class="shr-go">Share</button><a class="shr-dl" download>Save image</a><button type="button" class="shr-x">Close</button></div>'
       + '<p class="shr-tip">Or press and hold the image to save it.</p></div>';
     document.body.appendChild(box);
-    box.addEventListener('click', function(e){ if(e.target === box) close(); });
+    box.addEventListener('click', function(e){ if(e.target === box && !(cur && cur.d.edit)) close(); }); // a message card stays open, so tapping away from the keyboard doesn't lose the text
     box.querySelector('.shr-x').onclick = close;
     [].forEach.call(box.querySelectorAll('.shr-mode button'), function(b){ b.onclick = function(){ if(cur && cur.d) mode(b.getAttribute('data-m')); }; });
     document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !box.hidden) close(); });
@@ -350,10 +352,31 @@
     };
     return box;
   }
+  // Cards with edit: true get a message box. What's typed replaces d.line on the card; Reset brings the original back.
+  // The text is only drawn on the visitor's own image; nothing is sent or saved.
+  var edT = 0, edN = 0;
+  function busy(on){ box.querySelector('.shr-go').disabled = on; var a = box.querySelector('.shr-dl'); a.style.pointerEvents = on ? 'none' : ''; a.style.opacity = on ? '.5' : ''; }
+  function editor(d, img){
+    var ed = box.querySelector('.shr-edit'), inp = ed.querySelector('input'), un = ed.querySelector('.shr-undo'), orig = d.line || '', me = cur;
+    ed.hidden = !d.edit; box.classList.toggle('shr-ed', !!d.edit); if(!d.edit) return;
+    inp.value = orig; un.hidden = true;
+    function redraw(){
+      var n = ++edN, d2 = {}; for(var k in d) d2[k] = d[k]; d2.line = inp.value.trim();
+      draw(d2, img).toBlob(function(blob){
+        if(n !== edN || cur !== me) return;
+        if(!blob){ busy(false); msg('Sorry, the card could not be updated.'); return; }
+        var old = me.url; me.d = d2; me.blob = me.img = blob; me.url = URL.createObjectURL(blob);
+        box.querySelector('.shr-in img').src = me.url; box.querySelector('.shr-dl').href = me.url; URL.revokeObjectURL(old); busy(false);
+      }, 'image/png');
+    }
+    inp.oninput = function(){ un.hidden = inp.value === orig; busy(true); edN++; clearTimeout(edT); edT = setTimeout(redraw, 200); };
+    inp.onkeydown = function(e){ if(e.key === 'Enter') inp.blur(); };
+    un.onclick = function(){ inp.value = orig; inp.oninput(); };
+  }
   function msg(t){ box.querySelector('.shr-msg').textContent = t || ''; }
   function open(d){
     viewer(); msg('Making your card…'); box.hidden = false; document.documentElement.classList.add('shr-open');
-    var im = box.querySelector('img'); im.removeAttribute('src');
+    var im = box.querySelector('img'); im.removeAttribute('src'); clearTimeout(edT); edN++; busy(false); box.querySelector('.shr-edit').hidden = true; box.classList.remove('shr-ed');
     box.querySelector('.shr-go').hidden = !navigator.share && !navigator.clipboard;
     assets().then(function(img){ return cardBg(d, img); }).then(function(img){
       draw(d, img).toBlob(function(blob){
@@ -366,7 +389,7 @@
         [].forEach.call(md.querySelectorAll('button'), function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-m') === 'img')); });
         var vv = box.querySelector('video'); vv.hidden = true; vv.pause(); im.hidden = false; box.querySelector('.shr-dl').textContent = 'Save image';
         im.src = cur.url; im.alt = 'Share card: ' + d.title;
-        var a = box.querySelector('.shr-dl'); a.href = cur.url; a.download = name;
+        var a = box.querySelector('.shr-dl'); a.href = cur.url; a.download = name; editor(d, img);
         msg(''); box.querySelector('.shr-x').focus();
       }, 'image/png');
     }).catch(function(){ msg('Sorry, the card could not be made. Check your connection and try again.'); });
