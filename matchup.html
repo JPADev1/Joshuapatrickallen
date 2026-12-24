@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Josh Allen Stats &amp; Records Tracker">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/site.css?v=53">
+<link rel="stylesheet" href="css/site.css?v=54">
 </head>
 <body>
 <header class="hero slim"><div class="wrap">
@@ -115,10 +115,10 @@ Promise.all([load('matchup.json'),load('allen-2026.json')]).then(function(res){
     var xm=m.primetime.kind==='Christmas'||/[?&]xmas\b/.test(location.search);
     var ptk=tg?(night?'Thanksgiving Primetime':'Thanksgiving'):xm?(night?'Christmas Primetime':'Christmas Day'):'Primetime', ptt=(tg||xm)&&oppN?(m.home?oppN+' at Bills':'Bills at '+oppN):m.primetime.title;
     P.classList.toggle('xmw',xm);
-    if(xm) P.innerHTML='<img class="xmwr" src="/images/xmas-wreath.webp" alt="" width="240" height="260">'
+    if(xm) P.innerHTML='<img class="xmwr" src="/images/xmas-wreath.webp?v=2" alt="" width="360" height="390">'
       +'<div class="pt xm"><span class="ptk">'+ptk+'</span><b>'+esc(ptt)+'</b>'+(m.primetime.sub||m.tv?'<span class="ptn">'+esc(m.primetime.sub||m.tv)+' &middot; '+esc(m.time)+'</span>':'')+'</div>'
-      +'<img class="xmglow" src="/images/xmas-glow.webp" alt="" width="1120" height="248"><img class="xmgar" src="/images/xmas-garland.webp" alt="" width="1120" height="248">'
-      +'<img class="xmgift" src="/images/xmas-presents.webp" alt="" width="600" height="192">';
+      +'<img class="xmglow" src="/images/xmas-glow.webp?v=2" alt="" width="1680" height="372"><img class="xmgar" src="/images/xmas-garland.webp?v=2" alt="" width="1680" height="372">'
+      +'<img class="xmgift" src="/images/xmas-presents.webp?v=2" alt="" width="900" height="288">';
     else P.innerHTML=(tg?'<img class="tggar b" src="/images/garland-back.webp" alt="" width="1040" height="160">':'')
       +'<div class="lamps" aria-hidden="true"><span class="rail"></span>'+[0,1,2].map(lamp).join('')+'</div>'
       +(tg?'<img class="tggar f" src="/images/garland-front.webp" alt="" width="1040" height="160">':'')

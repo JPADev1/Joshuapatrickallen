@@ -9,7 +9,7 @@ import math, random, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-S, OUT = 6, 2          # supersample while drawing, output scale (retina)
+S, OUT = 6, 3          # supersample while drawing, output scale (sharp at up to 900 px wide)
 random.seed(11); np.random.seed(11)
 
 def bez(p0, p1, p2, p3, n):
