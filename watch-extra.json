@@ -7,8 +7,8 @@
    "target": 101,
    "goal": "ties Hall of Famer Jim Kelly (101) for the most regular-season wins in Bills history",
    "done": "Win! That's his 101st regular-season win, tying Hall of Famer Jim Kelly for the most in Bills history.",
-   "detail": "He has {have} regular-season wins as the Bills' starter. A win makes 101, tying Hall of Famer Jim Kelly for the most in franchise history.",
-   "ctx": "Kelly won 101 from 1986 to 1996. One more win after this one and the record is Allen's alone."
+   "detail": "He has {have} regular-season wins as the Bills' starter. A win ties Hall of Famer Jim Kelly for the franchise record.",
+   "ctx": "Kelly won 101 from 1986 to 1996."
   },
   {
    "title": "NFL record: most seasons with 40+ total TDs",
