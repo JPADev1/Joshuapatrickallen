@@ -56,6 +56,13 @@
    "use": "Default background on Christmas Day via theme.json bg (Week 16 at Broncos, 2026-12-25)",
    "added": "2026-12-23",
    "notes": "Owner's own art, Allen cut out and zoomed to the waist inside the full garland, lights and trophy border. Nike swoosh on the sleeve and crests on the trophies removed. Original kept in originals/share-bg-christmas-original.jpg."
+  },
+  "share-bg-christmas-horse": {
+   "team": "BUF",
+   "subject": "Allen in a Santa hat and white road uniform riding a white horse with an orange mane, raising the moose mug",
+   "use": "Second picture choice on the Happy Holidays card (scripts/holiday.js pics)",
+   "added": "2026-12-24",
+   "notes": "Owner's own art. Horse and rider moved down to the bottom of the 1080x1350 card, garland kept in place, trophy crests removed. Original kept in originals/share-bg-christmas-horse-original.jpg."
   }
  }
 }
