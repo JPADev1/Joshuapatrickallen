@@ -387,37 +387,25 @@ tr.nextup td{color:var(--mute);font-style:italic}
 .livebar .lnote{display:block;color:var(--mute);font-size:.74rem;margin-top:4px}
 .livebar .lrel{display:block;margin-top:8px;background:var(--blue);color:#fff;border:0;border-radius:99px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}
 @keyframes lbp{50%{opacity:.35}}
-/* Idle teaser (no game on): Bills blue on the left, red on the right, feathered together in the middle.
-   Every few seconds (live.js adds .sweep at random) the colors slide in from the edges; where they meet, a white
-   light blooms and then runs outward around the border in both directions. */
-@property --lbw{syntax:"<percentage>";inherits:false;initial-value:56%}
-@property --lbr{syntax:"<percentage>";inherits:false;initial-value:0%}
-.livebar.idle{position:relative;isolation:isolate;overflow:visible;color:#fff;border:1px solid rgba(255,255,255,.18);border-left-width:1px;
-  background:linear-gradient(90deg,#00338d,#1a4fb8 78%,rgba(26,79,184,0)) left/var(--lbw) 100% no-repeat,
-    linear-gradient(270deg,#a30d26,#e0193b 78%,rgba(224,25,59,0)) right/var(--lbw) 100% no-repeat,#0b0d16;
-  box-shadow:0 6px 18px rgba(0,0,0,.35);text-shadow:0 1px 2px rgba(0,0,0,.4)}
+/* Idle teaser (no game on): a full-strength red, white and blue zebra print (images/watch-zebra.webp, tiles both ways),
+   with every block of text in its own solid navy box so it stays readable. */
+.livebar.idle{isolation:isolate;color:#fff;border:2px solid #fff;padding:40px 14px 36px;background:#1e48b0 url(/images/watch-zebra.webp) 50% 0/640px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .livebar.idle b{color:#f2d36b}
-.livebar.idle .lnote{color:rgba(255,255,255,.84)}
+.livebar.idle .lnote{color:#e9eefc}
 .livebar.idle .dot{background:#f2d36b;animation:none;box-shadow:0 0 0 3px rgba(242,211,107,.3)}
-/* the bloom where the colors meet (behind the text) */
-.livebar.idle::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:46%;height:220%;pointer-events:none;opacity:0;
-  transform:translate(-50%,-50%) scale(.15);filter:blur(10px);border-radius:50%;
-  background:radial-gradient(closest-side,#fff,rgba(255,255,255,.75) 30%,rgba(190,205,255,.35) 58%,rgba(255,170,185,.15) 75%,transparent)}
-/* the light that runs around the border, outward from the middle */
-.livebar.idle::after{content:"";position:absolute;inset:0;border-radius:11px;padding:3px;pointer-events:none;opacity:0;
-  background:linear-gradient(90deg,transparent calc(50% - var(--lbr) - 14%),rgba(255,255,255,.55) calc(50% - var(--lbr) - 5%),#fff calc(50% - var(--lbr)),rgba(255,255,255,.3) 50%,
-    #fff calc(50% + var(--lbr)),rgba(255,255,255,.55) calc(50% + var(--lbr) + 5%),transparent calc(50% + var(--lbr) + 14%));
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
-  filter:drop-shadow(0 0 4px #fff) drop-shadow(0 0 8px rgba(190,210,255,.8))}
-.livebar.idle.sweep{animation:lbmeet 2.6s cubic-bezier(.45,0,.25,1)}
-.livebar.idle.sweep::before{animation:lbbloom 2.6s ease-out}
-.livebar.idle.sweep::after{animation:lbrun 2.6s cubic-bezier(.3,.6,.4,1)}
-@keyframes lbmeet{0%{--lbw:0%}40%{--lbw:56%;box-shadow:0 6px 18px rgba(0,0,0,.35)}
-  52%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 30px rgba(255,255,255,.4)}100%{--lbw:56%;box-shadow:0 6px 18px rgba(0,0,0,.35)}}
-@keyframes lbbloom{0%,34%{opacity:0;transform:translate(-50%,-50%) scale(.15)}
-  44%{opacity:1;transform:translate(-50%,-50%) scale(.75)}62%{opacity:.55;transform:translate(-50%,-50%) scale(1.35)}
-  100%{opacity:0;transform:translate(-50%,-50%) scale(1.9)}}
-@keyframes lbrun{0%,40%{--lbr:0%;opacity:0}46%{opacity:1}84%{--lbr:62%;opacity:1}100%{--lbr:62%;opacity:0}}
+.livebar.idle .lbtop,.livebar.idle .lwh,.livebar.idle .wlist>li,.livebar.idle .lwn{position:relative;background:#00225f;border:2px solid #fff;border-radius:10px;padding:9px 12px}
+.livebar.idle .lw{border:0;margin:18px 0 0;padding:0}
+.livebar.idle .lwh{display:flex;align-items:center;gap:4px;margin:0 0 18px}
+.livebar.idle .lwh .shr{float:none;margin:0 0 0 auto}
+.livebar.idle .wlist{gap:18px;padding:0;list-style:none;counter-reset:wl}
+.livebar.idle .wlist>li{counter-increment:wl;padding-left:36px}
+.livebar.idle .wlist>li::before{content:counter(wl) ".";position:absolute;left:12px;color:#f2d36b;font-weight:800}
+/* one-day C9 bulbs and snow (scripts/c9card.js) */
+.livebar.c9{isolation:isolate}
+#livebar-gameday .livebar.c9,.livebar.c9{margin-top:28px;margin-bottom:30px}
+#livebar-gameday .livebar.c9.lit{margin-top:56px}
+.c9cv{position:absolute;pointer-events:none;z-index:2}
+.c9cv.bk{z-index:-1}
 @media (prefers-reduced-motion:reduce){.livebar .dot{animation:none}}
 /* Gameday spot: the card moves up the page on gameday (stats page: under the social links; Next game: under the team cards) */
 #livebar-gameday{max-width:680px;margin:20px auto 4px;text-align:left}
@@ -435,15 +423,13 @@ body.hailee #livebar-gameday{display:none}
 .livebar .lhead + .lw{margin-top:0;padding-top:12px;border-top:0}
 /* Records watch inside the card */
 .livebar .lw{margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
-.livebar.idle .lw{border-top-color:rgba(255,255,255,.22)}
 .livebar .lwh{font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
 .livebar .lwh span{font-weight:600;letter-spacing:.02em;text-transform:none;opacity:.75;margin-left:4px}
 .livebar .wlist{gap:8px;font-size:.88rem}
 .livebar .wlist b{color:inherit;letter-spacing:0;margin:0}
 .livebar .wlist span{font-size:.84rem}
 .livebar .wlist span i{font-style:normal;opacity:.85}
-.livebar.idle .wlist span{color:rgba(255,255,255,.84)}
-.livebar.idle .wlist li::marker{color:#f2d36b}
+.livebar.idle .wlist span{color:#e9eefc}
 .livebar .wlist li.close{background:color-mix(in srgb,var(--red) 10%,transparent);border-radius:8px;padding:5px 8px;margin-left:-4px}
 .livebar .wlist li.done{background:color-mix(in srgb,var(--ok) 12%,transparent);border-radius:8px;padding:5px 8px;margin-left:-4px}
 .livebar .wlist li.done span{color:var(--ink)}
@@ -451,7 +437,7 @@ body.hailee #livebar-gameday{display:none}
 .livebar li.done .wtag{background:var(--ok);color:#fff}
 .livebar .nup{display:block;margin-top:3px;font-weight:700;color:var(--ink)}
 .livebar .lwn{margin:8px 0 0;font-size:.74rem;color:var(--mute)}
-.livebar.idle .lwn{color:rgba(255,255,255,.75)}
+.livebar.idle .lwn{color:#e9eefc;margin-top:18px}
 .livebar .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* Goal lights: two beacons on top of the card while a record is within reach, one red and one blue.
    Shape: an upside-down pint carton (narrow flat top, wider bottom). The colored cover is see-through, so the

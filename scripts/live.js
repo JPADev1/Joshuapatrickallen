@@ -91,20 +91,6 @@
     return d;
   }
 
-  // Idle teaser: every few seconds (at random) a gold light runs once around its border.
-  var sweeping = false;
-  function sweep(){
-    if(sweeping || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
-    sweeping = true;
-    (function go(){
-      var el = document.getElementById('livebar');
-      if(!el || !el.classList.contains('idle')){ sweeping = false; return; }
-      if(!document.hidden){ el.classList.remove('sweep'); void el.offsetWidth; el.classList.add('sweep');
-        setTimeout(function(){ el.classList.remove('sweep'); }, 2800); }
-      setTimeout(go, 5000 + Math.random() * 6000);
-    })();
-  }
-
   // ---------- Records watch (from matchup.json, built hourly by update_data.py) ----------
   var SRC = ['https://raw.githubusercontent.com/JPADev1/Joshuapatrickallen/stats-data/', 'data/'];
   var match = null; // the Next game file: date, opponent, kickoff, records watch
@@ -524,13 +510,13 @@
     el.className = (idle ? 'livebar idle' : 'livebar') + (gd ? ' gd' : '') + (w.close ? ' lit' : '');
     if(idle){ // No game on: hold the spot with a teaser (pages opt in with data-idle on #livebar-slot)
       var pre = gd && match;
-      el.innerHTML = '<span class="dot"></span><b>GAMEDAY LIVE</b><br>' + (pre
+      el.innerHTML = '<div class="lbtop"><span class="dot"></span><b>GAMEDAY LIVE</b><br>' + (pre
         ? '<span class="ln">It’s gameday: Bills ' + (match.home ? 'vs' : 'at') + ' the ' + esc(match.opp && match.opp.nick) + (match.time ? ', ' + esc(match.time) : '') + '.</span>'
           + '<span class="lnote">Once the Bills kick off, Allen&rsquo;s stats show up right here and the records watch counts down live, every minute.</span>'
         : '<span class="ln">Check back on gameday to watch records broken live.</span>'
-          + '<span class="lnote">Once the Bills kick off, Allen&rsquo;s stats show up right here and update every minute.</span>') + w.html
+          + '<span class="lnote">Once the Bills kick off, Allen&rsquo;s stats show up right here and update every minute.</span>') + '</div>' + w.html
 ;
-      hof(el); el.hidden = false; sweep(); wpCard(el, null, !!pre); return; }
+      hof(el); el.hidden = false; if(window.c9card) c9card(el); wpCard(el, null, !!pre); return; }
     var s = L.s, parts = [];
     if(s.att) parts.push(s.cmp + '/' + s.att + ', ' + s.yds + ' yds, ' + s.td + ' TD' + (s.int ? ', ' + s.int + ' INT' : ''));
     if(s.rushAtt || s.rushTD) parts.push(s.rushAtt + ' rush, ' + s.rushYds + ' yds' + (s.rushTD ? ', ' + s.rushTD + ' TD' : ''));
@@ -539,7 +525,7 @@
       '<div class="lhead"><span class="dot' + (L.final ? ' fin' : '') + '"></span><b>' + (L.final ? 'FINAL' : 'LIVE') + '</b>' + score +
       (!L.final && L.clock ? ' · ' + L.clock : '') + '<br><span class="ln">Allen today: ' + (parts.join(' · ') || 'no stats yet') +
       '</span>' + (window.JPALIVE_RELOAD && changed ? '<button type="button" class="lrel" onclick="location.reload()">New numbers: tap to update</button>' : '') + '</div>' + w.html + '<span class="lnote">Live numbers are unofficial and update every minute. They are checked against the official stats after the game.</span>';
-    hof(el); el.hidden = false;
+    hof(el); el.hidden = false; if(window.c9card) c9card(el);
     wpCard(el, L, false);
   }
 
