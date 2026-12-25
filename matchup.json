@@ -1986,15 +1986,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 51,
-   "wind": 6,
+   "temp": 52,
+   "wind": 4,
    "gust": 11,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 51°F, wind 6 mph (gusts 11), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 52°F, wind 4 mph (gusts 11), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2108,9 +2108,9 @@
   "book": "DraftKings",
   "cur": {
    "spread": -3.0,
-   "total": 52.5,
-   "ml": -177.0,
-   "oppMl": 149.0
+   "total": 53.5,
+   "ml": -169.0,
+   "oppMl": 142.0
   },
   "open": {
    "spread": -1.5,
@@ -2239,6 +2239,12 @@
     "spread": -3.0,
     "total": 52.5,
     "ml": -177.0
+   },
+   {
+    "t": "2026-12-25T17:52Z",
+    "spread": -3.0,
+    "total": 53.5,
+    "ml": -169.0
    }
   ]
  },
@@ -2260,22 +2266,22 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 76.1,
+    "now": 75.4,
     "win": 99.5,
-    "loss": 38.7
+    "loss": 38.6
    },
    "conf": {
-    "now": 37.2,
-    "win": 40.8,
-    "loss": 31.3
+    "now": 36.9,
+    "win": 40.7,
+    "loss": 31.1
    },
    "sb": {
-    "now": 20.0,
-    "win": 22.0,
-    "loss": 16.9
+    "now": 19.8,
+    "win": 21.8,
+    "loss": 16.7
    }
   },
-  "winProb": 61.4,
+  "winProb": 60.3,
   "sims": 10000,
   "asOf": "through the games of Dec. 24, 2026"
  },
