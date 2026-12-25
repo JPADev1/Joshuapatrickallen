@@ -78,6 +78,9 @@ footer{max-width:900px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-
 /* ---- Hailee mode ---- */
 .picrow{position:relative;--d:70px;--pic:min(208px,calc(100vw - 2*(32px + var(--d) + 8px)))}
 .picrow .pic{width:var(--pic);height:var(--pic)}
+/* Santa hat portrait (one day, index.html): a cutout with its own white circle, so the hat and pom-pom hang over the edge */
+body:not(.hailee) .pic.santa{overflow:visible;border:0;background:none;position:relative}
+body:not(.hailee) .pic.santa img{position:absolute;left:-8.75%;top:-8.75%;width:117.5%;height:117.5%;max-width:none;object-fit:contain}
 .swapwrap{position:absolute;left:clamp(0px,calc((100vw - 900px)/2),16px);bottom:0;width:var(--d);height:var(--d)}
 .swap{position:relative;z-index:1;width:var(--d);height:var(--d);border-radius:50%;font:inherit;font-size:.57rem;font-weight:800;line-height:1.12;color:#fff;background:#c60c30;border:2px solid rgba(255,255,255,.85);padding:6px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .swap:hover,.swap:focus-visible{filter:brightness(1.15)}
