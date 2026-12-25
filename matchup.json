@@ -367,7 +367,7 @@
     },
     "opp": {
      "v": 24,
-     "rank": 12
+     "rank": 13
     }
    },
    {
@@ -376,11 +376,11 @@
     "dec": 0,
     "bills": {
      "v": 22,
-     "rank": 13
+     "rank": 12
     },
     "opp": {
      "v": 21,
-     "rank": 11
+     "rank": 10
     }
    },
    {
@@ -1987,14 +1987,14 @@
   "weather": {
    "indoor": false,
    "temp": 52,
-   "wind": 4,
-   "gust": 11,
+   "wind": 6,
+   "gust": 13,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 52°F, wind 4 mph (gusts 11), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 52°F, wind 6 mph (gusts 13), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -2105,18 +2105,17 @@
  },
  "lines": {
   "gameId": "2026_16_BUF_DEN",
-  "book": "DraftKings",
+  "book": "consensus (nflverse)",
   "cur": {
    "spread": -3.0,
    "total": 53.5,
-   "ml": -169.0,
-   "oppMl": 142.0
+   "ml": -171.0,
+   "oppMl": 144.0
   },
   "open": {
    "spread": -1.5,
    "total": 46.5,
-   "ml": -125.0,
-   "oppMl": 105.0
+   "ml": -125.0
   },
   "history": [
    {
@@ -2245,6 +2244,12 @@
     "spread": -3.0,
     "total": 53.5,
     "ml": -169.0
+   },
+   {
+    "t": "2026-12-25T23:05Z",
+    "spread": -3.0,
+    "total": 53.5,
+    "ml": -171.0
    }
   ]
  },
@@ -2266,24 +2271,24 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 75.4,
-    "win": 99.5,
-    "loss": 38.6
+    "now": 77.4,
+    "win": 99.1,
+    "loss": 43.5
    },
    "conf": {
-    "now": 36.9,
-    "win": 40.7,
-    "loss": 31.1
+    "now": 36.5,
+    "win": 40.1,
+    "loss": 30.9
    },
    "sb": {
-    "now": 19.8,
-    "win": 21.8,
-    "loss": 16.7
+    "now": 19.2,
+    "win": 21.0,
+    "loss": 16.5
    }
   },
-  "winProb": 60.3,
+  "winProb": 60.6,
   "sims": 10000,
-  "asOf": "through the games of Dec. 24, 2026"
+  "asOf": "through the games of Dec. 25, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 13-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
@@ -2295,6 +2300,6 @@
   },
   "seedWin": 1,
   "seedLoss": 2,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 39% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 44% with a loss."
  }
 }
