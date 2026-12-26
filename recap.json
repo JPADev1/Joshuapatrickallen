@@ -1,137 +1,106 @@
 {
  "_how": "Weekly Record Recap, written automatically by scripts/update_data.py (auto_recap): only the achievements Allen reached in his most recent game, plus the full-game win-chance chart. Set \"manual\": true to hand-edit without the job overwriting it.",
- "date": "2026-12-19",
- "game": "Week 15 vs Bears",
- "result": "W 34-28",
- "allen": "17 of 28, 296 yards, 4 TD, 1 INT",
- "official": true,
+ "date": "2026-12-25",
+ "game": "Week 16 at Broncos",
+ "result": "W 24-20",
+ "allen": "26 of 39, 291 yards, 3 TD, 0 INT",
+ "official": false,
  "items": [
-  {
-   "tag": "Bills record",
-   "scope": "bills",
-   "title": "Career pass completions",
-   "text": "He passed Hall of Famer Jim Kelly (2,874) for the most completions in Bills history.",
-   "line": "17 completions vs the Bears"
-  },
-  {
-   "tag": "Record extended",
-   "scope": "",
-   "title": "Youngest QB to 100 regular-season wins",
-   "text": "Win! That's his 100th regular-season win, and at 30 he's the youngest QB in NFL history to get there. Patrick Mahomes held the mark at 31 years, 31 days old, set this October.",
-   "line": "Now 1 behind Jim Kelly's Bills record of 101 career wins."
-  },
   {
    "tag": "Moved up",
    "scope": "",
-   "title": "NFL career total touchdowns: up to No. 15",
-   "text": "He passed John Elway (334) and moved up to No. 15.",
-   "line": "4 total TDs vs the Bears · Next up: Kirk Cousins (345), 8 total TDs to tie"
+   "title": "NFL career passing yards: up to No. 43",
+   "text": "He passed John Hadl (33,503) and moved up to No. 43.",
+   "line": "291 passing yards vs the Broncos · Next up: the No. 42 mark (34,183), 413 passing yards to tie"
   },
   {
    "tag": "Record extended",
    "scope": "",
    "title": "Most regular-season wins by a QB in his first 9 seasons",
-   "text": "Win! He extends his NFL record to 100 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
+   "text": "Win! He extends his NFL record to 102 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
    "line": "Wins as a starter, 2018-26",
-   "big": "100"
-  },
-  {
-   "tag": "Moved up",
-   "scope": "",
-   "title": "NFL career passing touchdowns: up to No. 34",
-   "text": "He passed Y.A. Tittle (242) and moved up to No. 34.",
-   "line": "4 passing TDs vs the Bears · Tied with John Hadl (244); 1 more passing TD to pass"
+   "big": "102"
   },
   {
    "tag": "Record extended",
    "scope": "",
-   "title": "Record against the Bears",
-   "text": "Win! He's 2-0 as a starter against the Bears in the regular season.",
+   "title": "Record against the Broncos",
+   "text": "Win! He's 3-1 as a starter against the Broncos in the regular season.",
    "line": ""
   },
   {
    "tag": "Moved up",
    "scope": "",
-   "title": "NFL career passing yards: up to No. 44",
-   "text": "He passed Phil Simms (33,462) and moved up to No. 44.",
-   "line": "296 passing yards vs the Bears · Next up: John Hadl (33,503), 24 passing yards to tie"
+   "title": "NFL career passing touchdowns: tied for No. 32",
+   "text": "He tied Boomer Esiason (247) for No. 32.",
+   "line": "3 passing TDs vs the Broncos · 1 more passing TD to pass him"
   }
  ],
- "opp": "CHI",
- "oppNick": "Bears",
- "oppColor": "#0B162A",
- "home": true,
- "bills": 34,
- "them": 28,
+ "opp": "DEN",
+ "oppNick": "Broncos",
+ "oppColor": "#002244",
+ "home": false,
+ "bills": 24,
+ "them": 20,
  "_src": {
-  "_how": "Records watch for the next game as it stood before kickoff (written by scripts/update_data.py, keep_recap_src). The Weekly Record Recap is built from it once Allen's official stats for that game are in.",
-  "gameId": "2026_15_CHI_BUF",
-  "gameday": "2026-12-19",
+  "gameId": "2026_16_BUF_DEN",
+  "gameday": "2026-12-25",
   "items": [
    {
-    "title": "Bills record: career pass completions",
-    "k": "cmp",
-    "need": 10,
-    "goal": "to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history",
-    "done": "He passed Hall of Famer Jim Kelly (2,874) for the most completions in Bills history.",
-    "detail": "Needs 10 completions to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history. He has 2,865."
-   },
-   {
-    "title": "NFL record: youngest QB to 100 regular-season wins",
-    "k": "win",
-    "need": 1,
-    "goal": "is his 100th regular-season win, making him the youngest QB ever to get there (Patrick Mahomes was 31 years, 31 days old)",
-    "done": "Win! That's his 100th regular-season win, and at 30 he's the youngest QB in NFL history to get there. Patrick Mahomes held the mark at 31 years, 31 days old, set this October.",
-    "detail": "He has 99 regular-season wins. A win makes 100, and at 30 he'd be the youngest QB in NFL history to get there. Patrick Mahomes is the youngest now: 31 years, 31 days old when he won his 100th this October.",
-    "ctx": "It would also leave him 1 behind Jim Kelly's Bills record of 101."
-   },
-   {
-    "title": "NFL career total touchdowns",
-    "detail": "Needs 1 total TD (career high in a game: 6). Ties John Elway (334) for No. 15; 2 passes him.",
+    "title": "NFL record: most seasons with 40+ total TDs",
     "k": "totalTD",
-    "need": 1,
-    "goal": "to tie John Elway (334) for No. 15",
-    "done": "He tied John Elway (334) for No. 15.",
+    "need": 4,
+    "goal": "for 40 this season, tying Aaron Rodgers (6) for the most 40-TD seasons in NFL history",
+    "done": "40 total TDs this season! That's his 6th 40-TD season, tying Aaron Rodgers for the most in NFL history.",
+    "detail": "Needs 4 total TDs (passing, rushing or receiving) to reach 40 this season. A 6th 40-TD season ties Aaron Rodgers for the most in NFL history; Allen's first five came in a row (2020-24)."
+   },
+   {
+    "title": "NFL career passing yards",
+    "detail": "Needs 24 passing yards (career high in a game: 424). Ties John Hadl (33,503) for No. 43; 25 passes him.",
+    "k": "passYds",
+    "need": 24,
+    "goal": "to tie John Hadl (33,503) for No. 43",
+    "done": "He tied John Hadl (33,503) for No. 43.",
     "next": [
      {
-      "who": "Kirk Cousins (345)",
-      "spot": 14,
-      "tie": 12,
-      "pass": 13
+      "who": "the No. 42 mark (34,183)",
+      "spot": 42,
+      "tie": 704,
+      "pass": 705
      },
      {
-      "who": "Eli Manning (373)",
-      "spot": 13,
-      "tie": 40,
-      "pass": 41
+      "who": "Steve DeBerg (34,241)",
+      "spot": 41,
+      "tie": 762,
+      "pass": 763
      },
      {
-      "who": "Fran Tarkenton (374)",
-      "spot": 12,
-      "tie": 41,
-      "pass": 42
+      "who": "Jim Hart (34,665)",
+      "spot": 40,
+      "tie": 1186,
+      "pass": 1187
      }
     ],
-    "need2": 2,
+    "need2": 25,
     "goal2": "to pass him",
-    "done2": "He passed John Elway (334) and moved up to No. 15."
+    "done2": "He passed John Hadl (33,503) and moved up to No. 43."
    },
    {
     "title": "NFL record: most wins by a QB in his first 9 seasons",
-    "detail": "He has 99 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 100.",
+    "detail": "He has 101 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 102.",
     "k": "win",
     "need": 1,
-    "goal": "extends his record to 100",
+    "goal": "extends his record to 102",
     "ctx": "Russell Wilson is 2nd with 98 (2012-20).",
-    "done": "Win! He extends his NFL record to 100 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
+    "done": "Win! He extends his NFL record to 102 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
     "st": "Most regular-season wins by a QB in his first 9 seasons",
-    "sb": "100",
+    "sb": "102",
     "sk": "Wins as a starter, 2018-26",
     "sl": "Russell Wilson is 2nd with 98 (2012-20)",
     "wst": "A win extends his record for most regular-season wins by a QB in his first 9 seasons",
-    "wsb": "100",
-    "wsk": "Josh Allen vs the Bears today",
-    "wsl": "Now 99 · Russell Wilson is 2nd with 98 (2012-20)"
+    "wsb": "102",
+    "wsk": "Josh Allen vs the Broncos today",
+    "wsl": "Now 101 · Russell Wilson is 2nd with 98 (2012-20)"
    },
    {
     "title": "NFL record: games with a passing TD and a rushing TD",
@@ -143,1225 +112,1258 @@
     "done": "Record extended to 58 games (regular season). Next closest: Cam Newton, 45."
    },
    {
+    "title": "Record against the Broncos",
+    "detail": "A win makes him 3-1 as a starter against them in the regular season.",
+    "k": "win",
+    "need": 1,
+    "goal": "to go 3-1 against them",
+    "done": "Win! He's 3-1 as a starter against the Broncos in the regular season."
+   },
+   {
     "title": "NFL career passing touchdowns",
-    "detail": "Needs 2 passing TDs (career high in a game: 5). Ties Y.A. Tittle (242) for No. 34; 3 passes him.",
+    "detail": "Needs 3 passing TDs (career high in a game: 5). Ties Boomer Esiason (247) for No. 32; 4 passes him.",
     "k": "passTD",
-    "need": 2,
-    "goal": "to tie Y.A. Tittle (242) for No. 34",
-    "done": "He tied Y.A. Tittle (242) for No. 34.",
+    "need": 3,
+    "goal": "to tie Boomer Esiason (247) for No. 32",
+    "done": "He tied Boomer Esiason (247) for No. 32.",
     "next": [
      {
-      "who": "John Hadl (244)",
-      "spot": 33,
+      "who": "Tony Romo (248)",
+      "spot": 31,
       "tie": 4,
       "pass": 5
      },
      {
-      "who": "Boomer Esiason (247)",
-      "spot": 32,
+      "who": "former Bills QB Drew Bledsoe (251)",
+      "spot": 30,
       "tie": 7,
       "pass": 8
      },
      {
-      "who": "Tony Romo (248)",
-      "spot": 31,
-      "tie": 8,
-      "pass": 9
+      "who": "Dan Fouts (254)",
+      "spot": 29,
+      "tie": 10,
+      "pass": 11
      }
     ],
-    "need2": 3,
+    "need2": 4,
     "goal2": "to pass him",
-    "done2": "He passed Y.A. Tittle (242) and moved up to No. 34."
-   },
-   {
-    "title": "Record against the Bears",
-    "detail": "A win makes him 2-0 as a starter against them in the regular season.",
-    "k": "win",
-    "need": 1,
-    "goal": "to go 2-0 against them",
-    "done": "Win! He's 2-0 as a starter against the Bears in the regular season."
-   },
-   {
-    "title": "NFL career passing yards",
-    "detail": "Needs 279 passing yards (career high in a game: 424). Ties Phil Simms (33,462) for No. 44; 280 passes him.",
-    "k": "passYds",
-    "need": 279,
-    "goal": "to tie Phil Simms (33,462) for No. 44",
-    "done": "He tied Phil Simms (33,462) for No. 44.",
-    "next": [
-     {
-      "who": "John Hadl (33,503)",
-      "spot": 43,
-      "tie": 320,
-      "pass": 321
-     },
-     {
-      "who": "the No. 42 mark (34,183)",
-      "spot": 42,
-      "tie": 1000,
-      "pass": 1001
-     },
-     {
-      "who": "Steve DeBerg (34,241)",
-      "spot": 41,
-      "tie": 1058,
-      "pass": 1059
-     }
-    ],
-    "need2": 280,
-    "goal2": "to pass him",
-    "done2": "He passed Phil Simms (33,462) and moved up to No. 44."
+    "done2": "He passed Boomer Esiason (247) and moved up to No. 32."
    }
   ],
-  "week": 15,
-  "opp": "CHI",
-  "oppNick": "Bears",
-  "oppColor": "#0B162A",
-  "home": true
+  "week": 16,
+  "opp": "DEN",
+  "oppNick": "Broncos",
+  "oppColor": "#002244",
+  "home": false
  },
  "wp": {
   "pts": [
    [
     0,
-    0.592,
+    0.579,
     0,
     0,
     "",
-    "T.Doman kicks 59 yards from BUF 35 to CHI 6. Z.Thomas to CHI 30 for 24 yards (S.Franklin; "
+    "J.Coleman right tackle to DEN 37 for 2 yards (D.Walker; D.Igbinosun)."
    ],
    [
-    8,
-    0.585,
+    38,
+    0.586,
     0,
     0,
     "",
-    "C.Williams pass short left to D.Swift ran ob at CHI 39 for 9 yards (T.Couch)."
+    "B.Nix pass short left to J.Waddle to DEN 43 for 6 yards (T.Couch; D.Igbinosun) [G.Rousseau"
    ],
    [
-    45,
-    0.564,
+    80,
+    0.579,
     0,
     0,
     "",
-    "D.Swift up the middle to CHI 41 for 2 yards (C.Bishop)."
+    "B.Nix pass short left to J.Waddle ran ob at 50 for 7 yards."
    ],
    [
-    78,
+    111,
+    0.556,
+    0,
+    0,
+    "",
+    "B.Nix pass incomplete short middle to J.Waddle."
+   ],
+   [
+    113,
     0.569,
     0,
     0,
     "",
-    "C.Williams pass short left to D.Swift to CHI 47 for 6 yards (C.Bishop)."
+    "R.Harvey right end to BUF 43 for 7 yards (C.Benford)."
    ],
    [
-    116,
-    0.564,
+    155,
+    0.562,
     0,
     0,
     "",
-    "D.Swift up the middle to CHI 49 for 2 yards (T.Bernard)."
+    "J.Coleman up the middle to BUF 41 for 2 yards (D.Walker; E.Oliver)."
    ],
    [
-    154,
-    0.57,
+    196,
+    0.589,
     0,
     0,
     "",
-    "C.Williams pass short right to L.Burden to BUF 18 for 33 yards (C.Bishop; T.Couch)."
+    "A.Prentice right guard to BUF 38 for 3 yards (T.Bernard; J.Solomon)."
    ],
    [
-    206,
+    227,
+    0.535,
+    0,
+    0,
+    "",
+    "B.Nix pass short right to R.Harvey to BUF 35 for 3 yards (D.Igbinosun)."
+   ],
+   [
+    268,
+    0.54,
+    0,
+    0,
+    "",
+    "B.Nix pass short left to R.Harvey to BUF 4 for 31 yards (C.Benford)."
+   ],
+   [
+    316,
+    0.472,
+    0,
+    0,
+    "",
+    "B.Nix pass incomplete short right to C.Sutton (D.Igbinosun)."
+   ],
+   [
+    321,
+    0.486,
+    0,
+    0,
+    "",
+    "A.Palczewski reported in as eligible. Direct snap to R.Harvey. R.Harvey right tackle to BU"
+   ],
+   [
+    364,
     0.505,
     0,
     0,
     "",
-    "C.Williams pass incomplete deep right."
+    "B.Nix pass incomplete short right to E.Engram."
    ],
    [
-    220,
-    0.442,
+    370,
+    0.547,
     0,
-    7,
-    "td",
-    "K.Monangai right guard for 18 yards, TOUCHDOWN. C.Santos extra point is GOOD, Center-S.Dal"
+    3,
+    "fg",
+    "W.Lutz 23 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
    ],
    [
-    226,
-    0.456,
+    375,
+    0.55,
     0,
-    7,
+    3,
     "",
-    "J.Cook right guard to BUF 38 for 3 yards (J.Lynch; G.Jarrett)."
+    "J.Allen scrambles left end to BUF 44 for 17 yards (N.Bonitto)."
    ],
    [
-    262,
-    0.45,
+    422,
+    0.573,
     0,
-    7,
+    3,
     "",
-    "J.Allen sacked at BUF 34 for -4 yards (M.Sweat)."
+    "J.Cook right tackle to BUF 48 for 4 yards (J.Turner)."
    ],
    [
-    300,
-    0.42,
+    463,
+    0.57,
     0,
-    7,
+    3,
     "",
-    "J.Allen pass short right to D.Kincaid to BUF 40 for 6 yards (T.Edwards; E.Hicks). PENALTY "
+    "J.Allen pass short middle to D.Kincaid to DEN 39 for 13 yards (R.Moss)."
    ],
    [
-    334,
-    0.376,
+    504,
+    0.597,
     0,
-    7,
+    3,
     "",
-    "T.Doman punts 59 yards to CHI 16, Center-R.Ferguson. K.Raymond to CHI 23 for 7 yards (J.An"
+    "J.Allen pass short right to J.Cook pushed ob at DEN 26 for 13 yards (J.McMillian)."
    ],
    [
-    346,
-    0.4,
+    542,
+    0.616,
     0,
-    7,
+    3,
     "",
-    "D.Swift left guard to CHI 25 for 2 yards (D.Walker; L.Jackson). BUF-L.Jackson was injured "
+    "J.Allen sacked at DEN 26 for 0 yards (M.Roach)."
    ],
    [
-    368,
-    0.407,
+    585,
+    0.602,
     0,
-    7,
+    3,
     "",
-    "D.Swift up the middle to CHI 35 for 10 yards (C.Benford; T.Bernard)."
+    "J.Allen pass short right to T.Johnson to DEN 27 for -1 yards (Z.Allen, N.Bonitto)."
    ],
    [
-    400,
-    0.381,
+    630,
+    0.581,
     0,
-    7,
+    3,
     "",
-    "C.Williams pass short left to D.Swift to CHI 41 for 6 yards (T.Bernard). PENALTY on CHI-D."
+    "J.Allen pass short right to T.Johnson pushed ob at DEN 25 for 2 yards (T.Hufanga)."
    ],
    [
-    419,
-    0.401,
-    0,
-    7,
+    666,
+    0.581,
+    3,
+    3,
+    "fg",
+    "T.Bass 43 yard field goal is GOOD, Center-R.Ferguson, Holder-T.Doman."
+   ],
+   [
+    667,
+    0.601,
+    3,
+    3,
     "",
-    "C.Williams pass deep right to R.Odunze to BUF 48 for 27 yards (C.Benford). Penalty on BUF-"
+    "B.Nix pass short left to J.Coleman to DEN 17 for 6 yards (D.Williams)."
    ],
    [
-    451,
-    0.355,
-    0,
-    7,
+    706,
+    0.596,
+    3,
+    3,
     "",
-    "D.Swift up the middle to BUF 45 for 3 yards (D.Igbinosun)."
+    "J.Coleman left guard to DEN 22 for 5 yards (D.Igbinosun; C.Bishop)."
    ],
    [
-    487,
-    0.359,
-    0,
-    7,
+    746,
+    0.584,
+    3,
+    3,
     "",
-    "C.Williams pass short left to K.Monangai to BUF 28 for 17 yards (D.Williams)."
+    "B.Nix pass short right to J.Coleman to DEN 29 for 7 yards (T.Bernard; B.Chubb)."
    ],
    [
-    532,
-    0.324,
-    0,
-    7,
+    789,
+    0.574,
+    3,
+    3,
     "",
-    "K.Monangai right guard to BUF 26 for 2 yards (T.Bernard; D.Williams)."
+    "B.Nix pass incomplete short right."
    ],
    [
-    570,
-    0.329,
-    0,
-    7,
+    793,
+    0.591,
+    3,
+    3,
     "",
-    "K.Monangai up the middle to BUF 24 for 2 yards (E.Oliver)."
+    "B.Nix pass short left to P.Bryant to DEN 43 for 14 yards (T.Bernard; C.Benford)."
    ],
    [
-    618,
-    0.265,
-    0,
-    14,
-    "td",
-    "C.Williams scrambles left end for 24 yards, TOUCHDOWN. C.Santos extra point is GOOD, Cente"
-   ],
-   [
-    653,
-    0.28,
-    0,
-    14,
+    834,
+    0.55,
+    3,
+    3,
     "",
-    "J.Allen pass deep middle to D.Moore to CHI 34 for 17 yards (E.Hicks)."
-   ],
-   [
-    695,
-    0.3,
-    0,
-    14,
-    "",
-    "J.Cook left guard to CHI 23 for 11 yards (D.Thieneman)."
-   ],
-   [
-    723,
-    0.314,
-    0,
-    14,
-    "",
-    "(No Huddle) J.Cook right guard to CHI 22 for 1 yard (G.Jarrett; D.Jackson)."
-   ],
-   [
-    760,
-    0.303,
-    0,
-    14,
-    "",
-    "J.Allen pass incomplete deep left to K.Coleman [G.Jarrett]."
-   ],
-   [
-    770,
-    0.353,
-    6,
-    14,
-    "td",
-    "J.Allen pass deep middle to D.Moore for 22 yards, TOUCHDOWN. T.Bass extra point is No Good"
-   ],
-   [
-    778,
-    0.335,
-    6,
-    14,
-    "",
-    "C.Williams pass incomplete deep left to K.Raymond."
-   ],
-   [
-    784,
-    0.347,
-    6,
-    14,
-    "",
-    "C.Williams pass incomplete deep right to R.Odunze. Chicago challenged the incomplete pass "
-   ],
-   [
-    806,
-    0.306,
-    6,
-    14,
-    "",
-    "K.Monangai right guard to BUF 38 for 4 yards (M.Danna; T.Couch)."
+    "B.Nix pass incomplete deep left to E.Engram (C.Bishop)."
    ],
    [
     842,
-    0.306,
-    6,
-    14,
+    0.564,
+    3,
+    3,
     "",
-    "C.Williams sacked at BUF 43 for -5 yards (M.Danna)."
+    "B.Nix pass short right to E.Engram to DEN 47 for 4 yards (D.Igbinosun). PENALTY on DEN-P.B"
    ],
    [
-    886,
-    0.334,
-    6,
-    14,
+    861,
+    0.586,
+    3,
+    3,
     "",
-    "C.Williams pass short left to S.Roush to BUF 34 for 9 yards (T.Couch)."
+    "B.Nix pass short middle to C.Sutton to DEN 41 for 8 yards (T.Bernard)."
    ],
    [
     900,
-    0.332,
-    6,
-    14,
+    0.587,
+    3,
+    3,
     "",
-    "C.Williams pass incomplete short left to K.Raymond (A.Hooker) [T.Parker]."
+    "B.Nix pass incomplete deep right to J.Waddle."
    ],
    [
     906,
-    0.403,
-    6,
-    14,
-    "to",
-    "J.Allen pass incomplete deep left to K.Coleman (M.Muhammad)."
-   ],
-   [
-    911,
-    0.389,
-    6,
-    14,
+    0.617,
+    3,
+    3,
     "",
-    "J.Cook right guard to BUF 38 for 4 yards (T.Edwards)."
+    "J.Crawshaw punts 43 yards to BUF 16, Center-M.Fraboni. G.Dortch to BUF 33 for 17 yards (D."
    ],
    [
-    950,
-    0.38,
-    6,
-    14,
+    915,
+    0.632,
+    3,
+    3,
     "",
-    "J.Allen pass short left to D.Moore to CHI 48 for 14 yards (I.Yiadom; D.Thieneman)."
+    "T.Grable reported in as eligible. J.Cook right end pushed ob at DEN 43 for 24 yards (T.Huf"
    ],
    [
-    986,
-    0.427,
-    6,
-    14,
+    942,
+    0.632,
+    3,
+    3,
     "",
-    "J.Allen pass deep middle to D.Moore pushed ob at CHI 6 for 42 yards (D.Thieneman)."
+    "J.Allen pass incomplete deep left to K.Shakir."
    ],
    [
-    1016,
-    0.502,
-    6,
-    14,
+    949,
+    0.618,
+    3,
+    3,
     "",
-    "(No Huddle) J.Cook up the middle to CHI 1 for 5 yards (D.Thieneman)."
+    "J.Allen pass incomplete deep middle to K.Coleman."
    ],
    [
-    1053,
-    0.512,
-    6,
-    14,
-    "",
-    "J.Allen left guard to CHI 1 for no gain (J.Lynch; N.Sewell)."
-   ],
-   [
-    1096,
-    0.494,
-    6,
-    14,
-    "",
-    "PENALTY on BUF-K.Shakir, False Start, 4 yards, enforced at CHI 1 - No Play."
-   ],
-   [
-    1113,
-    0.468,
-    6,
-    14,
-    "",
-    "J.Allen sacked at CHI 19 for -14 yards (M.Sweat)."
-   ],
-   [
-    1157,
-    0.419,
-    9,
-    14,
-    "fg",
-    "T.Bass 37 yard field goal is GOOD, Center-R.Ferguson, Holder-T.Doman."
-   ],
-   [
-    1162,
-    0.408,
-    9,
-    14,
-    "",
-    "C.Williams pass short right to H.Large to CHI 48 for 16 yards (D.Williams)."
-   ],
-   [
-    1196,
-    0.382,
-    9,
-    14,
-    "",
-    "C.Williams pass short left to D.Swift pushed ob at BUF 37 for 15 yards (T.Couch)."
-   ],
-   [
-    1220,
-    0.357,
-    9,
-    14,
-    "",
-    "Direct snap to D.Swift. C.Williams sacked at BUF 49 for -12 yards (T.Couch). The player do"
-   ],
-   [
-    1249,
-    0.397,
-    9,
-    14,
-    "",
-    "C.Williams scrambles right end ran ob at BUF 42 for 7 yards (T.Couch)."
-   ],
-   [
-    1285,
-    0.4,
-    9,
-    14,
-    "",
-    "C.Williams pass incomplete short middle to L.Burden."
-   ],
-   [
-    1291,
-    0.43,
-    9,
-    14,
-    "",
-    "T.Taylor punts 42 yards to end zone, Center-S.Daly, Touchback."
-   ],
-   [
-    1301,
-    0.454,
-    9,
-    14,
-    "",
-    "J.Allen scrambles right tackle to BUF 41 for 21 yards (D.Thieneman)."
-   ],
-   [
-    1345,
-    0.486,
-    9,
-    14,
-    "",
-    "J.Cook up the middle to BUF 44 for 3 yards (J.Simmons; D.Jackson)."
-   ],
-   [
-    1385,
-    0.478,
-    9,
-    14,
-    "",
-    "J.Allen sacked at BUF 41 for -3 yards (G.Jarrett)."
-   ],
-   [
-    1430,
-    0.447,
-    9,
-    14,
-    "",
-    "J.Allen scrambles left end pushed ob at BUF 45 for 4 yards (M.Sweat; D.Jackson)."
-   ],
-   [
-    1470,
-    0.42,
-    9,
-    14,
-    "",
-    "T.Doman punts 43 yards to CHI 12, Center-R.Ferguson, fair catch by K.Raymond."
-   ],
-   [
-    1476,
-    0.425,
-    9,
-    14,
-    "",
-    "K.Monangai right guard to CHI 20 for 8 yards (C.Bishop)."
-   ],
-   [
-    1519,
-    0.408,
-    9,
-    14,
-    "",
-    "K.Monangai left end to CHI 21 for 1 yard (G.Gaines; D.Williams)."
-   ],
-   [
-    1564,
-    0.413,
-    9,
-    14,
-    "",
-    "C.Williams right guard to CHI 23 for 2 yards (T.Bernard)."
-   ],
-   [
-    1605,
-    0.401,
-    9,
-    14,
-    "",
-    "K.Monangai right guard to CHI 26 for 3 yards (D.Williams; T.Bernard)."
-   ],
-   [
-    1649,
-    0.405,
-    9,
-    14,
-    "",
-    "K.Monangai right guard to CHI 26 for no gain (D.Walker)."
-   ],
-   [
-    1680,
-    0.424,
-    9,
-    14,
-    "",
-    "C.Williams pass deep left to J.Walker to BUF 35 for 39 yards (D.Igbinosun)."
-   ],
-   [
-    1725,
-    0.324,
-    9,
-    14,
-    "",
-    "D.Swift up the middle to BUF 32 for 3 yards (D.Carter)."
-   ],
-   [
-    1751,
-    0.328,
-    9,
-    14,
-    "",
-    "C.Williams pass incomplete short left."
-   ],
-   [
-    1760,
-    0.347,
-    9,
-    14,
-    "",
-    "C.Williams pass incomplete deep left to K.Raymond."
-   ],
-   [
-    1766,
-    0.374,
-    9,
-    14,
-    "",
-    "C.Santos 50 yard field goal is No Good, Wide Right, Center-S.Daly, Holder-T.Taylor."
-   ],
-   [
-    1771,
-    0.468,
-    9,
-    14,
-    "",
-    "J.Allen pass short middle to K.Shakir to BUF 45 for 5 yards (M.Muhammad)."
-   ],
-   [
-    1775,
-    0.468,
-    9,
-    14,
-    "",
-    "J.Allen pass deep left intended for D.Moore INTERCEPTED by D.Thieneman at CHI 10. D.Thiene"
-   ],
-   [
-    1783,
-    0.413,
-    9,
-    14,
-    "to",
-    "C.Williams pass deep left to K.Raymond ran ob at CHI 28 for 18 yards."
-   ],
-   [
-    1789,
-    0.382,
-    9,
-    14,
-    "",
-    "C.Williams pass deep right to R.Odunze to 50 for 22 yards (D.Hamlin)."
-   ],
-   [
-    1796,
-    0.344,
-    9,
-    14,
-    "",
-    "C.Williams pass incomplete deep middle (T.Couch)."
-   ],
-   [
-    1800,
-    0.44,
-    9,
-    14,
-    "",
-    "C.Santos kicks 60 yards from CHI 35 to BUF 5. G.Dortch to BUF 26 for 21 yards (B.Johnson)."
-   ],
-   [
-    1807,
-    0.441,
-    9,
-    14,
-    "",
-    "J.Cook up the middle to BUF 35 for 9 yards (E.Hicks)."
-   ],
-   [
-    1843,
-    0.467,
-    9,
-    14,
-    "",
-    "J.Cook left tackle to BUF 43 for 8 yards (M.Muhammad)."
-   ],
-   [
-    1881,
-    0.468,
-    9,
-    14,
-    "",
-    "K.Shakir left end pushed ob at CHI 47 for 10 yards (M.Sewell)."
-   ],
-   [
-    1918,
-    0.486,
-    9,
-    14,
-    "",
-    "J.Allen pass incomplete short middle to J.Hawes."
-   ],
-   [
-    1923,
-    0.468,
-    9,
-    14,
-    "",
-    "R.Davis right guard to 50 for -3 yards (J.Lynch)."
-   ],
-   [
-    1959,
-    0.434,
-    9,
-    14,
-    "",
-    "J.Allen pass short right to K.Coleman to CHI 47 for 3 yards (J.Johnson)."
-   ],
-   [
-    1997,
-    0.403,
-    9,
-    14,
-    "",
-    "T.Doman punts 37 yards to CHI 10, Center-R.Ferguson, fair catch by K.Raymond."
-   ],
-   [
-    2005,
-    0.399,
-    9,
-    14,
-    "",
-    "D.Swift left guard to CHI 7 for -3 yards (C.Bishop)."
-   ],
-   [
-    2040,
-    0.423,
-    9,
-    14,
-    "",
-    "C.Williams pass short right to L.Burden to CHI 12 for 5 yards (D.Williams; A.Hooker)."
-   ],
-   [
-    2080,
-    0.428,
-    9,
-    14,
-    "",
-    "C.Williams pass short left to R.Odunze to CHI 24 for 12 yards (D.Igbinosun)."
-   ],
-   [
-    2114,
-    0.367,
-    9,
-    14,
-    "",
-    "D.Swift right tackle to CHI 28 for 4 yards (D.Williams)."
-   ],
-   [
-    2149,
-    0.367,
-    9,
-    14,
-    "",
-    "C.Williams pass incomplete deep left to R.Odunze [D.Walker]. PENALTY on BUF-T.Couch, Illeg"
-   ],
-   [
-    2156,
-    0.33,
-    9,
-    14,
-    "",
-    "C.Williams sacked at CHI 30 for -8 yards (E.Oliver)."
-   ],
-   [
-    2202,
-    0.369,
-    9,
-    14,
-    "",
-    "C.Williams pass short right to S.Roush pushed ob at CHI 31 for 1 yard (T.Bernard)."
-   ],
-   [
-    2233,
-    0.388,
-    9,
-    14,
-    "",
-    "C.Williams pass short middle to L.Burden to CHI 41 for 10 yards (C.Bishop)."
-   ],
-   [
-    2271,
-    0.392,
-    9,
-    14,
-    "",
-    "T.Taylor punts 51 yards to BUF 8, Center-S.Daly. G.Dortch to BUF 18 for 10 yards (D.Hardy;"
-   ],
-   [
-    2282,
-    0.398,
-    9,
-    14,
-    "",
-    "J.Allen pass incomplete deep right to D.Knox."
-   ],
-   [
-    2290,
-    0.379,
-    9,
-    14,
+    954,
+    0.599,
+    3,
+    3,
     "",
     "J.Allen pass incomplete deep right to K.Coleman."
    ],
    [
-    2296,
-    0.354,
-    9,
-    14,
+    958,
+    0.568,
+    3,
+    3,
     "",
-    "J.Allen pass short left to T.Johnson to BUF 33 for 15 yards (M.Muhammad)."
+    "T.Doman punts 56 yards to DEN 11, Center-R.Ferguson. M.Mims to DEN 22 for 11 yards (J.Andr"
    ],
    [
-    2341,
-    0.423,
-    9,
-    14,
+    969,
+    0.579,
+    3,
+    3,
     "",
-    "J.Cook right tackle to BUF 38 for 5 yards (T.Edwards)."
+    "B.Nix pass short right to J.Waddle pushed ob at DEN 25 for 3 yards (C.Benford)."
    ],
    [
-    2378,
-    0.421,
-    9,
-    14,
+    988,
+    0.585,
+    3,
+    3,
     "",
-    "J.Cook up the middle to BUF 44 for 6 yards (N.Gallimore; M.Sewell)."
+    "B.Nix pass incomplete short left to J.Waddle."
    ],
    [
-    2417,
-    0.441,
-    9,
-    14,
+    992,
+    0.604,
+    3,
+    3,
     "",
-    "J.Allen pass incomplete short right to D.Moore (I.Yiadom)."
+    "B.Nix pass deep middle to P.Bryant to DEN 46 for 21 yards (T.White; D.Hamlin)."
    ],
    [
-    2424,
-    0.421,
-    9,
-    14,
+    1034,
+    0.541,
+    3,
+    3,
     "",
-    "J.Allen pass short right to K.Coleman to CHI 46 for 10 yards (J.Johnson)."
+    "R.Harvey left end to BUF 45 for 9 yards (K.Elarms-Orr; C.Bishop)."
    ],
    [
-    2466,
-    0.46,
-    9,
-    14,
+    1074,
+    0.515,
+    3,
+    3,
     "",
-    "J.Cook up the middle to CHI 44 for 2 yards (J.Loving)."
+    "R.Harvey up the middle to BUF 42 for 3 yards (P.Mathis; C.Benford)."
    ],
    [
-    2506,
-    0.445,
-    9,
-    14,
+    1113,
+    0.519,
+    3,
+    3,
     "",
-    "J.Allen pass deep middle to K.Shakir to CHI 11 for 33 yards (T.Edwards; S.Thomas)."
+    "B.Nix pass incomplete deep right to P.Bryant."
    ],
    [
-    2536,
-    0.54,
-    9,
-    14,
+    1121,
+    0.533,
+    3,
+    3,
     "",
-    "(No Huddle) J.Cook left guard to CHI 10 for 1 yard (J.Simmons)."
+    "B.Nix pass incomplete short left to C.Sutton (T.Sanders)."
    ],
    [
-    2576,
-    0.522,
-    9,
-    14,
+    1125,
+    0.553,
+    3,
+    3,
     "",
-    "J.Allen pass incomplete short left to D.Kincaid (I.Yiadom)."
+    "B.Nix pass short right to M.Mims to BUF 44 for -2 yards (T.Couch)."
    ],
    [
-    2579,
-    0.493,
-    9,
-    14,
+    1159,
+    0.589,
+    3,
+    3,
     "",
-    "J.Allen pass short middle to K.Shakir to CHI 4 for 6 yards (T.Edwards)."
+    "J.Crawshaw punts 31 yards to BUF 13, Center-M.Fraboni, fair catch by G.Dortch."
    ],
    [
-    2627,
-    0.655,
-    17,
-    14,
+    1165,
+    0.599,
+    3,
+    3,
+    "",
+    "J.Cook left guard to BUF 13 for no gain (J.Strnad)."
+   ],
+   [
+    1206,
+    0.584,
+    3,
+    3,
+    "",
+    "J.Allen pass deep right to K.Shakir to BUF 32 for 19 yards (J.McMillian)."
+   ],
+   [
+    1252,
+    0.627,
+    3,
+    3,
+    "",
+    "J.Allen pass incomplete short right [Q.Robinson]."
+   ],
+   [
+    1260,
+    0.613,
+    3,
+    3,
+    "",
+    "J.Allen pass short left to K.Shakir to BUF 32 for no gain (R.Moss). PENALTY on DEN-R.Moss,"
+   ],
+   [
+    1284,
+    0.65,
+    3,
+    3,
+    "",
+    "J.Allen pass incomplete deep right to T.Shavers (J.McMillian)."
+   ],
+   [
+    1290,
+    0.636,
+    3,
+    3,
+    "",
+    "J.Cook up the middle to DEN 38 for 15 yards (T.Hufanga)."
+   ],
+   [
+    1330,
+    0.673,
+    3,
+    3,
+    "",
+    "J.Cook up the middle to DEN 35 for 3 yards (E.Uwazurike)."
+   ],
+   [
+    1372,
+    0.667,
+    3,
+    3,
+    "",
+    "J.Allen pass incomplete deep left to R.Davis."
+   ],
+   [
+    1379,
+    0.649,
+    3,
+    3,
+    "",
+    "J.Allen pass short right to D.Kincaid to DEN 26 for 9 yards (R.Moss)."
+   ],
+   [
+    1423,
+    0.691,
+    3,
+    3,
+    "",
+    "J.Allen scrambles right end to DEN 20 for 6 yards (D.Jones; N.Bonitto). PENALTY on DEN-P.S"
+   ],
+   [
+    1452,
+    0.709,
+    3,
+    3,
+    "",
+    "J.Cook right tackle to DEN 11 for 4 yards (P.Surtain; J.Turner)."
+   ],
+   [
+    1496,
+    0.707,
+    3,
+    3,
+    "",
+    "J.Allen pass short left to D.Kincaid to DEN 6 for 5 yards (J.McMillian; J.Turner). BUF-S.B"
+   ],
+   [
+    1517,
+    0.716,
+    3,
+    3,
+    "",
+    "J.Cook left end to DEN 4 for 2 yards (D.Tillman)."
+   ],
+   [
+    1552,
+    0.733,
+    3,
+    3,
+    "",
+    "T.Grable reported in as eligible. J.Cook right guard to DEN 5 for -1 yards (J.Turner). ** "
+   ],
+   [
+    1591,
+    0.717,
+    3,
+    3,
+    "",
+    "J.Allen pass incomplete short left to D.Kincaid (R.Moss)."
+   ],
+   [
+    1601,
+    0.763,
+    10,
+    3,
     "td",
-    "J.Allen pass short left to D.Moore for 4 yards, TOUCHDOWN. TWO-POINT CONVERSION ATTEMPT. J"
+    "J.Allen pass short left to D.Kincaid for 5 yards, TOUCHDOWN. T.Bass extra point is GOOD, C"
    ],
    [
-    2632,
-    0.647,
-    17,
-    14,
+    1605,
+    0.761,
+    10,
+    3,
     "",
-    "K.Monangai up the middle to CHI 33 for 4 yards (C.Bishop; T.Bernard). PENALTY on CHI-G.Bra"
+    "J.Coleman right tackle to DEN 29 for 2 yards (J.Solomon)."
    ],
    [
-    2658,
-    0.678,
-    17,
-    14,
+    1643,
+    0.768,
+    10,
+    3,
     "",
-    "K.Monangai up the middle to CHI 23 for 4 yards (T.Bernard)."
+    "B.Nix pass short left to R.Harvey to DEN 31 for 2 yards (D.Williams). PENALTY on DEN-G.Bol"
+   ],
+   [
+    1668,
+    0.788,
+    10,
+    3,
+    "",
+    "B.Nix pass short right to M.Mims to DEN 36 for 17 yards (C.Benford)."
+   ],
+   [
+    1680,
+    0.756,
+    10,
+    3,
+    "",
+    "A.Palczewski reported in as eligible. J.Coleman left tackle to DEN 42 for 6 yards (B.Chubb"
+   ],
+   [
+    1711,
+    0.742,
+    10,
+    3,
+    "",
+    "PENALTY on DEN-G.Bolles, False Start, 5 yards, enforced at DEN 42 - No Play. 10-second run"
+   ],
+   [
+    1722,
+    0.753,
+    10,
+    3,
+    "",
+    "B.Nix pass incomplete deep left to T.Franklin (D.Igbinosun). The Replay Official reviewed "
+   ],
+   [
+    1728,
+    0.71,
+    10,
+    3,
+    "",
+    "B.Nix pass deep right to J.Waddle ran ob at BUF 14 for 22 yards (A.Hooker)."
+   ],
+   [
+    1733,
+    0.673,
+    10,
+    3,
+    "",
+    "B.Nix pass incomplete short left to T.Franklin (D.Igbinosun)."
+   ],
+   [
+    1738,
+    0.688,
+    10,
+    3,
+    "",
+    "B.Nix pass short right to P.Bryant to BUF 9 for 5 yards (C.Benford)."
+   ],
+   [
+    1742,
+    0.691,
+    10,
+    3,
+    "",
+    "B.Nix pass incomplete short left to R.Harvey (D.Hamlin)."
+   ],
+   [
+    1753,
+    0.743,
+    10,
+    6,
+    "fg",
+    "W.Lutz 27 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
+   ],
+   [
+    1768,
+    0.748,
+    10,
+    6,
+    "",
+    "J.Allen pass incomplete deep left to K.Coleman."
+   ],
+   [
+    1773,
+    0.731,
+    10,
+    6,
+    "",
+    "J.Allen sacked at BUF 41 for 0 yards (sack split by J.Strnad and Q.Robinson)."
+   ],
+   [
+    1779,
+    0.696,
+    10,
+    6,
+    "",
+    "T.Doman punts 37 yards to DEN 22, Center-R.Ferguson, fair catch by M.Mims. PENALTY on DEN-"
+   ],
+   [
+    1785,
+    0.759,
+    10,
+    6,
+    "",
+    "J.Allen scrambles left end to BUF 49 for 3 yards (J.McMillian; D.Tillman)."
+   ],
+   [
+    1794,
+    0.754,
+    10,
+    6,
+    "",
+    "J.Allen pass incomplete short middle. PENALTY on BUF-A.Anderson, Offensive Holding, 10 yar"
+   ],
+   [
+    1798,
+    0.732,
+    10,
+    6,
+    "",
+    "J.Allen pass short right to K.Shakir to DEN 46 for 15 yards (B.Jones)."
+   ],
+   [
+    1800,
+    0.73,
+    10,
+    6,
+    "",
+    "W.Lutz kicks 56 yards from DEN 35 to BUF 9. G.Dortch pushed ob at BUF 49 for 40 yards (J.S"
+   ],
+   [
+    1808,
+    0.732,
+    10,
+    6,
+    "",
+    "J.Allen pass short right to D.Kincaid to BUF 28 for 2 yards (Q.Robinson)."
+   ],
+   [
+    1847,
+    0.724,
+    10,
+    6,
+    "",
+    "J.Allen pass short left to K.Shakir to 50 for 22 yards (T.Hufanga)."
+   ],
+   [
+    1888,
+    0.766,
+    10,
+    6,
+    "",
+    "J.Cook left guard to DEN 46 for 4 yards (J.Turner)."
+   ],
+   [
+    1926,
+    0.765,
+    10,
+    6,
+    "",
+    "J.Allen pass incomplete short right [D.Tillman]."
+   ],
+   [
+    1932,
+    0.748,
+    10,
+    6,
+    "",
+    "J.Allen pass short right to T.Johnson to DEN 38 for 8 yards (B.Jones)."
+   ],
+   [
+    1969,
+    0.785,
+    10,
+    6,
+    "",
+    "J.Allen pass short middle to D.Kincaid to DEN 29 for 9 yards (J.Strnad)."
+   ],
+   [
+    2010,
+    0.805,
+    10,
+    6,
+    "",
+    "J.Allen pass short left to D.Moore to DEN 17 for 12 yards (J.Strnad). FUMBLES (J.Strnad), "
+   ],
+   [
+    2020,
+    0.684,
+    10,
+    6,
+    "to",
+    "J.Coleman right end to DEN 29 for 3 yards (D.Carter)."
+   ],
+   [
+    2056,
+    0.691,
+    10,
+    6,
+    "",
+    "B.Nix pass short right to J.Coleman to DEN 38 for 9 yards (C.Benford)."
+   ],
+   [
+    2097,
+    0.664,
+    10,
+    6,
+    "",
+    "J.Coleman up the middle to DEN 40 for 2 yards (T.Couch)."
+   ],
+   [
+    2138,
+    0.674,
+    10,
+    6,
+    "",
+    "B.Nix pass short right to R.Harvey to DEN 37 for -3 yards (D.Igbinosun, J.Solomon)."
+   ],
+   [
+    2172,
+    0.705,
+    10,
+    6,
+    "",
+    "B.Nix pass short left to T.Franklin to DEN 47 for 10 yards (D.Igbinosun)."
+   ],
+   [
+    2215,
+    0.707,
+    10,
+    6,
+    "",
+    "R.Harvey up the middle to 50 for 3 yards (D.Walker)."
+   ],
+   [
+    2250,
+    0.642,
+    10,
+    6,
+    "",
+    "B.Nix pass incomplete deep middle to E.Engram (D.Williams)."
+   ],
+   [
+    2254,
+    0.659,
+    10,
+    6,
+    "",
+    "R.Harvey up the middle to BUF 47 for 3 yards (C.Bishop)."
+   ],
+   [
+    2294,
+    0.672,
+    10,
+    6,
+    "",
+    "B.Nix pass short right to P.Bryant pushed ob at BUF 40 for 7 yards (C.Benford)."
+   ],
+   [
+    2327,
+    0.622,
+    10,
+    6,
+    "",
+    "B.Nix pass short right to J.Waddle pushed ob at BUF 29 for 11 yards (T.Couch)."
+   ],
+   [
+    2362,
+    0.598,
+    10,
+    6,
+    "",
+    "J.Coleman left tackle to BUF 27 for 2 yards (T.Bernard)."
+   ],
+   [
+    2400,
+    0.609,
+    10,
+    6,
+    "",
+    "B.Nix pass short left to P.Bryant pushed ob at BUF 21 for 6 yards (D.Igbinosun)."
+   ],
+   [
+    2432,
+    0.598,
+    10,
+    6,
+    "",
+    "B.Nix left end to BUF 21 for no gain (D.Igbinosun)."
+   ],
+   [
+    2478,
+    0.643,
+    10,
+    6,
+    "",
+    "(Run formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at BUF 21 - No Play."
+   ],
+   [
+    2502,
+    0.641,
+    10,
+    9,
+    "fg",
+    "W.Lutz 44 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
+   ],
+   [
+    2510,
+    0.692,
+    10,
+    9,
+    "",
+    "J.Cook right tackle to BUF 48 for -3 yards (J.Jackson)."
+   ],
+   [
+    2550,
+    0.665,
+    10,
+    9,
+    "",
+    "J.Allen sacked at BUF 48 for 0 yards (E.Uwazurike). Penalty on BUF-S.Brown, Offensive Hold"
+   ],
+   [
+    2577,
+    0.639,
+    10,
+    9,
+    "",
+    "J.Allen pass short middle to K.Coleman to DEN 40 for 12 yards (P.Surtain). ** Injury Updat"
+   ],
+   [
+    2615,
+    0.644,
+    10,
+    9,
+    "",
+    "T.Grable reported in as eligible. J.Cook right guard to DEN 35 for 5 yards (M.Roach)."
+   ],
+   [
+    2653,
+    0.724,
+    10,
+    9,
+    "",
+    "J.Allen pass short right to J.Cook pushed ob at DEN 31 for 4 yards (J.Strnad)."
+   ],
+   [
+    2683,
+    0.723,
+    10,
+    9,
+    "",
+    "J.Allen pass short right to J.Cook pushed ob at DEN 13 for 18 yards (P.Surtain)."
    ],
    [
     2700,
-    0.687,
-    17,
-    14,
+    0.77,
+    10,
+    9,
     "",
-    "C.Williams sacked at CHI 15 for -8 yards (J.Solomon)."
+    "J.Allen pass short left to J.Cook ran ob at DEN 8 for 5 yards (J.Turner)."
    ],
    [
-    2724,
-    0.735,
-    17,
-    14,
+    2730,
+    0.773,
+    10,
+    9,
     "",
-    "C.Williams pass short right to D.Swift to CHI 25 for 10 yards (T.Bernard)."
-   ],
-   [
-    2756,
-    0.746,
-    17,
-    14,
-    "",
-    "T.Taylor punts 63 yards to BUF 12, Center-S.Daly. G.Dortch to BUF 17 for 5 yards (R.Johnso"
-   ],
-   [
-    2769,
-    0.708,
-    17,
-    14,
-    "",
-    "J.Allen pass incomplete deep right to D.Kincaid."
+    "T.Johnson right end to DEN 10 for -2 yards (Q.Robinson)."
    ],
    [
     2774,
-    0.689,
-    17,
-    14,
+    0.746,
+    10,
+    9,
     "",
-    "J.Cook right tackle to BUF 19 for 2 yards (J.Simmons; S.Thomas)."
+    "J.Allen sacked at DEN 21 for -11 yards (Z.Allen)."
    ],
    [
-    2815,
-    0.671,
-    17,
-    14,
+    2818,
+    0.682,
+    10,
+    9,
     "",
-    "J.Allen pass short left to K.Shakir pushed ob at CHI 31 for 50 yards (I.Yiadom). PENALTY o"
+    "T.Bass 39 yard field goal is No Good, Wide Right, Center-R.Ferguson, Holder-T.Doman."
    ],
    [
-    2844,
-    0.784,
-    17,
-    14,
+    2822,
+    0.557,
+    10,
+    9,
     "",
-    "J.Allen pass incomplete short middle to D.Kincaid."
+    "B.Nix pass short middle to P.Bryant to BUF 48 for 23 yards (A.Hooker)."
    ],
    [
-    2849,
-    0.767,
-    17,
-    14,
+    2866,
+    0.495,
+    10,
+    9,
     "",
-    "J.Cook right end to CHI 46 for no gain (S.Thomas)."
+    "B.Nix pass incomplete short middle to A.Trautman."
    ],
    [
-    2892,
-    0.747,
-    17,
-    14,
+    2870,
+    0.519,
+    10,
+    9,
     "",
-    "J.Allen scrambles right end to CHI 37 for 9 yards (G.Jarrett). Buffalo challenged the shor"
+    "R.Harvey up the middle to BUF 41 for 7 yards (D.Williams)."
    ],
    [
-    2918,
-    0.891,
-    24,
-    14,
+    2910,
+    0.506,
+    10,
+    9,
+    "",
+    "B.Nix pass incomplete deep left to T.Franklin. PENALTY on BUF-C.Benford, Defensive Pass In"
+   ],
+   [
+    2915,
+    0.426,
+    10,
+    9,
+    "",
+    "B.Nix pass incomplete deep left to A.Trautman."
+   ],
+   [
+    2920,
+    0.45,
+    10,
+    9,
+    "",
+    "B.Nix pass deep right to P.Bryant ran ob at BUF 2 for 23 yards."
+   ],
+   [
+    2960,
+    0.254,
+    10,
+    17,
     "td",
-    "J.Allen pass short left to K.Shakir for 36 yards, TOUCHDOWN. T.Bass extra point is GOOD, C"
+    "B.Nix pass short right to P.Bryant for 2 yards, TOUCHDOWN. TWO-POINT CONVERSION ATTEMPT. B"
    ],
    [
-    2926,
-    0.891,
-    24,
-    14,
+    2965,
+    0.261,
+    10,
+    17,
     "",
-    "C.Williams pass deep right to R.Odunze ran ob at CHI 43 for 17 yards. Buffalo challenged t"
+    "J.Cook right guard to BUF 33 for 4 yards (J.Jackson; D.Jones)."
    ],
    [
-    2931,
-    0.901,
-    24,
-    14,
+    3004,
+    0.25,
+    10,
+    17,
     "",
-    "C.Williams pass short left to L.Burden pushed ob at CHI 40 for 14 yards (C.Bishop)."
+    "J.Cook right guard to BUF 37 for 4 yards (J.Turner; B.Jones)."
    ],
    [
-    2961,
-    0.879,
-    24,
-    14,
+    3043,
+    0.242,
+    10,
+    17,
     "",
-    "C.Williams pass short middle to C.Williams ran ob at BUF 49 for 11 yards (C.Bishop)."
+    "J.Allen pass short right to K.Shakir to BUF 46 for 9 yards (D.Key, J.Turner). FUMBLES (J.T"
    ],
    [
-    2999,
-    0.87,
-    24,
-    14,
+    3089,
+    0.275,
+    10,
+    17,
     "",
-    "C.Williams pass deep right to K.Raymond ran ob at BUF 32 for 17 yards."
+    "T.Grable reported in as eligible. R.Davis left guard to BUF 49 for 3 yards (J.Jackson)."
    ],
    [
-    3012,
-    0.846,
-    24,
-    14,
+    3128,
+    0.256,
+    10,
+    17,
     "",
-    "(No Huddle) C.Williams pass deep left to R.Odunze to BUF 11 for 21 yards (D.Igbinosun) [T."
+    "J.Cook right end to DEN 48 for 3 yards (M.Roach; Z.Allen)."
    ],
    [
-    3054,
-    0.813,
-    24,
-    14,
+    3172,
+    0.233,
+    10,
+    17,
     "",
-    "C.Williams up the middle to BUF 8 for 3 yards (D.Walker)."
+    "J.Allen pass short left to K.Shakir pushed ob at DEN 42 for 6 yards (K.Abrams-Draine). DEN"
    ],
    [
-    3096,
-    0.826,
-    24,
-    14,
+    3201,
+    0.279,
+    10,
+    17,
     "",
-    "C.Williams pass short left to Z.Thomas pushed ob at BUF 2 for 6 yards (T.Couch)."
+    "J.Allen pass incomplete deep middle to K.Shakir."
    ],
    [
-    3122,
-    0.753,
-    24,
-    21,
-    "td",
-    "D.Swift right guard for 2 yards, TOUCHDOWN. C.Santos extra point is GOOD, Center-S.Daly, H"
-   ],
-   [
-    3130,
-    0.765,
-    24,
-    21,
+    3206,
+    0.252,
+    10,
+    17,
     "",
-    "J.Allen pass incomplete short right. Penalty on BUF, Illegal Formation, declined."
+    "J.Allen pass incomplete short right to K.Shakir (Q.Robinson)."
    ],
    [
-    3138,
-    0.745,
-    24,
-    21,
+    3210,
+    0.22,
+    10,
+    17,
     "",
-    "J.Cook left guard pushed ob at CHI 22 for 48 yards (D.Jackson)."
+    "J.Allen pass short left to K.Shakir to DEN 17 for 25 yards (B.Jones). ** Injury Update: DE"
    ],
    [
-    3177,
-    0.868,
-    24,
-    21,
+    3256,
+    0.344,
+    10,
+    17,
     "",
-    "J.Cook right tackle to CHI 20 for 2 yards (N.Sewell; S.Thomas)."
+    "J.Cook right tackle to DEN 14 for 3 yards (J.Turner)."
    ],
    [
-    3222,
-    0.868,
-    24,
-    21,
+    3295,
+    0.321,
+    10,
+    17,
     "",
-    "J.Allen scrambles up the middle to CHI 11 for 9 yards (S.Thomas)."
+    "J.Allen pass short middle to D.Kincaid to DEN 6 for 8 yards (J.Turner)."
    ],
    [
-    3266,
-    0.903,
-    24,
-    21,
+    3337,
+    0.373,
+    10,
+    17,
     "",
-    "J.Cook up the middle to CHI 10 for 1 yard (D.Jackson)."
-   ],
-   [
-    3312,
-    0.947,
-    31,
-    21,
-    "td",
-    "J.Allen pass short left to K.Coleman for 10 yards, TOUCHDOWN. T.Bass extra point is GOOD, "
-   ],
-   [
-    3319,
-    0.933,
-    31,
-    21,
-    "",
-    "C.Williams pass short left to S.Roush to BUF 45 for 12 yards (T.Bernard)."
-   ],
-   [
-    3348,
-    0.927,
-    31,
-    21,
-    "",
-    "C.Williams pass short right to K.Raymond ran ob at BUF 34 for 11 yards."
-   ],
-   [
-    3353,
-    0.914,
-    31,
-    21,
-    "",
-    "C.Williams pass incomplete deep left."
-   ],
-   [
-    3362,
-    0.928,
-    31,
-    21,
-    "",
-    "C.Williams pass incomplete short left to S.Roush. PENALTY on BUF-T.Parker, Defensive Offsi"
-   ],
-   [
-    3368,
-    0.918,
-    31,
-    21,
-    "",
-    "C.Williams scrambles left tackle ran ob at BUF 17 for 12 yards (D.Hamlin)."
+    "J.Cook right tackle to DEN 7 for -1 yards (J.Strnad, D.Jones)."
    ],
    [
     3376,
-    0.894,
-    31,
-    21,
+    0.316,
+    10,
+    17,
     "",
-    "C.Williams sacked at BUF 25 for -8 yards (sack split by D.Walker and T.Parker)."
+    "J.Allen pass incomplete short right to D.Moore."
    ],
    [
-    3403,
-    0.934,
-    31,
-    21,
+    3385,
+    0.42,
+    17,
+    17,
+    "td",
+    "J.Allen pass short left to K.Shakir for 7 yards, TOUCHDOWN. T.Bass extra point is GOOD, Ce"
+   ],
+   [
+    3423,
+    0.428,
+    17,
+    17,
     "",
-    "C.Williams pass deep left to L.Burden to BUF 2 for 23 yards (T.Bernard; J.Hancock)."
+    "B.Nix pass incomplete short right [B.Chubb]."
    ],
    [
     3427,
-    0.849,
-    31,
-    21,
+    0.479,
+    17,
+    17,
     "",
-    "D.Swift right guard for 2 yards, TOUCHDOWN NULLIFIED by Penalty. PENALTY on CHI, Illegal S"
+    "B.Nix pass incomplete short right to E.Engram (A.Hooker)."
    ],
    [
-    3438,
-    0.816,
-    31,
-    28,
-    "td",
-    "C.Williams pass short right to L.Burden for 7 yards, TOUCHDOWN. C.Santos extra point is GO"
+    3435,
+    0.578,
+    17,
+    17,
+    "",
+    "J.Crawshaw punts 45 yards to BUF 16, Center-M.Fraboni. G.Dortch to BUF 33 for 17 yards (J."
    ],
    [
-    3439,
-    0.889,
-    31,
-    28,
+    3447,
+    0.281,
+    17,
+    17,
     "",
-    "J.Cook right guard to CHI 38 for 5 yards (M.Sewell)."
-   ],
-   [
-    3444,
-    0.893,
-    31,
-    28,
-    "",
-    "J.Allen right tackle to CHI 38 for no gain (S.Thomas)."
-   ],
-   [
-    3451,
-    0.874,
-    31,
-    28,
-    "",
-    "J.Allen pass short left to T.Johnson to CHI 29 for 9 yards (D.Jackson)."
-   ],
-   [
-    3457,
-    0.922,
-    31,
-    28,
-    "",
-    "J.Cook up the middle to CHI 25 for 4 yards (D.Jackson; M.Sewell)."
+    "R.Harvey up the middle to BUF 33 for 2 yards (B.Chubb)."
    ],
    [
     3480,
-    0.965,
-    31,
-    28,
+    0.276,
+    17,
+    17,
     "",
-    "J.Cook right end to CHI 30 for -5 yards (M.Sewell)."
+    "B.Nix pass incomplete short right to C.Sutton (D.Igbinosun)."
    ],
    [
-    3526,
-    0.968,
-    31,
-    28,
+    3484,
+    0.328,
+    17,
+    17,
     "",
-    "T.Grable reported in as eligible. J.Allen right end to CHI 27 for 3 yards (M.Sewell)."
+    "B.Nix pass incomplete short middle to J.Waddle (D.Hamlin). PENALTY on BUF-D.Hamlin, Defens"
    ],
    [
-    3577,
-    0.992,
-    34,
-    28,
+    3489,
+    0.181,
+    17,
+    17,
+    "",
+    "J.Coleman left guard to BUF 17 for 2 yards (P.Mathis; D.Walker)."
+   ],
+   [
+    3493,
+    0.195,
+    17,
+    17,
+    "",
+    "B.Nix pass short left to R.Harvey to BUF 14 for 3 yards (T.Bernard; C.Bishop)."
+   ],
+   [
+    3502,
+    0.204,
+    17,
+    17,
+    "",
+    "B.Nix pass incomplete short right. Penalty on DEN-G.Bolles, Offensive Holding, declined."
+   ],
+   [
+    3510,
+    0.295,
+    17,
+    20,
     "fg",
-    "T.Bass 45 yard field goal is GOOD, Center-R.Ferguson, Holder-T.Doman."
+    "W.Lutz 32 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
    ],
    [
-    3586,
-    0.985,
-    34,
-    28,
+    3515,
+    0.353,
+    17,
+    20,
     "",
-    "C.Williams pass incomplete deep right to R.Odunze (D.Igbinosun). PENALTY on BUF-D.Igbinosu"
+    "J.Allen pass incomplete short right to T.Johnson."
    ],
    [
-    3591,
-    0.985,
-    34,
-    28,
+    3519,
+    0.298,
+    17,
+    20,
     "",
-    "C.Williams pass incomplete short right to L.Burden (C.Benford)."
+    "J.Allen pass short left to D.Moore ran ob at BUF 49 for 12 yards (T.Hufanga)."
    ],
    [
-    3597,
-    0.985,
-    34,
-    28,
+    3523,
+    0.419,
+    17,
+    20,
     "",
-    "C.Williams pass short right to R.Odunze to CHI 41 for 6 yards (J.Solomon). PENALTY on CHI,"
+    "PENALTY on DEN-N.Bonitto, Neutral Zone Infraction, 5 yards, enforced at BUF 49 - No Play."
+   ],
+   [
+    3530,
+    0.862,
+    24,
+    20,
+    "td",
+    "J.Allen pass deep middle to D.Moore for 46 yards, TOUCHDOWN [M.Roach]. T.Bass extra point "
+   ],
+   [
+    3535,
+    0.837,
+    24,
+    20,
+    "",
+    "B.Nix pass deep middle to P.Bryant to BUF 48 for 22 yards (D.Hamlin)."
+   ],
+   [
+    3559,
+    0.77,
+    24,
+    20,
+    "",
+    "B.Nix pass short middle to R.Harvey to BUF 33 for 15 yards (C.Bishop)."
+   ],
+   [
+    3565,
+    0.67,
+    24,
+    20,
+    "",
+    "B.Nix pass short left to P.Bryant to BUF 25 for 8 yards (T.Bernard). FUMBLES (T.Bernard), "
+   ],
+   [
+    3572,
+    0.989,
+    24,
+    20,
+    "to",
+    "J.Allen kneels to BUF 22 for -1 yards."
    ],
    [
     3600,
     1,
-    34,
-    28,
+    24,
+    20,
     "end",
     "Final"
    ]

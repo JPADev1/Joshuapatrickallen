@@ -1,259 +1,179 @@
 {
- "updated": "2026-12-25",
- "gameId": "2026_16_BUF_DEN",
- "week": 16,
- "label": "Week 16",
+ "updated": "2026-12-26",
+ "gameId": "2026_17_BUF_MIA",
+ "week": 17,
+ "label": "Week 17",
  "bills": {
   "name": "Buffalo Bills",
-  "record": "12-2"
+  "record": "13-2"
  },
  "opp": {
-  "name": "Denver Broncos",
-  "abbr": "DEN",
-  "nick": "Broncos",
-  "record": "11-3"
+  "name": "Miami Dolphins",
+  "abbr": "MIA",
+  "nick": "Dolphins",
+  "record": "1-13"
  },
  "home": false,
- "gameday": "2026-12-25",
- "date": "Friday, Dec. 25, 2026",
- "time": "4:30 p.m. ET",
- "venue": "Empower Field at Mile High, Denver",
- "tv": "Netflix",
+ "gameday": "2027-01-03",
+ "date": "Sunday, Jan. 3, 2027",
+ "time": "1:00 p.m. ET",
+ "venue": "Hard Rock Stadium, Miami Gardens",
+ "tv": "CBS",
  "analyst": "",
  "series": {
-  "summary": "Bills are 5-5 against the Broncos in the regular season since 1999.",
-  "last": "Last meeting: Jan. 17, 2026, Broncos 33, Bills 30."
+  "summary": "Bills are 35-20 against the Dolphins in the regular season since 1999.",
+  "last": "Last meeting: Nov. 22, 2026, Bills 26, Dolphins 9."
  },
  "injuries": {
-  "week": 16,
-  "bills": [
-   {
-    "name": "Greg Gaines",
-    "pos": "DT",
-    "injury": "Ankle",
-    "status": "Out",
-    "game": true
-   },
-   {
-    "name": "Keleki Latu",
-    "pos": "TE",
-    "injury": "Thumb",
-    "status": "Out",
-    "game": true
-   },
-   {
-    "name": "Landon Jackson",
-    "pos": "DE",
-    "injury": "Concussion",
-    "status": "Out",
-    "game": true
-   },
-   {
-    "name": "Zane Durant",
-    "pos": "DE",
-    "injury": "Neck",
-    "status": "Out",
-    "game": true
-   },
-   {
-    "name": "Greg Rousseau",
-    "pos": "LB",
-    "injury": "Knee",
-    "status": "Questionable",
-    "game": true
-   },
-   {
-    "name": "Ed Oliver",
-    "pos": "DE",
-    "injury": "Not injury related - resting player",
-    "status": "DNP",
-    "game": false
-   },
-   {
-    "name": "Terrel Bernard",
-    "pos": "LB",
-    "injury": "Not injury related - resting player",
-    "status": "DNP",
-    "game": false
-   }
-  ],
-  "opp": [
-   {
-    "name": "Alex Singleton",
-    "pos": "LB",
-    "injury": "Ankle",
-    "status": "Out",
-    "game": true
-   },
-   {
-    "name": "Jonathon Cooper",
-    "pos": "LB",
-    "injury": "Ankle",
-    "status": "Out",
-    "game": true
-   },
-   {
-    "name": "Malcolm Roach",
-    "pos": "DT",
-    "injury": "Illness",
-    "status": "Questionable",
-    "game": true
-   },
-   {
-    "name": "Mike McGlinchey",
-    "pos": "T",
-    "injury": "Ankle",
-    "status": "Questionable",
-    "game": true
-   }
-  ],
-  "note": "Game status (Out, Doubtful, Questionable) is from the final injury report. Full participants without a game status are not listed.",
-  "hash": "08b08c8e2b07",
-  "changed": "Fri. Dec. 25, 5:53 a.m. ET",
-  "changedIso": "2026-12-25T05:53-05:00"
+  "week": 17,
+  "bills": [],
+  "opp": [],
+  "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
+  "hash": "6146ae8aa29f",
+  "changed": "Fri. Dec. 25, 10:11 p.m. ET",
+  "changedIso": "2026-12-25T22:11-05:00"
  },
  "allenVs": {
-  "wins": 2,
-  "losses": 1,
-  "games": 3,
-  "cmp": 58,
-  "att": 91,
-  "yds": 721,
-  "td": 5,
-  "int": 3,
-  "sacks": 2,
-  "rushAtt": 16,
-  "rushYds": 102,
-  "rushTD": 3,
-  "rating": 92.8,
+  "wins": 14,
+  "losses": 3,
+  "games": 17,
+  "cmp": 393,
+  "att": 590,
+  "yds": 4560,
+  "td": 43,
+  "int": 11,
+  "sacks": 28,
+  "rushAtt": 97,
+  "rushYds": 703,
+  "rushTD": 5,
+  "rating": 106.3,
   "postWins": 1,
-  "postLosses": 1
+  "postLosses": 0
  },
  "boxscores": [
   {
-   "gameId": "2025_20_BUF_DEN",
-   "date": "Jan. 17, 2026",
-   "site": "Empower Field at Mile High, Denver",
-   "week": "Playoffs",
+   "gameId": "2026_11_MIA_BUF",
+   "date": "Nov. 22, 2026",
+   "site": "Highmark Stadium, Orchard Park",
+   "week": "Week 11",
    "teams": [
-    "Bills",
-    "Broncos"
+    "Dolphins",
+    "Bills"
    ],
    "line": [
     [
-     7,
-     3,
-     7,
-     13,
      0,
-     30
+     6,
+     3,
+     0,
+     9
     ],
     [
-     3,
-     17,
-     3,
-     7,
-     3,
-     33
+     6,
+     14,
+     0,
+     6,
+     26
     ]
    ],
-   "allen": "25-39, 283 yds, 3 TD, 2 INT, 3 sacks, 90.0 rating. 12 carries, 66 yds.",
+   "allen": "27-45, 304 yds, 1 TD, 2 INT, 3 sacks, 69.1 rating.",
    "bills": [
-    "James Cook: 24 carries, 117 yds",
-    "Dalton Kincaid: 6 rec, 83 yds, 1 TD",
-    "Khalil Shakir: 7 rec, 75 yds",
-    "Ray Davis: 2 rec, 33 yds"
+    "James Cook: 22 carries, 89 yds, 1 TD",
+    "Khalil Shakir: 5 rec, 101 yds",
+    "DJ Moore: 8 rec, 91 yds, 1 TD",
+    "Ty Johnson: 7 rec, 55 yds"
    ],
    "opp": [
-    "Bo Nix: 26-46, 279 yds, 3 TD, 1 INT",
-    "Jaleel McLaughlin: 4 carries, 21 yds",
-    "Marvin Mims Jr.: 8 rec, 93 yds, 1 TD",
-    "Courtland Sutton: 4 rec, 53 yds",
-    "RJ Harvey: 5 rec, 46 yds"
+    "Kyle McCord: 12-33, 102 yds, 0 TD, 1 INT",
+    "Ollie Gordon II: 11 carries, 69 yds",
+    "Malik Washington: 3 rec, 30 yds",
+    "Caleb Douglas: 2 rec, 30 yds",
+    "Jalen Tolbert: 1 rec, 17 yds"
    ],
    "source": "nflverse"
   },
   {
-   "gameId": "2024_19_DEN_BUF",
-   "date": "Jan. 12, 2025",
-   "site": "Highmark Stadium, Orchard Park",
-   "week": "Playoffs",
+   "gameId": "2025_10_BUF_MIA",
+   "date": "Nov. 9, 2025",
+   "site": "Hard Rock Stadium, Miami Gardens",
+   "week": "Week 10",
    "teams": [
-    "Broncos",
+    "Bills",
+    "Dolphins"
+   ],
+   "line": [
+    [
+     0,
+     0,
+     0,
+     13,
+     13
+    ],
+    [
+     7,
+     9,
+     0,
+     14,
+     30
+    ]
+   ],
+   "allen": "28-40, 306 yds, 2 TD, 1 INT, 3 sacks, 98.5 rating. 4 carries, 31 yds.",
+   "bills": [
+    "James Cook: 13 carries, 53 yds",
+    "Khalil Shakir: 7 rec, 58 yds",
+    "Keon Coleman: 3 rec, 46 yds, 1 TD",
+    "Dawson Knox: 3 rec, 37 yds"
+   ],
+   "opp": [
+    "Tua Tagovailoa: 15-21, 173 yds, 2 TD, 2 INT",
+    "De'Von Achane: 22 carries, 174 yds, 2 TD",
+    "Jaylen Wright: 5 carries, 17 yds",
+    "Jaylen Waddle: 5 rec, 84 yds, 1 TD",
+    "De'Von Achane: 6 rec, 51 yds",
+    "Greg Dulcich: 1 rec, 22 yds"
+   ],
+   "source": "nflverse"
+  },
+  {
+   "gameId": "2025_03_MIA_BUF",
+   "date": "Sept. 18, 2025",
+   "site": "Highmark Stadium, Orchard Park",
+   "week": "Week 3",
+   "teams": [
+    "Dolphins",
     "Bills"
    ],
    "line": [
     [
      7,
+     7,
      0,
-     0,
-     0,
-     7
+     7,
+     21
     ],
     [
-     3,
      7,
-     11,
+     7,
+     7,
      10,
      31
     ]
    ],
-   "allen": "20-26, 272 yds, 2 TD, 0 INT, 2 sacks, 135.4 rating. 8 carries, 46 yds.",
+   "allen": "22-28, 213 yds, 3 TD, 0 INT, 2 sacks, 134.1 rating. 4 carries, 25 yds.",
    "bills": [
-    "James Cook: 23 carries, 120 yds, 1 TD",
-    "Ty Johnson: 9 carries, 44 yds",
-    "Curtis Samuel: 3 rec, 68 yds, 1 TD",
-    "Khalil Shakir: 6 rec, 61 yds",
-    "Dalton Kincaid: 3 rec, 47 yds"
+    "James Cook: 19 carries, 108 yds, 1 TD",
+    "Ty Johnson: 3 carries, 13 yds",
+    "Dalton Kincaid: 5 rec, 66 yds, 1 TD",
+    "Khalil Shakir: 4 rec, 45 yds, 1 TD",
+    "Elijah Moore: 2 rec, 30 yds"
    ],
    "opp": [
-    "Bo Nix: 13-22, 144 yds, 1 TD, 0 INT",
-    "Javonte Williams: 7 carries, 29 yds",
-    "Courtland Sutton: 5 rec, 75 yds",
-    "Troy Franklin: 2 rec, 54 yds, 1 TD",
-    "Javonte Williams: 2 rec, 14 yds"
-   ],
-   "source": "nflverse"
-  },
-  {
-   "gameId": "2023_10_DEN_BUF",
-   "date": "Nov. 13, 2023",
-   "site": "Highmark Stadium, Orchard Park",
-   "week": "Week 10",
-   "teams": [
-    "Broncos",
-    "Bills"
-   ],
-   "line": [
-    [
-     3,
-     12,
-     0,
-     9,
-     24
-    ],
-    [
-     0,
-     8,
-     7,
-     7,
-     22
-    ]
-   ],
-   "allen": "15-26, 177 yds, 1 TD, 2 INT, 0 sacks, 59.3 rating. 4 carries, 13 yds, 1 TD.",
-   "bills": [
-    "James Cook: 12 carries, 109 yds",
-    "Latavius Murray: 9 carries, 68 yds, 1 TD",
-    "Gabe Davis: 2 rec, 56 yds",
-    "Dalton Kincaid: 5 rec, 51 yds, 1 TD",
-    "Stefon Diggs: 3 rec, 34 yds"
-   ],
-   "opp": [
-    "Russell Wilson: 24-29, 193 yds, 2 TD, 0 INT",
-    "Javonte Williams: 21 carries, 79 yds",
-    "Courtland Sutton: 8 rec, 53 yds, 1 TD",
-    "Samaje Perine: 3 rec, 35 yds",
-    "Jerry Jeudy: 3 rec, 35 yds"
+    "Tua Tagovailoa: 22-34, 146 yds, 2 TD, 1 INT",
+    "De'Von Achane: 12 carries, 62 yds",
+    "Ollie Gordon II: 9 carries, 38 yds, 1 TD",
+    "Tyreek Hill: 5 rec, 49 yds, 1 TD",
+    "Jaylen Waddle: 5 rec, 39 yds, 1 TD",
+    "De'Von Achane: 7 rec, 29 yds"
    ],
    "source": "nflverse"
   }
@@ -263,16 +183,16 @@
    {
     "player_id": "00-0034857",
     "player_display_name": "Josh Allen",
-    "game_id": "2019_12_DEN_BUF",
+    "game_id": "2018_13_BUF_MIA",
     "team": "BUF",
-    "completions": "15",
-    "attempts": "25",
-    "passing_yards": "185",
+    "completions": "18",
+    "attempts": "33",
+    "passing_yards": "231",
     "passing_tds": "2",
-    "passing_interceptions": "1",
-    "sacks_suffered": "1",
+    "passing_interceptions": "2",
+    "sacks_suffered": "2",
     "carries": "9",
-    "rushing_yards": "56",
+    "rushing_yards": "135",
     "rushing_tds": "0",
     "receptions": "0",
     "receiving_yards": "0",
@@ -281,16 +201,16 @@
    {
     "player_id": "00-0034857",
     "player_display_name": "Josh Allen",
-    "game_id": "2020_15_BUF_DEN",
+    "game_id": "2018_17_MIA_BUF",
     "team": "BUF",
-    "completions": "28",
-    "attempts": "40",
-    "passing_yards": "359",
-    "passing_tds": "2",
-    "passing_interceptions": "0",
+    "completions": "17",
+    "attempts": "26",
+    "passing_yards": "224",
+    "passing_tds": "3",
+    "passing_interceptions": "1",
     "sacks_suffered": "1",
-    "carries": "3",
-    "rushing_yards": "33",
+    "carries": "9",
+    "rushing_yards": "95",
     "rushing_tds": "2",
     "receptions": "0",
     "receiving_yards": "0",
@@ -299,34 +219,16 @@
    {
     "player_id": "00-0034857",
     "player_display_name": "Josh Allen",
-    "game_id": "2023_10_DEN_BUF",
+    "game_id": "2019_07_MIA_BUF",
     "team": "BUF",
-    "completions": "15",
+    "completions": "16",
     "attempts": "26",
-    "passing_yards": "177",
-    "passing_tds": "1",
-    "passing_interceptions": "2",
-    "sacks_suffered": "0",
-    "carries": "4",
-    "rushing_yards": "13",
-    "rushing_tds": "1",
-    "receptions": "0",
-    "receiving_yards": "0",
-    "receiving_tds": "0"
-   },
-   {
-    "player_id": "00-0034857",
-    "player_display_name": "Josh Allen",
-    "game_id": "2024_19_DEN_BUF",
-    "team": "BUF",
-    "completions": "20",
-    "attempts": "26",
-    "passing_yards": "272",
+    "passing_yards": "202",
     "passing_tds": "2",
     "passing_interceptions": "0",
     "sacks_suffered": "2",
-    "carries": "8",
-    "rushing_yards": "46",
+    "carries": "4",
+    "rushing_yards": "32",
     "rushing_tds": "0",
     "receptions": "0",
     "receiving_yards": "0",
@@ -335,16 +237,250 @@
    {
     "player_id": "00-0034857",
     "player_display_name": "Josh Allen",
-    "game_id": "2025_20_BUF_DEN",
+    "game_id": "2019_11_BUF_MIA",
+    "team": "BUF",
+    "completions": "21",
+    "attempts": "33",
+    "passing_yards": "256",
+    "passing_tds": "3",
+    "passing_interceptions": "0",
+    "sacks_suffered": "0",
+    "carries": "7",
+    "rushing_yards": "56",
+    "rushing_tds": "1",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2020_02_BUF_MIA",
+    "team": "BUF",
+    "completions": "24",
+    "attempts": "35",
+    "passing_yards": "415",
+    "passing_tds": "4",
+    "passing_interceptions": "0",
+    "sacks_suffered": "1",
+    "carries": "4",
+    "rushing_yards": "19",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2020_17_MIA_BUF",
+    "team": "BUF",
+    "completions": "18",
+    "attempts": "25",
+    "passing_yards": "224",
+    "passing_tds": "3",
+    "passing_interceptions": "1",
+    "sacks_suffered": "1",
+    "carries": "2",
+    "rushing_yards": "3",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2021_02_BUF_MIA",
+    "team": "BUF",
+    "completions": "17",
+    "attempts": "33",
+    "passing_yards": "179",
+    "passing_tds": "2",
+    "passing_interceptions": "1",
+    "sacks_suffered": "1",
+    "carries": "5",
+    "rushing_yards": "35",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2021_08_MIA_BUF",
+    "team": "BUF",
+    "completions": "29",
+    "attempts": "42",
+    "passing_yards": "249",
+    "passing_tds": "2",
+    "passing_interceptions": "0",
+    "sacks_suffered": "0",
+    "carries": "8",
+    "rushing_yards": "55",
+    "rushing_tds": "1",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2022_03_BUF_MIA",
+    "team": "BUF",
+    "completions": "42",
+    "attempts": "63",
+    "passing_yards": "400",
+    "passing_tds": "2",
+    "passing_interceptions": "0",
+    "sacks_suffered": "4",
+    "carries": "8",
+    "rushing_yards": "47",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2022_15_MIA_BUF",
+    "team": "BUF",
+    "completions": "25",
+    "attempts": "40",
+    "passing_yards": "304",
+    "passing_tds": "4",
+    "passing_interceptions": "0",
+    "sacks_suffered": "2",
+    "carries": "10",
+    "rushing_yards": "77",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2022_19_MIA_BUF",
+    "team": "BUF",
+    "completions": "23",
+    "attempts": "39",
+    "passing_yards": "352",
+    "passing_tds": "3",
+    "passing_interceptions": "2",
+    "sacks_suffered": "7",
+    "carries": "4",
+    "rushing_yards": "20",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2023_04_MIA_BUF",
+    "team": "BUF",
+    "completions": "21",
+    "attempts": "25",
+    "passing_yards": "320",
+    "passing_tds": "4",
+    "passing_interceptions": "0",
+    "sacks_suffered": "2",
+    "carries": "4",
+    "rushing_yards": "17",
+    "rushing_tds": "1",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2023_18_BUF_MIA",
+    "team": "BUF",
+    "completions": "30",
+    "attempts": "38",
+    "passing_yards": "359",
+    "passing_tds": "2",
+    "passing_interceptions": "2",
+    "sacks_suffered": "3",
+    "carries": "15",
+    "rushing_yards": "67",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2024_02_BUF_MIA",
+    "team": "BUF",
+    "completions": "13",
+    "attempts": "19",
+    "passing_yards": "139",
+    "passing_tds": "1",
+    "passing_interceptions": "0",
+    "sacks_suffered": "0",
+    "carries": "2",
+    "rushing_yards": "2",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2024_09_MIA_BUF",
     "team": "BUF",
     "completions": "25",
     "attempts": "39",
-    "passing_yards": "283",
+    "passing_yards": "235",
     "passing_tds": "3",
-    "passing_interceptions": "2",
+    "passing_interceptions": "1",
+    "sacks_suffered": "1",
+    "carries": "2",
+    "rushing_yards": "7",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2025_03_MIA_BUF",
+    "team": "BUF",
+    "completions": "22",
+    "attempts": "28",
+    "passing_yards": "213",
+    "passing_tds": "3",
+    "passing_interceptions": "0",
+    "sacks_suffered": "2",
+    "carries": "4",
+    "rushing_yards": "25",
+    "rushing_tds": "0",
+    "receptions": "0",
+    "receiving_yards": "0",
+    "receiving_tds": "0"
+   },
+   {
+    "player_id": "00-0034857",
+    "player_display_name": "Josh Allen",
+    "game_id": "2025_10_BUF_MIA",
+    "team": "BUF",
+    "completions": "28",
+    "attempts": "40",
+    "passing_yards": "306",
+    "passing_tds": "2",
+    "passing_interceptions": "1",
     "sacks_suffered": "3",
-    "carries": "12",
-    "rushing_yards": "66",
+    "carries": "4",
+    "rushing_yards": "31",
     "rushing_tds": "0",
     "receptions": "0",
     "receiving_yards": "0",
@@ -354,7 +490,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 25, 2026",
+  "asOf": "Dec. 26, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -362,12 +498,12 @@
     "better": "high",
     "dec": 0,
     "bills": {
-     "v": 30,
-     "rank": 2
+     "v": 32,
+     "rank": 1
     },
     "opp": {
-     "v": 24,
-     "rank": 13
+     "v": 15,
+     "rank": 32
     }
    },
    {
@@ -375,12 +511,12 @@
     "better": "low",
     "dec": 0,
     "bills": {
-     "v": 22,
-     "rank": 12
+     "v": 24,
+     "rank": 19
     },
     "opp": {
-     "v": 21,
-     "rank": 10
+     "v": 26,
+     "rank": 26
     }
    },
    {
@@ -392,8 +528,8 @@
      "rank": 11
     },
     "opp": {
-     "v": 217,
-     "rank": 24
+     "v": 185,
+     "rank": 31
     }
    },
    {
@@ -405,8 +541,8 @@
      "rank": 27
     },
     "opp": {
-     "v": 230,
-     "rank": 11
+     "v": 229,
+     "rank": 10
     }
    },
    {
@@ -418,8 +554,8 @@
      "rank": 1
     },
     "opp": {
-     "v": 92,
-     "rank": 28
+     "v": 102,
+     "rank": 26
     }
    },
    {
@@ -431,8 +567,8 @@
      "rank": 8
     },
     "opp": {
-     "v": 124,
-     "rank": 24
+     "v": 118,
+     "rank": 18
     }
    },
    {
@@ -444,8 +580,8 @@
      "rank": 7
     },
     "opp": {
-     "v": 19,
-     "rank": 2
+     "v": 44,
+     "rank": 28
     }
    },
    {
@@ -457,8 +593,8 @@
      "rank": 16
     },
     "opp": {
-     "v": 42,
-     "rank": 3
+     "v": 22,
+     "rank": 32
     }
    },
    {
@@ -470,8 +606,8 @@
      "rank": 26
     },
     "opp": {
-     "v": 10,
-     "rank": 15
+     "v": 9,
+     "rank": 12
     }
    },
    {
@@ -491,96 +627,96 @@
  },
  "colors": {
   "bills": "#00338D",
-  "opp": "#002244"
+  "opp": "#008E97"
  },
  "oppSeason": [
   {
    "week": 1,
-   "opp": "Chiefs",
+   "opp": "Raiders",
    "home": false,
-   "result": "L 10-31"
+   "result": "L 13-27"
   },
   {
    "week": 2,
-   "opp": "Jaguars",
-   "home": true,
-   "result": "W 20-13"
+   "opp": "49ers",
+   "home": false,
+   "result": "L 13-35"
   },
   {
    "week": 3,
-   "opp": "Rams",
+   "opp": "Chiefs",
    "home": true,
-   "result": "W 30-26"
+   "result": "L 10-24"
   },
   {
    "week": 4,
-   "opp": "49ers",
+   "opp": "Vikings",
    "home": false,
-   "result": "L 14-24"
+   "result": "L 10-15"
   },
   {
    "week": 5,
-   "opp": "Chargers",
-   "home": false,
-   "result": "W 23-17"
-  },
-  {
-   "week": 6,
-   "opp": "Seahawks",
+   "opp": "Bengals",
    "home": true,
-   "result": "W 17-14"
+   "result": "L 24-31"
   },
   {
    "week": 7,
-   "opp": "Cardinals",
+   "opp": "Jets",
    "home": false,
-   "result": "W 30-16"
+   "result": "W 28-25"
   },
   {
    "week": 8,
-   "opp": "Chiefs",
+   "opp": "Patriots",
    "home": true,
-   "result": "W 28-24"
+   "result": "L 19-24"
   },
   {
    "week": 9,
-   "opp": "Panthers",
+   "opp": "Lions",
+   "home": true,
+   "result": "L 9-19"
+  },
+  {
+   "week": 10,
+   "opp": "Colts",
    "home": false,
-   "result": "W 26-21"
+   "result": "L 22-24"
   },
   {
    "week": 11,
-   "opp": "Raiders",
-   "home": true,
-   "result": "W 38-24"
+   "opp": "Bills",
+   "home": false,
+   "result": "L 9-26"
   },
   {
    "week": 12,
-   "opp": "Steelers",
-   "home": false,
-   "result": "L 5-27"
+   "opp": "Jets",
+   "home": true,
+   "result": "L 12-23"
   },
   {
    "week": 13,
-   "opp": "Dolphins",
-   "home": true,
-   "result": "W 41-10"
+   "opp": "Broncos",
+   "home": false,
+   "result": "L 10-41"
   },
   {
    "week": 14,
-   "opp": "Jets",
-   "home": false,
-   "result": "W 24-22"
+   "opp": "Bears",
+   "home": true,
+   "result": "L 23-29"
   },
   {
    "week": 15,
-   "opp": "Raiders",
+   "opp": "Packers",
    "home": false,
-   "result": "W 31-30"
+   "result": "L 7-28"
   }
  ],
  "watch": {
-  "asOf": "Dec. 25, 2026",
+  "asOf": "Dec. 26, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -593,15 +729,6 @@
   "opp": "Broncos",
   "home": false,
   "items": [
-   {
-    "title": "Bills record: career wins as a starter",
-    "k": "win",
-    "need": 1,
-    "goal": "ties Hall of Famer Jim Kelly (101) for the most regular-season wins in Bills history",
-    "done": "Win! That's his 101st regular-season win, tying Hall of Famer Jim Kelly for the most in Bills history.",
-    "detail": "He has 100 regular-season wins as the Bills' starter. A win ties Hall of Famer Jim Kelly for the franchise record.",
-    "ctx": "Kelly won 101 from 1986 to 1996."
-   },
    {
     "title": "NFL record: most seasons with 40+ total TDs",
     "k": "totalTD",
@@ -643,20 +770,20 @@
    },
    {
     "title": "NFL record: most wins by a QB in his first 9 seasons",
-    "detail": "He has 100 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 101.",
+    "detail": "He has 101 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 102.",
     "k": "win",
     "need": 1,
-    "goal": "extends his record to 101",
+    "goal": "extends his record to 102",
     "ctx": "Russell Wilson is 2nd with 98 (2012-20).",
-    "done": "Win! He extends his NFL record to 101 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
+    "done": "Win! He extends his NFL record to 102 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
     "st": "Most regular-season wins by a QB in his first 9 seasons",
-    "sb": "101",
+    "sb": "102",
     "sk": "Wins as a starter, 2018-26",
     "sl": "Russell Wilson is 2nd with 98 (2012-20)",
     "wst": "A win extends his record for most regular-season wins by a QB in his first 9 seasons",
-    "wsb": "101",
+    "wsb": "102",
     "wsk": "Josh Allen vs the Broncos today",
-    "wsl": "Now 100 · Russell Wilson is 2nd with 98 (2012-20)"
+    "wsl": "Now 101 · Russell Wilson is 2nd with 98 (2012-20)"
    },
    {
     "title": "NFL record: games with a passing TD and a rushing TD",
@@ -706,10 +833,34 @@
     "goal2": "to pass him",
     "done2": "He passed Boomer Esiason (247) and moved up to No. 32."
    }
-  ]
+  ],
+  "held": true,
+  "final": {
+   "date": "2026-12-25",
+   "final": true,
+   "opp": "DEN",
+   "bills": 24,
+   "them": 20,
+   "status": "Final",
+   "s": {
+    "cmp": 26,
+    "att": 39,
+    "yds": 291,
+    "td": 3,
+    "int": 0,
+    "sk": 4,
+    "rushAtt": 4,
+    "rushYds": 25,
+    "rushTD": 0,
+    "recTD": 0,
+    "fum": 0,
+    "fumLost": 0
+   },
+   "source": "ESPN box score (unofficial)"
+  }
  },
  "props": {
-  "asOf": "Dec. 25, 2026",
+  "asOf": "Dec. 26, 2026",
   "items": [
    {
     "team": "BUF",
@@ -819,8 +970,7 @@
      "Cleared 50+ in all 14 games.",
      "Averages 102.9 rushing yards a game (median 101.5).",
      "Steady workload: 20.7 carries a game.",
-     "The Broncos rank 24th of 32 against the run, allowing 124 rushing yards a game.",
-     "Starting front-seven player out for the defense: Alex Singleton (LB)."
+     "The Dolphins rank 18th of 32 against the run, allowing 118 rushing yards a game."
     ],
     "cons": [
      "Closest call: 53 vs NE in Week 13.",
@@ -931,8 +1081,7 @@
     "pros": [
      "Cleared 12+ in all 14 games.",
      "Averages 20.7 rushing attempts a game (median 21).",
-     "The Broncos rank 24th of 32 against the run, allowing 124 rushing yards a game.",
-     "Starting front-seven player out for the defense: Alex Singleton (LB)."
+     "The Dolphins rank 18th of 32 against the run, allowing 118 rushing yards a game."
     ],
     "cons": [
      "Closest call: 12 vs NE in Week 4."
@@ -940,303 +1089,68 @@
     "status": ""
    },
    {
-    "team": "DEN",
-    "nick": "Broncos",
-    "player": "Bo Nix",
+    "team": "MIA",
+    "nick": "Dolphins",
+    "player": "Kyle McCord",
     "pos": "QB",
     "cat": "Passing",
     "market": "Completions",
     "key": "cmp",
     "games": [
      {
-      "wk": 1,
-      "opp": "@KC"
-     },
-     {
-      "wk": 2,
-      "opp": "JAX"
-     },
-     {
-      "wk": 3,
-      "opp": "LA"
-     },
-     {
-      "wk": 4,
-      "opp": "@SF"
-     },
-     {
-      "wk": 5,
-      "opp": "@LAC"
-     },
-     {
-      "wk": 6,
-      "opp": "SEA"
-     },
-     {
-      "wk": 7,
-      "opp": "@ARI"
-     },
-     {
-      "wk": 8,
-      "opp": "KC"
-     },
-     {
-      "wk": 9,
-      "opp": "@CAR"
+      "wk": 10,
+      "opp": "@IND"
      },
      {
       "wk": 11,
-      "opp": "LV"
+      "opp": "@BUF"
      },
      {
       "wk": 12,
-      "opp": "@PIT"
+      "opp": "NYJ"
      },
      {
       "wk": 13,
-      "opp": "MIA"
+      "opp": "@DEN"
      },
      {
       "wk": 14,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 15,
-      "opp": "@LV"
+      "opp": "CHI"
      }
     ],
     "vals": [
      17,
-     22,
-     17,
-     25,
-     16,
-     17,
+     12,
+     27,
      15,
-     20,
-     25,
-     19,
-     22,
-     23,
-     24,
-     30
+     24
     ],
     "ladder": [
      {
       "line": 12,
-      "hit": 14,
-      "stars": 5.0
-     },
+      "hit": 5,
+      "stars": 4.0
+     }
+    ],
+    "extra": [
      {
       "line": 15,
-      "hit": 14,
-      "stars": 4.5
+      "hit": 4
      }
     ],
-    "extra": [],
     "next": {
      "line": 18,
-     "hit": 9
+     "hit": 2
     },
     "gameday": 0.0,
     "pros": [
-     "Cleared 15+ in all 14 games.",
-     "Averages 20.9 completions a game (median 21).",
+     "Cleared 12+ in all 5 games.",
+     "Averages 19.0 completions a game (median 17).",
      "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
     ],
     "cons": [
-     "Closest call: 15 vs ARI in Week 7."
-    ],
-    "status": ""
-   },
-   {
-    "team": "DEN",
-    "nick": "Broncos",
-    "player": "Pat Bryant",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@KC"
-     },
-     {
-      "wk": 2,
-      "opp": "JAX"
-     },
-     {
-      "wk": 3,
-      "opp": "LA"
-     },
-     {
-      "wk": 4,
-      "opp": "@SF"
-     },
-     {
-      "wk": 9,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 11,
-      "opp": "LV"
-     },
-     {
-      "wk": 12,
-      "opp": "@PIT"
-     },
-     {
-      "wk": 13,
-      "opp": "MIA"
-     },
-     {
-      "wk": 14,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 15,
-      "opp": "@LV"
-     }
-    ],
-    "vals": [
-     4,
-     0,
-     2,
-     3,
-     4,
-     3,
-     4,
-     8,
-     4,
-     7
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 9,
-      "stars": 4.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 3,
-      "hit": 8
-     }
-    ],
-    "next": {
-     "line": 4,
-     "hit": 6
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 2+ in 9 of 10 games.",
-     "Averages 3.9 receptions a game (median 4).",
-     "Cleared it in each of his last 8 games.",
-     "Steady volume: 5.1 targets a game.",
-     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 2 vs JAX (0).",
-     "Swingy: anywhere from 0 to 8 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "DEN",
-    "nick": "Broncos",
-    "player": "Pat Bryant",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@KC"
-     },
-     {
-      "wk": 2,
-      "opp": "JAX"
-     },
-     {
-      "wk": 3,
-      "opp": "LA"
-     },
-     {
-      "wk": 4,
-      "opp": "@SF"
-     },
-     {
-      "wk": 9,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 11,
-      "opp": "LV"
-     },
-     {
-      "wk": 12,
-      "opp": "@PIT"
-     },
-     {
-      "wk": 13,
-      "opp": "MIA"
-     },
-     {
-      "wk": 14,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 15,
-      "opp": "@LV"
-     }
-    ],
-    "vals": [
-     42,
-     0,
-     44,
-     47,
-     56,
-     32,
-     42,
-     115,
-     79,
-     84
-    ],
-    "ladder": [
-     {
-      "line": 25,
-      "hit": 9,
-      "stars": 4.5
-     },
-     {
-      "line": 30,
-      "hit": 9,
-      "stars": 4.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 40,
-      "hit": 8
-     }
-    ],
-    "next": {
-     "line": 50,
-     "hit": 4
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 30+ in 9 of 10 games.",
-     "Averages 54.1 receiving yards a game (median 45.5).",
-     "Cleared it in each of his last 8 games.",
-     "Steady volume: 5.1 targets a game.",
-     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
-    ],
-    "cons": [
-     "Missed in Week 2 vs JAX (0).",
-     "Swingy: anywhere from 0 to 115 this season."
+     "Closest call: 12 vs BUF in Week 11.",
+     "Small sample: 5 games."
     ],
     "status": ""
    },
@@ -1339,8 +1253,7 @@
      "Cleared 4+ in 13 of 14 games.",
      "Averages 7.0 rushing attempts a game (median 7).",
      "Cleared it in each of his last 4 games.",
-     "The Broncos rank 24th of 32 against the run, allowing 124 rushing yards a game.",
-     "Starting front-seven player out for the defense: Alex Singleton (LB)."
+     "The Dolphins rank 18th of 32 against the run, allowing 118 rushing yards a game."
     ],
     "cons": [
      "Missed in Week 11 vs MIA (0).",
@@ -1456,7 +1369,7 @@
     ],
     "cons": [
      "Missed in Week 3 vs LAC (1).",
-     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Dolphins rank 10th of 32 against the pass, allowing 229 passing yards a game.",
      "Swingy: anywhere from 1 to 9 this season."
     ],
     "status": ""
@@ -1569,8 +1482,200 @@
     ],
     "cons": [
      "Missed in Week 3 vs LAC (6).",
-     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Dolphins rank 10th of 32 against the pass, allowing 229 passing yards a game.",
      "Swingy: anywhere from 6 to 130 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "MIA",
+    "nick": "Dolphins",
+    "player": "Caleb Douglas",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@LV"
+     },
+     {
+      "wk": 2,
+      "opp": "@SF"
+     },
+     {
+      "wk": 7,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 8,
+      "opp": "NE"
+     },
+     {
+      "wk": 9,
+      "opp": "DET"
+     },
+     {
+      "wk": 10,
+      "opp": "@IND"
+     },
+     {
+      "wk": 11,
+      "opp": "@BUF"
+     },
+     {
+      "wk": 12,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 13,
+      "opp": "@DEN"
+     },
+     {
+      "wk": 14,
+      "opp": "CHI"
+     },
+     {
+      "wk": 15,
+      "opp": "@GB"
+     }
+    ],
+    "vals": [
+     5,
+     2,
+     2,
+     4,
+     6,
+     3,
+     2,
+     3,
+     4,
+     3,
+     1
+    ],
+    "ladder": [
+     {
+      "line": 2,
+      "hit": 10,
+      "stars": 4.0
+     }
+    ],
+    "extra": [],
+    "next": {
+     "line": 3,
+     "hit": 7
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 2+ in 10 of 11 games.",
+     "Averages 3.2 receptions a game (median 3).",
+     "Steady volume: 5.9 targets a game.",
+     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 15 vs GB (1).",
+     "Swingy: anywhere from 1 to 6 this season.",
+     "Trending down: 2.0 a game over his last two, below his 3.2 average."
+    ],
+    "status": ""
+   },
+   {
+    "team": "MIA",
+    "nick": "Dolphins",
+    "player": "Caleb Douglas",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receiving yards",
+    "key": "recYds",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@LV"
+     },
+     {
+      "wk": 2,
+      "opp": "@SF"
+     },
+     {
+      "wk": 7,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 8,
+      "opp": "NE"
+     },
+     {
+      "wk": 9,
+      "opp": "DET"
+     },
+     {
+      "wk": 10,
+      "opp": "@IND"
+     },
+     {
+      "wk": 11,
+      "opp": "@BUF"
+     },
+     {
+      "wk": 12,
+      "opp": "NYJ"
+     },
+     {
+      "wk": 13,
+      "opp": "@DEN"
+     },
+     {
+      "wk": 14,
+      "opp": "CHI"
+     },
+     {
+      "wk": 15,
+      "opp": "@GB"
+     }
+    ],
+    "vals": [
+     94,
+     19,
+     70,
+     43,
+     70,
+     71,
+     30,
+     49,
+     70,
+     34,
+     26
+    ],
+    "ladder": [
+     {
+      "line": 25,
+      "hit": 10,
+      "stars": 4.0
+     }
+    ],
+    "extra": [
+     {
+      "line": 30,
+      "hit": 9
+     }
+    ],
+    "next": {
+     "line": 40,
+     "hit": 7
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 25+ in 10 of 11 games.",
+     "Averages 52.4 receiving yards a game (median 49).",
+     "Cleared it in each of his last 9 games.",
+     "Steady volume: 5.9 targets a game.",
+     "The Bills rank 27th of 32 against the pass, allowing 252 passing yards a game."
+    ],
+    "cons": [
+     "Missed in Week 2 vs SF (19).",
+     "Swingy: anywhere from 19 to 94 this season.",
+     "Trending down: 30.0 a game over his last two, below his 52.4 average."
     ],
     "status": ""
    },
@@ -1686,198 +1791,8 @@
     ],
     "cons": [
      "Missed in Week 12 vs KC (81).",
-     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Dolphins rank 10th of 32 against the pass, allowing 229 passing yards a game.",
      "Swingy: anywhere from 81 to 334 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "DEN",
-    "nick": "Broncos",
-    "player": "Jonah Coleman",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing yards",
-    "key": "rushYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@KC"
-     },
-     {
-      "wk": 2,
-      "opp": "JAX"
-     },
-     {
-      "wk": 7,
-      "opp": "@ARI"
-     },
-     {
-      "wk": 8,
-      "opp": "KC"
-     },
-     {
-      "wk": 9,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 11,
-      "opp": "LV"
-     },
-     {
-      "wk": 12,
-      "opp": "@PIT"
-     },
-     {
-      "wk": 13,
-      "opp": "MIA"
-     },
-     {
-      "wk": 14,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 15,
-      "opp": "@LV"
-     }
-    ],
-    "vals": [
-     0,
-     39,
-     54,
-     41,
-     57,
-     111,
-     26,
-     90,
-     39,
-     48
-    ],
-    "ladder": [
-     {
-      "line": 25,
-      "hit": 9,
-      "stars": 3.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 30,
-      "hit": 8
-     }
-    ],
-    "next": {
-     "line": 40,
-     "hit": 6
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 25+ in 9 of 10 games.",
-     "Averages 50.5 rushing yards a game (median 44.5).",
-     "Cleared it in each of his last 9 games.",
-     "Steady workload: 12.8 carries a game."
-    ],
-    "cons": [
-     "Missed in Week 1 vs KC (0).",
-     "The Bills rank 8th of 32 against the run, allowing 100 rushing yards a game.",
-     "Swingy: anywhere from 0 to 111 this season."
-    ],
-    "status": ""
-   },
-   {
-    "team": "DEN",
-    "nick": "Broncos",
-    "player": "Jonah Coleman",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing attempts",
-    "key": "rushAtt",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@KC"
-     },
-     {
-      "wk": 2,
-      "opp": "JAX"
-     },
-     {
-      "wk": 7,
-      "opp": "@ARI"
-     },
-     {
-      "wk": 8,
-      "opp": "KC"
-     },
-     {
-      "wk": 9,
-      "opp": "@CAR"
-     },
-     {
-      "wk": 11,
-      "opp": "LV"
-     },
-     {
-      "wk": 12,
-      "opp": "@PIT"
-     },
-     {
-      "wk": 13,
-      "opp": "MIA"
-     },
-     {
-      "wk": 14,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 15,
-      "opp": "@LV"
-     }
-    ],
-    "vals": [
-     0,
-     10,
-     9,
-     11,
-     17,
-     24,
-     15,
-     18,
-     14,
-     10
-    ],
-    "ladder": [
-     {
-      "line": 6,
-      "hit": 9,
-      "stars": 3.5
-     },
-     {
-      "line": 8,
-      "hit": 9,
-      "stars": 3.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 10,
-      "hit": 8
-     }
-    ],
-    "next": {
-     "line": 12,
-     "hit": 5
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 8+ in 9 of 10 games.",
-     "Averages 12.8 rushing attempts a game (median 12.5).",
-     "Cleared it in each of his last 9 games."
-    ],
-    "cons": [
-     "Missed in Week 1 vs KC (0).",
-     "The Bills rank 8th of 32 against the run, allowing 100 rushing yards a game.",
-     "Swingy: anywhere from 0 to 24 this season."
     ],
     "status": ""
    },
@@ -1977,25 +1892,17 @@
     ],
     "cons": [
      "Missed in Week 12 vs KC (0).",
-     "The Broncos rank 11th of 32 against the pass, allowing 230 passing yards a game.",
+     "The Dolphins rank 10th of 32 against the pass, allowing 229 passing yards a game.",
      "Swingy: anywhere from 0 to 6 this season.",
      "The line sits close to his median (1), so there's little cushion."
     ],
     "status": ""
    }
   ],
-  "weather": {
-   "indoor": false,
-   "temp": 52,
-   "wind": 6,
-   "gust": 13,
-   "rain": 0,
-   "snow": 0,
-   "pop": 0
-  },
+  "weather": null,
   "conditions": [
-   "Game-day forecast at kickoff: 52°F, wind 6 mph (gusts 13), 0% chance of precipitation. Nothing in it changes the ratings.",
-   "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
+   "Game-day forecast: not available right now (it's checked every hour during game week for outdoor stadiums).",
+   "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
  },
@@ -2005,8 +1912,8 @@
    "#C60C30"
   ],
   "opp": [
-   "#002244",
-   "#FB4F14"
+   "#008E97",
+   "#F58220"
   ]
  },
  "standings": {
@@ -2016,18 +1923,18 @@
     {
      "abbr": "BUF",
      "nick": "Bills",
-     "rec": "12-2",
+     "rec": "13-2",
      "gb": "—",
      "div": "2-2",
-     "strk": "W2",
-     "pf": 424,
-     "pa": 309
+     "strk": "W3",
+     "pf": 448,
+     "pa": 329
     },
     {
      "abbr": "NE",
      "nick": "Patriots",
      "rec": "8-6",
-     "gb": "4",
+     "gb": "4.5",
      "div": "4-0",
      "strk": "W1",
      "pf": 314,
@@ -2037,7 +1944,7 @@
      "abbr": "NYJ",
      "nick": "Jets",
      "rec": "5-9",
-     "gb": "7",
+     "gb": "7.5",
      "div": "1-3",
      "strk": "W1",
      "pf": 301,
@@ -2047,7 +1954,7 @@
      "abbr": "MIA",
      "nick": "Dolphins",
      "rec": "1-13",
-     "gb": "11",
+     "gb": "11.5",
      "div": "1-3",
      "strk": "L8",
      "pf": 209,
@@ -2056,207 +1963,83 @@
    ]
   },
   "opp": {
-   "name": "AFC West",
+   "name": "AFC East",
    "rows": [
     {
-     "abbr": "DEN",
-     "nick": "Broncos",
-     "rec": "11-3",
+     "abbr": "BUF",
+     "nick": "Bills",
+     "rec": "13-2",
      "gb": "—",
-     "div": "4-1",
+     "div": "2-2",
      "strk": "W3",
-     "pf": 337,
-     "pa": 299
+     "pf": 448,
+     "pa": 329
     },
     {
-     "abbr": "KC",
-     "nick": "Chiefs",
-     "rec": "9-5",
-     "gb": "2",
-     "div": "3-1",
-     "strk": "L2",
-     "pf": 338,
-     "pa": 239
+     "abbr": "NE",
+     "nick": "Patriots",
+     "rec": "8-6",
+     "gb": "4.5",
+     "div": "4-0",
+     "strk": "W1",
+     "pf": 314,
+     "pa": 306
     },
     {
-     "abbr": "LV",
-     "nick": "Raiders",
+     "abbr": "NYJ",
+     "nick": "Jets",
      "rec": "5-9",
-     "gb": "6",
-     "div": "1-4",
-     "strk": "L2",
-     "pf": 339,
-     "pa": 412
+     "gb": "7.5",
+     "div": "1-3",
+     "strk": "W1",
+     "pf": 301,
+     "pa": 328
     },
     {
-     "abbr": "LAC",
-     "nick": "Chargers",
-     "rec": "2-12",
-     "gb": "9",
+     "abbr": "MIA",
+     "nick": "Dolphins",
+     "rec": "1-13",
+     "gb": "11.5",
      "div": "1-3",
-     "strk": "L1",
-     "pf": 252,
-     "pa": 370
+     "strk": "L8",
+     "pf": 209,
+     "pa": 371
     }
    ]
   },
-  "billsPlace": "1st in the AFC East, 4 games ahead",
-  "oppPlace": "1st in the AFC West, 2 games ahead"
+  "billsPlace": "1st in the AFC East, 4.5 games ahead",
+  "oppPlace": "4th in the AFC East, 11.5 games back"
  },
  "lines": {
-  "gameId": "2026_16_BUF_DEN",
-  "book": "consensus (nflverse)",
+  "gameId": "2026_17_BUF_MIA",
+  "book": "DraftKings",
   "cur": {
-   "spread": -3.0,
-   "total": 53.5,
-   "ml": -171.0,
-   "oppMl": 144.0
+   "spread": -15.5,
+   "total": 46.5,
+   "ml": null,
+   "oppMl": null
   },
   "open": {
-   "spread": -1.5,
-   "total": 46.5,
-   "ml": -125.0
+   "spread": -7.5,
+   "total": 48.5,
+   "ml": -355.0,
+   "oppMl": 280.0
   },
   "history": [
    {
     "t": null,
-    "spread": -1.5,
-    "total": 46.5,
-    "ml": -125.0,
+    "spread": -7.5,
+    "total": 48.5,
+    "ml": -355.0,
     "open": true
    },
    {
-    "t": "2026-12-20T06:36Z",
-    "spread": -3.0,
-    "total": 48.5,
-    "ml": -157.0
-   },
-   {
-    "t": "2026-12-20T14:32Z",
-    "spread": -3.0,
-    "total": 48.5,
-    "ml": -154.0
-   },
-   {
-    "t": "2026-12-20T19:26Z",
-    "spread": -3.0,
-    "total": 48.5,
+    "t": "2026-12-26T03:11Z",
+    "spread": -15.5,
+    "total": 46.5,
     "ml": null
-   },
-   {
-    "t": "2026-12-20T23:43Z",
-    "spread": -3.0,
-    "total": 49.5,
-    "ml": -169.0
-   },
-   {
-    "t": "2026-12-21T01:25Z",
-    "spread": -3.5,
-    "total": 49.5,
-    "ml": -191.0
-   },
-   {
-    "t": "2026-12-21T05:58Z",
-    "spread": -3.0,
-    "total": 50.5,
-    "ml": -180.0
-   },
-   {
-    "t": "2026-12-21T15:53Z",
-    "spread": -3.0,
-    "total": 51.5,
-    "ml": -179.0
-   },
-   {
-    "t": "2026-12-21T23:09Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -173.0
-   },
-   {
-    "t": "2026-12-22T03:59Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -174.0
-   },
-   {
-    "t": "2026-12-22T11:52Z",
-    "spread": -3.0,
-    "total": 51.5,
-    "ml": -176.0
-   },
-   {
-    "t": "2026-12-22T19:30Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -183.0
-   },
-   {
-    "t": "2026-12-23T07:28Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -181.0
-   },
-   {
-    "t": "2026-12-23T15:53Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -174.0
-   },
-   {
-    "t": "2026-12-23T21:25Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -172.0
-   },
-   {
-    "t": "2026-12-24T02:49Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -174.0
-   },
-   {
-    "t": "2026-12-24T10:44Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -176.0
-   },
-   {
-    "t": "2026-12-24T17:51Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -177.0
-   },
-   {
-    "t": "2026-12-24T23:07Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -176.0
-   },
-   {
-    "t": "2026-12-25T03:15Z",
-    "spread": -3.0,
-    "total": 52.5,
-    "ml": -177.0
-   },
-   {
-    "t": "2026-12-25T17:52Z",
-    "spread": -3.0,
-    "total": 53.5,
-    "ml": -169.0
-   },
-   {
-    "t": "2026-12-25T23:05Z",
-    "spread": -3.0,
-    "total": 53.5,
-    "ml": -171.0
    }
   ]
- },
- "primetime": {
-  "kind": "Christmas",
-  "title": "Christmas Day",
-  "sub": "Netflix"
  },
  "playoffs": {
   "odds": {
@@ -2271,35 +2054,35 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 77.4,
-    "win": 99.1,
-    "loss": 43.5
+    "now": 99.0,
+    "win": 100.0,
+    "loss": 94.9
    },
    "conf": {
-    "now": 36.5,
-    "win": 40.1,
-    "loss": 30.9
+    "now": 40.7,
+    "win": 40.8,
+    "loss": 40.2
    },
    "sb": {
-    "now": 19.2,
-    "win": 21.0,
-    "loss": 16.5
+    "now": 21.8,
+    "win": 21.9,
+    "loss": 21.8
    }
   },
-  "winProb": 60.6,
+  "winProb": 81.3,
   "sims": 10000,
   "asOf": "through the games of Dec. 25, 2026"
  },
  "significance": {
-  "win": "A win would make the Bills 13-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
-  "loss": "A loss would drop them to 12-3 and out of the No. 1 seed (to No. 2). They would still lead the AFC East by 3.5 games.",
+  "win": "A win would make the Bills 14-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
+  "loss": "A loss would drop them to 13-3. They would still lead the AFC East by 4 games.",
   "note": "Based on the standings right now; other games this week can still change it.",
   "now": {
-   "rec": "12-2",
+   "rec": "13-2",
    "seed": 1
   },
   "seedWin": 1,
-  "seedLoss": 2,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 99% of the time with a win and 44% with a loss."
+  "seedLoss": 1,
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 95% with a loss."
  }
 }
