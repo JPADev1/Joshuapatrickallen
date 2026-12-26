@@ -4,7 +4,7 @@
  "game": "Week 16 at Broncos",
  "result": "W 24-20",
  "allen": "26 of 39, 291 yards, 3 TD, 0 INT",
- "official": false,
+ "official": true,
  "items": [
   {
    "tag": "Moved up",

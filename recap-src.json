@@ -1,72 +1,70 @@
 {
  "_how": "Records watch for the next game as it stood before kickoff (written by scripts/update_data.py, keep_recap_src). The Weekly Record Recap is built from it once Allen's official stats for that game are in.",
- "gameId": "2026_16_BUF_DEN",
- "gameday": "2026-12-25",
+ "gameId": "2026_17_BUF_MIA",
+ "gameday": "2027-01-03",
  "items": [
-  {
-   "title": "Bills record: career wins as a starter",
-   "k": "win",
-   "need": 1,
-   "goal": "ties Hall of Famer Jim Kelly (101) for the most regular-season wins in Bills history",
-   "done": "Win! That's his 101st regular-season win, tying Hall of Famer Jim Kelly for the most in Bills history.",
-   "detail": "He has 100 regular-season wins as the Bills' starter. A win ties Hall of Famer Jim Kelly for the franchise record.",
-   "ctx": "Kelly won 101 from 1986 to 1996."
-  },
   {
    "title": "NFL record: most seasons with 40+ total TDs",
    "k": "totalTD",
-   "need": 4,
+   "need": 1,
    "goal": "for 40 this season, tying Aaron Rodgers (6) for the most 40-TD seasons in NFL history",
    "done": "40 total TDs this season! That's his 6th 40-TD season, tying Aaron Rodgers for the most in NFL history.",
-   "detail": "Needs 4 total TDs (passing, rushing or receiving) to reach 40 this season. A 6th 40-TD season ties Aaron Rodgers for the most in NFL history; Allen's first five came in a row (2020-24)."
+   "detail": "Needs 1 total TDs (passing, rushing or receiving) to reach 40 this season. A 6th 40-TD season ties Aaron Rodgers for the most in NFL history; Allen's first five came in a row (2020-24)."
   },
   {
-   "title": "NFL career passing yards",
-   "detail": "Needs 24 passing yards (career high in a game: 424). Ties John Hadl (33,503) for No. 43; 25 passes him.",
-   "k": "passYds",
-   "need": 24,
-   "goal": "to tie John Hadl (33,503) for No. 43",
-   "done": "He tied John Hadl (33,503) for No. 43.",
+   "title": "NFL career passing touchdowns",
+   "detail": "Needs 1 passing TD (career high in a game: 5). Ties Tony Romo (248) for No. 31; 2 passes him; 4 ties former Bills QB Drew Bledsoe (251) for No. 30; 5 passes Bledsoe.",
+   "k": "passTD",
+   "need": 1,
+   "goal": "to tie Tony Romo (248) for No. 31",
+   "done": "He tied Tony Romo (248) for No. 31.",
    "next": [
     {
-     "who": "the No. 42 mark (34,183)",
-     "spot": 42,
-     "tie": 704,
-     "pass": 705
+     "who": "former Bills QB Drew Bledsoe (251)",
+     "spot": 30,
+     "tie": 4,
+     "pass": 5
     },
     {
-     "who": "Steve DeBerg (34,241)",
-     "spot": 41,
-     "tie": 762,
-     "pass": 763
+     "who": "Dan Fouts (254)",
+     "spot": 29,
+     "tie": 7,
+     "pass": 8
     },
     {
-     "who": "Jim Hart (34,665)",
-     "spot": 40,
-     "tie": 1186,
-     "pass": 1187
+     "who": "the No. 28 mark (255)",
+     "spot": 28,
+     "tie": 8,
+     "pass": 9
     }
    ],
-   "need2": 25,
+   "bill": {
+    "who": "former Bills QB Drew Bledsoe (251)",
+    "label": "former Bills QB",
+    "spot": 30,
+    "tie": 4,
+    "pass": 5
+   },
+   "need2": 2,
    "goal2": "to pass him",
-   "done2": "He passed John Hadl (33,503) and moved up to No. 43."
+   "done2": "He passed Tony Romo (248) and moved up to No. 31."
   },
   {
    "title": "NFL record: most wins by a QB in his first 9 seasons",
-   "detail": "He has 100 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 101.",
+   "detail": "He has 101 regular-season wins in his first 9 seasons, the NFL record. A win extends it to 102.",
    "k": "win",
    "need": 1,
-   "goal": "extends his record to 101",
+   "goal": "extends his record to 102",
    "ctx": "Russell Wilson is 2nd with 98 (2012-20).",
-   "done": "Win! He extends his NFL record to 101 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
+   "done": "Win! He extends his NFL record to 102 regular-season wins in a QB's first 9 seasons. Russell Wilson is 2nd with 98 (2012-20).",
    "st": "Most regular-season wins by a QB in his first 9 seasons",
-   "sb": "101",
+   "sb": "102",
    "sk": "Wins as a starter, 2018-26",
    "sl": "Russell Wilson is 2nd with 98 (2012-20)",
    "wst": "A win extends his record for most regular-season wins by a QB in his first 9 seasons",
-   "wsb": "101",
-   "wsk": "Josh Allen vs the Broncos today",
-   "wsl": "Now 100 · Russell Wilson is 2nd with 98 (2012-20)"
+   "wsb": "102",
+   "wsk": "Josh Allen vs the Dolphins today",
+   "wsl": "Now 101 · Russell Wilson is 2nd with 98 (2012-20)"
   },
   {
    "title": "NFL record: games with a passing TD and a rushing TD",
@@ -78,48 +76,58 @@
    "done": "Record extended to 58 games (regular season). Next closest: Cam Newton, 45."
   },
   {
-   "title": "Record against the Broncos",
-   "detail": "A win makes him 3-1 as a starter against them in the regular season.",
+   "title": "Record against the Dolphins",
+   "detail": "A win moves him to 15-3 against the Dolphins, extending his league-leading career win percentage against the Dolphins to 83.3% (min. 16 games).",
    "k": "win",
    "need": 1,
-   "goal": "to go 3-1 against them",
-   "done": "Win! He's 3-1 as a starter against the Broncos in the regular season."
+   "goal": "moves him to 15-3 against the Dolphins, extending his league-leading career win percentage against the Dolphins to 83.3% (min. 16 games)",
+   "ctx": "Tom Brady is 2nd: 24-12 (66.7%).",
+   "bg": "mia-bottle-feed",
+   "st": "Best career win percentage against the Dolphins by any QB (min. 16 games)",
+   "sb": "83.3%",
+   "sk": "15-3 career",
+   "sl": "Tom Brady is 2nd: 24-12 (66.7%)",
+   "wst": "A win extends his league-leading win percentage against the Dolphins (min. 16 games)",
+   "wsb": "83.3%",
+   "wsk": "Josh Allen vs the Dolphins today",
+   "wsl": "Now 14-3 (82.4%), a win makes it 15-3 · Tom Brady is 2nd: 24-12",
+   "done": "Win! He's 15-3 against the Dolphins, extending his league-leading career win percentage against them to 83.3% (min. 16 games). Tom Brady is 2nd: 24-12 (66.7%)."
   },
   {
-   "title": "NFL career passing touchdowns",
-   "detail": "Needs 3 passing TDs (career high in a game: 5). Ties Boomer Esiason (247) for No. 32; 4 passes him.",
-   "k": "passTD",
-   "need": 3,
-   "goal": "to tie Boomer Esiason (247) for No. 32",
-   "done": "He tied Boomer Esiason (247) for No. 32.",
+   "title": "NFL career passing yards",
+   "detail": "Needs 413 passing yards (career high in a game: 424). Ties 34,183 for No. 42; 414 passes that mark.",
+   "k": "passYds",
+   "need": 413,
+   "goal": "to tie 34,183 for No. 42",
+   "done": "He tied 34,183 for No. 42.",
    "next": [
     {
-     "who": "Tony Romo (248)",
-     "spot": 31,
-     "tie": 4,
-     "pass": 5
+     "who": "Steve DeBerg (34,241)",
+     "spot": 41,
+     "tie": 471,
+     "pass": 472
     },
     {
-     "who": "former Bills QB Drew Bledsoe (251)",
-     "spot": 30,
-     "tie": 7,
-     "pass": 8
+     "who": "Jim Hart (34,665)",
+     "spot": 40,
+     "tie": 895,
+     "pass": 896
     },
     {
-     "who": "Dan Fouts (254)",
-     "spot": 29,
-     "tie": 10,
-     "pass": 11
+     "who": "Jim Everett (34,837)",
+     "spot": 39,
+     "tie": 1067,
+     "pass": 1068
     }
    ],
-   "need2": 4,
-   "goal2": "to pass him",
-   "done2": "He passed Boomer Esiason (247) and moved up to No. 32."
+   "need2": 414,
+   "goal2": "to pass that mark",
+   "done2": "He passed 34,183 and moved up to No. 42."
   }
  ],
- "week": 16,
- "opp": "DEN",
- "oppNick": "Broncos",
- "oppColor": "#002244",
+ "week": 17,
+ "opp": "MIA",
+ "oppNick": "Dolphins",
+ "oppColor": "#008E97",
  "home": false
 }
