@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "gameId": "2026_17_BUF_MIA",
  "week": 17,
  "label": "Week 17",
@@ -490,7 +490,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 26, 2026",
+  "asOf": "Dec. 27, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -516,7 +516,7 @@
     },
     "opp": {
      "v": 26,
-     "rank": 26
+     "rank": 25
     }
    },
    {
@@ -716,7 +716,7 @@
   }
  ],
  "watch": {
-  "asOf": "Dec. 26, 2026",
+  "asOf": "Dec. 27, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -853,7 +853,7 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 26, 2026",
+  "asOf": "Dec. 27, 2026",
   "items": [
    {
     "team": "BUF",
@@ -1820,9 +1820,17 @@
     "status": ""
    }
   ],
-  "weather": null,
+  "weather": {
+   "indoor": false,
+   "temp": 73,
+   "wind": 11,
+   "gust": 15,
+   "rain": 0,
+   "snow": 0,
+   "pop": 5
+  },
   "conditions": [
-   "Game-day forecast: not available right now (it's checked every hour during game week for outdoor stadiums).",
+   "Game-day forecast at kickoff: 73°F, wind 11 mph (gusts 15), 5% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -1937,7 +1945,7 @@
   "cur": {
    "spread": -15.5,
    "total": 46.5,
-   "ml": -1580.0,
+   "ml": -1560.0,
    "oppMl": 900.0
   },
   "open": {
@@ -1965,6 +1973,12 @@
     "spread": -15.5,
     "total": 46.5,
     "ml": -1580.0
+   },
+   {
+    "t": "2026-12-27T00:57Z",
+    "spread": -15.5,
+    "total": 46.5,
+    "ml": -1560.0
    }
   ]
  },
@@ -1983,22 +1997,22 @@
    "seed1": {
     "now": 99.6,
     "win": 100.0,
-    "loss": 96.3
+    "loss": 95.7
    },
    "conf": {
-    "now": 40.7,
+    "now": 40.8,
     "win": 40.8,
-    "loss": 39.5
+    "loss": 40.5
    },
    "sb": {
-    "now": 22.3,
+    "now": 22.2,
     "win": 22.3,
-    "loss": 22.6
+    "loss": 22.2
    }
   },
   "winProb": 90.4,
   "sims": 10000,
-  "asOf": "through the games of Dec. 25, 2026"
+  "asOf": "through the games of Dec. 26, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 14-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
