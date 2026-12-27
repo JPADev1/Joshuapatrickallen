@@ -6,7 +6,7 @@ name: Update stats data
 
 on:
   schedule:
-    - cron: "23 * * * *"        # every hour; files are only saved when a number actually changed
+    - cron: "8,23,38,53 * * * *"  # 4 tries an hour, since GitHub delays or skips many scheduled runs; files are only saved when a number actually changed
   workflow_dispatch: {}          # lets you press "Run workflow" by hand
 
 permissions:

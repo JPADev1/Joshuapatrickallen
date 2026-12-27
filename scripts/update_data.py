@@ -160,6 +160,74 @@ def record(games, team):
     return f"{w}-{l}" + (f"-{t}" if t else "")
 
 
+# ---------- Same-night stats for games nflverse hasn't posted yet ----------
+# nflverse has final scores within the hour but player stats only overnight. Until a finished game's player stats are
+# posted, use ESPN's free box score for the all-time ranks and the mountains. A game drops out of here as soon as
+# nflverse has it, so the official numbers always win. Bills games are left out on purpose: Allen's own totals wait for
+# the official stats, and the records watch holds on that game until then (see pending_game).
+def espn_rows(game, by_espn):
+    """One nflverse-style row per player with a pass, run or catch in this game."""
+    req = urllib.request.Request("https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=" + game["espn"],
+                                 headers={"User-Agent": "notjoshingaround.com stats job"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return parse_box(json.loads(r.read().decode("utf-8")), game, by_espn)
+
+
+def parse_box(j, game, by_espn):
+    status = ((((j.get("header") or {}).get("competitions") or [{}])[0].get("status") or {}).get("type") or {})
+    if status.get("completed") is False:
+        return []
+    want = {"passing": {"passingYards": "passing_yards", "passingTouchdowns": "passing_tds"},
+            "rushing": {"rushingYards": "rushing_yards", "rushingTouchdowns": "rushing_tds"},
+            "receiving": {"receivingTouchdowns": "receiving_tds"}}
+    rows = {}
+    for team in (j.get("boxscore") or {}).get("players", []):
+        for grp in team.get("statistics", []):
+            cols = want.get(grp.get("name"))
+            if not cols:
+                continue
+            for a in grp.get("athletes", []):
+                p = by_espn.get(str((a.get("athlete") or {}).get("id", "")))
+                if not p:
+                    print("same-night stats: no nflverse id for", (a.get("athlete") or {}).get("displayName"))
+                    continue
+                v = dict(zip(grp.get("keys") or [], a.get("stats") or []))
+                row = rows.setdefault(p["gsis_id"], {
+                    "player_id": p["gsis_id"], "player_display_name": p["display_name"], "position": p["position"],
+                    "season": str(SEASON), "week": str(int(game["week"])), "game_id": game["game_id"],
+                    "season_type": "REG" if game["game_type"] == "REG" else "POST",
+                    "passing_yards": "0", "passing_tds": "0", "rushing_yards": "0", "rushing_tds": "0", "receiving_tds": "0"})
+                for k, col in cols.items():
+                    row[col] = str(int(v[k]))  # a missing or odd value raises: skip the game rather than save a wrong number
+    return list(rows.values())
+
+
+def same_night(week26, sched, max_days=4):
+    """week26 plus unofficial rows for finished games it doesn't have yet. What was fetched is kept in
+    unofficial-<season>.json, so one failed ESPN download can't make a player's total drop back."""
+    have = {r.get("game_id") for r in week26}
+    todo = [g for g in sched if g["season"] == str(SEASON) and g["home_score"] not in ("", "NA") and g.get("espn")
+            and g["game_id"] not in have and BILLS not in (g["home_team"], g["away_team"])
+            and (date.today() - date.fromisoformat(g["gameday"])).days <= max_days]
+    kept = (load(f"unofficial-{SEASON}.json") or {}).get("games", {})
+    games = {}
+    if todo:
+        by_espn = {p["espn_id"]: p for p in get("players/players.csv") if p.get("espn_id") not in ("", "NA", None)}
+        for g in todo:
+            rows = []
+            try:
+                rows = espn_rows(g, by_espn)
+            except Exception as e:
+                print("same-night stats unavailable for", g["game_id"], e)
+            rows = rows or kept.get(g["game_id"])
+            if rows:
+                games[g["game_id"]] = rows
+                print(f"same-night stats: {g['game_id']}, {len(rows)} players (ESPN, until nflverse posts it)")
+    if games or kept:
+        save(f"unofficial-{SEASON}.json", {"updated": date.today().isoformat(), "source": "ESPN box scores (unofficial)", "games": games})
+    return week26 + [r for rows in games.values() for r in rows]
+
+
 # ---------- 1. Allen's season ----------
 def build_allen(week_rows, sched):
     by_game = {g["game_id"]: g for g in sched}
@@ -1533,19 +1601,23 @@ def main():
     except FileNotFoundError:
         overrides = {}
     allen = build_allen(week26, sched)
-    ranks = build_ranks(week26, sched)
+    try:
+        now26 = same_night(week26, sched)  # for ranks, mountains and the records watch's leader lists
+    except Exception as e:  # never let the same-night numbers block the official ones
+        print("same-night stats skipped:", e); now26 = week26
+    ranks = build_ranks(now26, sched)
     save("allen-2026.json", allen)
     save("nfl-ranks.json", ranks)
     try:
-        build_mountain_live(week26)
+        build_mountain_live(now26)
     except Exception as e:  # never let the mountain page block the rest of the update
         print("touchdown mountain skipped:", e)
     try:
-        build_season_weeks(week26, sched)
+        build_season_weeks(now26, sched)
     except Exception as e:
         print("touchdown mountain (this season) skipped:", e)
     try:
-        build_stat_live(week26, sched)
+        build_stat_live(now26, sched)
     except Exception as e:
         print("stat mountains (this season) skipped:", e)
     team_rows = get(f"stats_team/stats_team_week_{SEASON}.csv")
@@ -1571,7 +1643,7 @@ def main():
             held = pending_game(sched, week26)
             if held:
                 prev = build_matchup(unplayed(sched, held), team_rows, week26, inj, T, overrides)
-                w = build_watch(allen, ranks, week26, prev)
+                w = build_watch(allen, ranks, now26, prev)
                 w["held"] = True
                 try:
                     w["final"] = espn_final(held)
@@ -1579,7 +1651,7 @@ def main():
                     print("ESPN final line unavailable:", e)
                 print(f"records watch: holding on {held['game_id']} until Allen's official stats from it are in")
             else:
-                w = build_watch(allen, ranks, week26, m)
+                w = build_watch(allen, ranks, now26, m)
             try:  # hand-added records (watch-extra.json on the stats-data branch; editing it never redeploys the site)
                 add_extra_watch(w, allen, load("watch-extra.json"), ranks.get("allen", {}).get("wins"))
             except Exception as e:
