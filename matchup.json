@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "gameId": "2026_17_BUF_MIA",
  "week": 17,
  "label": "Week 17",
@@ -490,7 +490,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 27, 2026",
+  "asOf": "Dec. 28, 2026",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -499,10 +499,10 @@
     "dec": 0,
     "bills": {
      "v": 30,
-     "rank": 3
+     "rank": 1
     },
     "opp": {
-     "v": 16,
+     "v": 15,
      "rank": 32
     }
    },
@@ -512,11 +512,11 @@
     "dec": 0,
     "bills": {
      "v": 22,
-     "rank": 12
+     "rank": 13
     },
     "opp": {
-     "v": 28,
-     "rank": 28
+     "v": 26,
+     "rank": 27
     }
    },
    {
@@ -528,7 +528,7 @@
      "rank": 11
     },
     "opp": {
-     "v": 185,
+     "v": 188,
      "rank": 31
     }
    },
@@ -541,7 +541,7 @@
      "rank": 29
     },
     "opp": {
-     "v": 229,
+     "v": 228,
      "rank": 11
     }
    },
@@ -554,8 +554,8 @@
      "rank": 2
     },
     "opp": {
-     "v": 102,
-     "rank": 26
+     "v": 104,
+     "rank": 24
     }
    },
    {
@@ -567,8 +567,8 @@
      "rank": 7
     },
     "opp": {
-     "v": 118,
-     "rank": 18
+     "v": 116,
+     "rank": 16
     }
    },
    {
@@ -577,11 +577,11 @@
     "dec": 0,
     "bills": {
      "v": 30,
-     "rank": 9
+     "rank": 8
     },
     "opp": {
-     "v": 44,
-     "rank": 28
+     "v": 48,
+     "rank": 29
     }
    },
    {
@@ -593,7 +593,7 @@
      "rank": 18
     },
     "opp": {
-     "v": 22,
+     "v": 25,
      "rank": 32
     }
    },
@@ -606,8 +606,8 @@
      "rank": 24
     },
     "opp": {
-     "v": 9,
-     "rank": 12
+     "v": 11,
+     "rank": 15
     }
    },
    {
@@ -616,11 +616,11 @@
     "dec": 0,
     "bills": {
      "v": 8,
-     "rank": 25
+     "rank": 24
     },
     "opp": {
      "v": 10,
-     "rank": 18
+     "rank": 20
     }
    }
   ]
@@ -722,7 +722,7 @@
   }
  ],
  "watch": {
-  "asOf": "Dec. 27, 2026",
+  "asOf": "Dec. 28, 2026",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -859,129 +859,8 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 27, 2026",
+  "asOf": "Dec. 28, 2026",
   "items": [
-   {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "James Cook",
-    "pos": "RB",
-    "cat": "Rushing",
-    "market": "Rushing attempts",
-    "key": "rushAtt",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     },
-     {
-      "wk": 13,
-      "opp": "@NE"
-     },
-     {
-      "wk": 14,
-      "opp": "@GB"
-     },
-     {
-      "wk": 15,
-      "opp": "CHI"
-     },
-     {
-      "wk": 16,
-      "opp": "@DEN"
-     }
-    ],
-    "vals": [
-     13,
-     21,
-     24,
-     12,
-     25,
-     22,
-     21,
-     31,
-     18,
-     22,
-     32,
-     15,
-     14,
-     20,
-     16
-    ],
-    "ladder": [
-     {
-      "line": 10,
-      "hit": 15,
-      "stars": 5.0
-     },
-     {
-      "line": 12,
-      "hit": 15,
-      "stars": 5.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 15,
-      "hit": 12
-     }
-    ],
-    "next": {
-     "line": 18,
-     "hit": 10
-    },
-    "gameday": 0.5,
-    "pros": [
-     "Cleared 12+ in all 15 games.",
-     "Averages 20.4 rushing attempts a game (median 21).",
-     "The Dolphins rank 18th of 32 against the run, allowing 118 rushing yards a game.",
-     "Bad weather usually pushes play-calling toward the run."
-    ],
-    "cons": [
-     "Closest call: 12 vs NE in Week 4."
-    ],
-    "status": ""
-   },
    {
     "team": "BUF",
     "nick": "Bills",
@@ -1099,12 +978,132 @@
     "pros": [
      "Cleared 50+ in all 15 games.",
      "Averages 99.8 rushing yards a game (median 96).",
-     "Steady workload: 20.4 carries a game.",
-     "The Dolphins rank 18th of 32 against the run, allowing 118 rushing yards a game."
+     "Steady workload: 20.4 carries a game."
     ],
     "cons": [
      "Closest call: 53 vs NE in Week 13.",
+     "The Dolphins rank 16th of 32 against the run, allowing 116 rushing yards a game.",
      "Swingy: anywhere from 53 to 157 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
+    "player": "James Cook",
+    "pos": "RB",
+    "cat": "Rushing",
+    "market": "Rushing attempts",
+    "key": "rushAtt",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
+     },
+     {
+      "wk": 14,
+      "opp": "@GB"
+     },
+     {
+      "wk": 15,
+      "opp": "CHI"
+     },
+     {
+      "wk": 16,
+      "opp": "@DEN"
+     }
+    ],
+    "vals": [
+     13,
+     21,
+     24,
+     12,
+     25,
+     22,
+     21,
+     31,
+     18,
+     22,
+     32,
+     15,
+     14,
+     20,
+     16
+    ],
+    "ladder": [
+     {
+      "line": 10,
+      "hit": 15,
+      "stars": 5.0
+     },
+     {
+      "line": 12,
+      "hit": 15,
+      "stars": 4.5
+     }
+    ],
+    "extra": [
+     {
+      "line": 15,
+      "hit": 12
+     }
+    ],
+    "next": {
+     "line": 18,
+     "hit": 10
+    },
+    "gameday": 0.0,
+    "pros": [
+     "Cleared 12+ in all 15 games.",
+     "Averages 20.4 rushing attempts a game (median 21)."
+    ],
+    "cons": [
+     "Closest call: 12 vs NE in Week 4.",
+     "The Dolphins rank 16th of 32 against the run, allowing 116 rushing yards a game."
     ],
     "status": ""
    },
@@ -1199,7 +1198,7 @@
      {
       "line": 4,
       "hit": 14,
-      "stars": 4.5
+      "stars": 4.0
      }
     ],
     "extra": [],
@@ -1207,16 +1206,15 @@
      "line": 6,
      "hit": 10
     },
-    "gameday": 0.5,
+    "gameday": 0.0,
     "pros": [
      "Cleared 4+ in 14 of 15 games.",
      "Averages 6.8 rushing attempts a game (median 7).",
-     "Cleared it in each of his last 5 games.",
-     "The Dolphins rank 18th of 32 against the run, allowing 118 rushing yards a game.",
-     "Bad weather usually pushes play-calling toward the run."
+     "Cleared it in each of his last 5 games."
     ],
     "cons": [
      "Missed in Week 11 vs MIA (0).",
+     "The Dolphins rank 16th of 32 against the run, allowing 116 rushing yards a game.",
      "Swingy: anywhere from 0 to 14 this season."
     ],
     "status": ""
@@ -1312,7 +1310,7 @@
      {
       "line": 2,
       "hit": 14,
-      "stars": 3.5
+      "stars": 4.0
      }
     ],
     "extra": [
@@ -1325,7 +1323,7 @@
      "line": 4,
      "hit": 10
     },
-    "gameday": -0.5,
+    "gameday": 0.0,
     "pros": [
      "Cleared 2+ in 14 of 15 games.",
      "Averages 4.5 receptions a game (median 4).",
@@ -1333,9 +1331,8 @@
      "Steady volume: 6.1 targets a game."
     ],
     "cons": [
-     "Forecast wind 16 mph at kickoff can cut into passing.",
      "Missed in Week 3 vs LAC (1).",
-     "The Dolphins rank 11th of 32 against the pass, allowing 229 passing yards a game.",
+     "The Dolphins rank 11th of 32 against the pass, allowing 228 passing yards a game.",
      "Swingy: anywhere from 1 to 9 this season."
     ],
     "status": ""
@@ -1392,6 +1389,10 @@
      {
       "wk": 15,
       "opp": "@GB"
+     },
+     {
+      "wk": 16,
+      "opp": "LAC"
      }
     ],
     "vals": [
@@ -1405,132 +1406,31 @@
      3,
      4,
      3,
-     1
+     1,
+     8
     ],
     "ladder": [
      {
       "line": 2,
-      "hit": 10,
-      "stars": 3.5
+      "hit": 11,
+      "stars": 4.0
      }
     ],
     "extra": [],
     "next": {
      "line": 3,
-     "hit": 7
+     "hit": 8
     },
-    "gameday": -0.5,
+    "gameday": 0.0,
     "pros": [
-     "Cleared 2+ in 10 of 11 games.",
-     "Averages 3.2 receptions a game (median 3).",
-     "Steady volume: 5.9 targets a game.",
+     "Cleared 2+ in 11 of 12 games.",
+     "Averages 3.6 receptions a game (median 3).",
+     "Steady volume: 6.5 targets a game.",
      "The Bills rank 29th of 32 against the pass, allowing 255 passing yards a game."
     ],
     "cons": [
-     "Forecast wind 16 mph at kickoff can cut into passing.",
      "Missed in Week 15 vs GB (1).",
-     "Swingy: anywhere from 1 to 6 this season.",
-     "Trending down: 2.0 a game over his last two, below his 3.2 average."
-    ],
-    "status": ""
-   },
-   {
-    "team": "MIA",
-    "nick": "Dolphins",
-    "player": "Caleb Douglas",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receiving yards",
-    "key": "recYds",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@LV"
-     },
-     {
-      "wk": 2,
-      "opp": "@SF"
-     },
-     {
-      "wk": 7,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 8,
-      "opp": "NE"
-     },
-     {
-      "wk": 9,
-      "opp": "DET"
-     },
-     {
-      "wk": 10,
-      "opp": "@IND"
-     },
-     {
-      "wk": 11,
-      "opp": "@BUF"
-     },
-     {
-      "wk": 12,
-      "opp": "NYJ"
-     },
-     {
-      "wk": 13,
-      "opp": "@DEN"
-     },
-     {
-      "wk": 14,
-      "opp": "CHI"
-     },
-     {
-      "wk": 15,
-      "opp": "@GB"
-     }
-    ],
-    "vals": [
-     94,
-     19,
-     70,
-     43,
-     70,
-     71,
-     30,
-     49,
-     70,
-     34,
-     26
-    ],
-    "ladder": [
-     {
-      "line": 25,
-      "hit": 10,
-      "stars": 3.5
-     }
-    ],
-    "extra": [
-     {
-      "line": 30,
-      "hit": 9
-     }
-    ],
-    "next": {
-     "line": 40,
-     "hit": 7
-    },
-    "gameday": -0.5,
-    "pros": [
-     "Cleared 25+ in 10 of 11 games.",
-     "Averages 52.4 receiving yards a game (median 49).",
-     "Cleared it in each of his last 9 games.",
-     "Steady volume: 5.9 targets a game.",
-     "The Bills rank 29th of 32 against the pass, allowing 255 passing yards a game."
-    ],
-    "cons": [
-     "Forecast wind 16 mph at kickoff can cut into passing.",
-     "Missed in Week 2 vs SF (19).",
-     "Swingy: anywhere from 19 to 94 this season.",
-     "Trending down: 30.0 a game over his last two, below his 52.4 average."
+     "Swingy: anywhere from 1 to 8 this season."
     ],
     "status": ""
    },
@@ -1625,12 +1525,12 @@
      {
       "line": 150,
       "hit": 14,
-      "stars": 3.5
+      "stars": 4.0
      },
      {
       "line": 175,
       "hit": 14,
-      "stars": 3.0
+      "stars": 3.5
      }
     ],
     "extra": [
@@ -1643,16 +1543,15 @@
      "line": 225,
      "hit": 10
     },
-    "gameday": -0.5,
+    "gameday": 0.0,
     "pros": [
      "Cleared 175+ in 14 of 15 games.",
      "Averages 244.5 passing yards a game (median 253).",
      "Cleared it in each of his last 4 games."
     ],
     "cons": [
-     "Forecast wind 16 mph at kickoff can cut into passing.",
      "Missed in Week 12 vs KC (81).",
-     "The Dolphins rank 11th of 32 against the pass, allowing 229 passing yards a game.",
+     "The Dolphins rank 11th of 32 against the pass, allowing 228 passing yards a game.",
      "Swingy: anywhere from 81 to 334 this season."
     ],
     "status": ""
@@ -1743,7 +1642,7 @@
      {
       "line": 1,
       "hit": 13,
-      "stars": 2.0
+      "stars": 2.5
      }
     ],
     "extra": [],
@@ -1751,16 +1650,15 @@
      "line": 2,
      "hit": 6
     },
-    "gameday": -0.5,
+    "gameday": 0.0,
     "pros": [
      "Cleared 1+ in 13 of 14 games.",
      "Averages 2.2 receptions a game (median 1).",
      "Cleared it in each of his last 3 games."
     ],
     "cons": [
-     "Forecast wind 16 mph at kickoff can cut into passing.",
      "Missed in Week 12 vs KC (0).",
-     "The Dolphins rank 11th of 32 against the pass, allowing 229 passing yards a game.",
+     "The Dolphins rank 11th of 32 against the pass, allowing 228 passing yards a game.",
      "Swingy: anywhere from 0 to 6 this season.",
      "The line sits close to his median (1), so there's little cushion."
     ],
@@ -1769,15 +1667,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 73,
-   "wind": 16,
-   "gust": 19,
-   "rain": 0,
+   "temp": 74,
+   "wind": 12,
+   "gust": 15,
+   "rain": 0.04,
    "snow": 0,
    "pop": 4
   },
   "conditions": [
-   "Game-day forecast at kickoff: 73°F, wind 16 mph (gusts 19), 4% chance of precipitation. Ratings are adjusted for it.",
+   "Game-day forecast at kickoff: 74°F, wind 12 mph (gusts 15), 4% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -1892,8 +1790,8 @@
   "cur": {
    "spread": -15.5,
    "total": 46.5,
-   "ml": null,
-   "oppMl": null
+   "ml": -1580.0,
+   "oppMl": 900.0
   },
   "open": {
    "spread": -7.5,
@@ -1938,6 +1836,12 @@
     "spread": -15.5,
     "total": 46.5,
     "ml": null
+   },
+   {
+    "t": "2026-12-28T01:36Z",
+    "spread": -15.5,
+    "total": 46.5,
+    "ml": -1580.0
    }
   ]
  },
@@ -1954,27 +1858,27 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 99.1,
+    "now": 99.6,
     "win": 100.0,
-    "loss": 95.1
+    "loss": 95.4
    },
    "conf": {
-    "now": 41.5,
-    "win": 42.0,
-    "loss": 39.5
+    "now": 40.8,
+    "win": 41.2,
+    "loss": 37.5
    },
    "sb": {
-    "now": 22.0,
-    "win": 22.0,
-    "loss": 22.0
+    "now": 22.1,
+    "win": 22.5,
+    "loss": 19.2
    }
   },
-  "winProb": 81.3,
+  "winProb": 90.4,
   "sims": 10000,
   "asOf": "through the games of Dec. 27, 2026"
  },
  "significance": {
-  "win": "A win would make the Bills 14-2, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
+  "win": "A win would make the Bills 14-2, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
   "loss": "A loss would drop them to 13-3. They would still lead the AFC East by 4.5 games.",
   "note": "Based on the standings right now; other games this week can still change it.",
   "now": {
