@@ -577,7 +577,7 @@
     "dec": 0,
     "bills": {
      "v": 30,
-     "rank": 8
+     "rank": 7
     },
     "opp": {
      "v": 48,
@@ -1668,14 +1668,14 @@
   "weather": {
    "indoor": false,
    "temp": 74,
-   "wind": 13,
-   "gust": 14,
+   "wind": 12,
+   "gust": 11,
    "rain": 0,
    "snow": 0,
-   "pop": 2
+   "pop": 8
   },
   "conditions": [
-   "Game-day forecast at kickoff: 74°F, wind 13 mph (gusts 14), 2% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 74°F, wind 12 mph (gusts 11), 8% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -1786,11 +1786,11 @@
  },
  "lines": {
   "gameId": "2026_17_BUF_MIA",
-  "book": "Draft Kings",
+  "book": "DraftKings",
   "cur": {
-   "spread": -16.5,
+   "spread": -17.5,
    "total": 43.5,
-   "ml": -1560.0,
+   "ml": -1600.0,
    "oppMl": 900.0
   },
   "open": {
@@ -1860,6 +1860,12 @@
     "spread": -16.5,
     "total": 43.5,
     "ml": -1560.0
+   },
+   {
+    "t": "2026-12-29T09:58Z",
+    "spread": -17.5,
+    "total": 43.5,
+    "ml": -1600.0
    }
   ]
  },
@@ -1878,22 +1884,22 @@
    "seed1": {
     "now": 99.2,
     "win": 100.0,
-    "loss": 91.6
+    "loss": 91.4
    },
    "conf": {
     "now": 39.9,
-    "win": 40.2,
-    "loss": 36.2
+    "win": 40.1,
+    "loss": 37.9
    },
    "sb": {
-    "now": 21.7,
-    "win": 21.8,
-    "loss": 21.5
+    "now": 22.0,
+    "win": 22.0,
+    "loss": 22.8
    }
   },
   "winProb": 90.4,
   "sims": 10000,
-  "asOf": "through the games of Dec. 27, 2026"
+  "asOf": "through the games of Dec. 28, 2026"
  },
  "significance": {
   "win": "A win would make the Bills 14-2, alone with the best record in the NFL, and keep them the AFC's No. 1 seed. Their AFC East lead would grow to an irrelevant number because the Bills are the 2026 AFC East Champions!",
@@ -1905,6 +1911,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 92% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 91% with a loss."
  }
 }
