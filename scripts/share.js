@@ -126,32 +126,52 @@
     if(d.foot){ c.font = F(0, 500, 24); c.fillStyle = R ? '#5d6d8e' : MUTE; c.fillText(d.foot, cx, 1300); }
     return cv;
   }
-  // List card (records watch): heading, then up to 5 items (gold title + one or two lines of detail), left-aligned.
+  // List cards (records watch, weekly recap): heading, then the items (title + detail), left-aligned.
+  // More items than fit on one card become several pages: up to 5 a page, split by measured height so nothing is cut off.
+  var LTOP = 560, LBOT = 1266, PER = 5;
+  function listParts(c, d){
+    var wide = W - 128, inner = wide - 40, sum = function(a, p){ return a + p.h; };
+    var parts = d.items.map(function(it){
+      var p = {t: fit(c, it.t, 0, 700, 36, 28, inner, 2), d: it.d ? fit(c, it.d, 1, 500, 26, 24, inner, 4) : null, done: it.done};
+      p.h = p.t.lines.length * p.t.lh + (p.d ? p.d.lines.length * p.d.lh : 0) + 18; return p; });
+    var kick = d.kicker ? fit(c, d.kicker, 1, 500, 34, 26, wide, 2) : null, title = fit(c, d.title || 'Milestone watch', 0, 700, 60, 40, wide, 1);
+    return {parts: parts, kick: kick, title: title, head: (kick ? kick.lines.length * kick.lh + 4 : 0) + title.lh + 34, sum: sum};
+  }
+  function listPages(d){
+    var L = listParts(document.createElement('canvas').getContext('2d'), d), room = LBOT - LTOP - L.head;
+    function split(cap){ var out = [], cur = [], h = 0;
+      L.parts.forEach(function(p, i){ if(cur.length && (h + p.h > cap || cur.length >= PER)){ out.push(cur); cur = []; h = 0; } cur.push(i); h += p.h; });
+      out.push(cur); return out; }
+    var pages = split(room), n = pages.length;
+    if(n === 1) return [d];
+    for(var cap = 100; cap < room; cap += 10){ var t = split(cap); if(t.length === n){ pages = t; break; } } // same page count, evenly filled
+    var tall = Math.max.apply(null, pages.map(function(pg){ return pg.reduce(function(a, i){ return a + L.parts[i].h; }, 0); }));
+    var top = Math.max(LTOP, LBOT - L.head - tall); // every page starts at the same height, so swiping doesn't jump
+    return pages.map(function(pg, k){ var o = {}; for(var key in d) o[key] = d[key];
+      o.items = pg.map(function(i){ return d.items[i]; }); o.start = pg[0]; o.page = k + 1; o.pages = n; o.top = top; return o; });
+  }
   function list(c, d){
-    var x = 64, wide = W - 128, items = d.items.slice(0, 5);
+    var x = 64;
     var R = RIV, glow = function(fn){ if(R){ c.save(); c.shadowColor = 'rgba(255,255,255,.95)'; c.shadowBlur = 10; fn(); c.restore(); } else shadowed(c, fn); };
     var g = c.createLinearGradient(0, 0, 0, H); // extra shade so the list reads over the jersey
     if(R){ g.addColorStop(.32, 'rgba(248,250,253,0)'); g.addColorStop(.46, 'rgba(248,250,253,.9)'); g.addColorStop(1, 'rgba(248,250,253,.97)'); }
     else { g.addColorStop(.32, 'rgba(4,14,48,0)'); g.addColorStop(.48, 'rgba(4,14,48,.78)'); g.addColorStop(1, 'rgba(4,14,48,.96)'); }
     c.fillStyle = g; c.fillRect(0, 0, W, H);
-    var parts = items.map(function(it){
-      return {t: fit(c, it.t, 0, 700, 36, 26, wide - 40, 1), d: it.d ? fit(c, it.d, 1, 500, 26, 20, wide - 40, 2) : null, done: it.done};
-    });
-    var kick = d.kicker ? fit(c, d.kicker, 1, 500, 34, 26, wide, 2) : null, title = fit(c, d.title || 'Milestone watch', 0, 700, 60, 40, wide, 1);
-    var h = (kick ? kick.lines.length * kick.lh + 4 : 0) + title.lh + 34 + parts.reduce(function(a, p){ return a + p.t.lh + (p.d ? p.d.lines.length * p.d.lh : 0) + 18; }, 0);
-    var y = Math.max(560, 1266 - h);
+    var L = listParts(c, d), parts = L.parts, kick = L.kick, title = L.title;
+    var y = d.top || Math.max(LTOP, LBOT - L.head - parts.reduce(L.sum, 0));
     c.textAlign = 'left';
     if(kick){ glow(function(){ c.font = F(1, 500, kick.size); c.fillStyle = R ? ROY : SOFT; kick.lines.forEach(function(l, i){ c.fillText(l, x, y + i * kick.lh); }); }); y += kick.lines.length * kick.lh + 4; }
     glow(function(){ c.font = F(0, 700, title.size); c.fillStyle = R ? NAVY : '#fff'; c.fillText(title.lines[0], x, y); });
     y += title.lh + 8;
     c.strokeStyle = R ? ROY : GOLD; c.lineWidth = 2; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 300, y); c.stroke();
+    if(d.pages > 1){ c.textAlign = 'right'; c.textBaseline = 'middle'; c.font = F(0, 700, 26); c.fillStyle = R ? ROY : GOLD; c.fillText('Page ' + d.page + ' of ' + d.pages, W - x, y); c.textAlign = 'left'; c.textBaseline = 'top'; }
     y += 26;
     parts.forEach(function(p, i){
       glow(function(){
-        c.font = F(0, 700, 30); c.fillStyle = R ? ROY : GOLD; c.fillText(p.done ? '\u2713' : String(i + 1), x, y + (p.t.size - 30) / 2);
-        c.font = F(0, 700, p.t.size); c.fillStyle = R ? (p.done ? ROY : NAVY) : (p.done ? GOLD : '#fff'); c.fillText(p.t.lines[0], x + 40, y);
+        c.font = F(0, 700, !p.done && (d.start || 0) + i >= 9 ? 26 : 30); c.fillStyle = R ? ROY : GOLD; c.fillText(p.done ? '\u2713' : String((d.start || 0) + i + 1), x, y + (p.t.size - 30) / 2);
+        c.font = F(0, 700, p.t.size); c.fillStyle = R ? (p.done ? ROY : NAVY) : (p.done ? GOLD : '#fff'); p.t.lines.forEach(function(l, k){ c.fillText(l, x + 40, y + k * p.t.lh); });
       });
-      y += p.t.lh;
+      y += p.t.lines.length * p.t.lh;
       if(p.d){ c.font = F(1, 500, p.d.size); c.fillStyle = R ? SLATE : SOFT; p.d.lines.forEach(function(l){ c.fillText(l, x + 40, y); y += p.d.lh; }); }
       y += 18;
     });
@@ -256,7 +276,8 @@
   // ---------- Full-screen viewer ----------
   var box = null, cur = null;
   function close(){ if(box){ box.hidden = true; document.documentElement.classList.remove('shr-open'); job++;
-    var v = box.querySelector('video'); v.pause(); v.removeAttribute('src'); if(cur && cur.url) URL.revokeObjectURL(cur.url); if(cur && cur.vurl) URL.revokeObjectURL(cur.vurl); cur = null; } }
+    var v = box.querySelector('video'); v.pause(); v.removeAttribute('src'); free(cur); cur = null; } }
+  function free(x){ if(!x) return; if(x.pages) x.pages.forEach(function(p){ URL.revokeObjectURL(p.url); }); else if(x.url) URL.revokeObjectURL(x.url); if(x.vurl) URL.revokeObjectURL(x.vurl); }
   // ---------- Video (win-chance card): the line draws in from kickoff, recorded from the canvas in the browser ----------
   var job = 0;
   function vidType(){
@@ -331,7 +352,8 @@
     box = document.createElement('div'); box.className = 'shr-box'; box.hidden = true;
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Share this record');
     box.innerHTML = '<div class="shr-in"><div class="shr-mode" role="group" aria-label="Share as" hidden><button type="button" data-m="img" aria-pressed="true">Image</button>'
-      + '<button type="button" data-m="vid" aria-pressed="false">Video</button></div><img alt=""><video muted playsinline loop hidden></video><p class="shr-msg" aria-live="polite"></p>'
+      + '<button type="button" data-m="vid" aria-pressed="false">Video</button></div><div class="shr-pg" role="group" aria-label="Pages" hidden><button type="button" class="shr-prev" aria-label="Previous page">\u2039</button><span aria-live="polite"></span><button type="button" class="shr-next" aria-label="Next page">\u203a</button></div>'
+      + '<img alt=""><video muted playsinline loop hidden></video><p class="shr-msg" aria-live="polite"></p>'
       + '<div class="shr-edit" hidden><div class="shr-pics" role="group" aria-label="Pick a picture"></div><div class="shr-text"><div class="shr-lab"><label for="shrText">Add your own message</label><button type="button" class="shr-undo">Reset</button></div><input id="shrText" type="text" maxlength="100" autocomplete="off" enterkeyhint="done" placeholder="Type your message">'
       + '</div></div><div class="shr-btns">'
       + '<button type="button" class="shr-go">Share</button><a class="shr-dl" download>Save image</a><button type="button" class="shr-x">Close</button></div>'
@@ -340,12 +362,23 @@
     box.addEventListener('click', function(e){ if(e.target === box && !(cur && cur.d.edit)) close(); }); // a message card stays open, so tapping away from the keyboard doesn't lose the text
     box.querySelector('.shr-x').onclick = close;
     [].forEach.call(box.querySelectorAll('.shr-mode button'), function(b){ b.onclick = function(){ if(cur && cur.d) mode(b.getAttribute('data-m')); }; });
-    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !box.hidden) close(); });
+    document.addEventListener('keydown', function(e){ if(box.hidden) return; if(e.key === 'Escape') close();
+      else if(cur && cur.pages && e.key === 'ArrowLeft') page(cur.pi - 1); else if(cur && cur.pages && e.key === 'ArrowRight') page(cur.pi + 1); });
+    box.querySelector('.shr-prev').onclick = function(){ if(cur) page(cur.pi - 1); };
+    box.querySelector('.shr-next').onclick = function(){ if(cur) page(cur.pi + 1); };
+    var im = box.querySelector('.shr-in>img'), sx = null, sy = 0; // swipe the image to change pages
+    im.addEventListener('touchstart', function(e){ sx = e.touches.length === 1 ? e.touches[0].clientX : null; sy = e.touches[0].clientY; }, {passive:true});
+    im.addEventListener('touchend', function(e){ if(sx === null || !cur || !cur.pages) return; var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+      if(Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) page(cur.pi + (dx < 0 ? 1 : -1)); }, {passive:true});
     box.querySelector('.shr-go').onclick = function(){
       if(!cur) return;
       var text = (cur.d.share || cur.d.title + (cur.d.big ? ': ' + cur.d.big : '')) + '. More Josh Allen records at ' + cur.link;
       var file = new File([cur.blob], cur.name, {type: cur.blob.type || 'image/png'});
       var data = {files:[file], title:'Josh Allen: ' + cur.d.title, text:text};
+      if(cur.pages){ // every page in one share; phones that take only one file get the page on screen
+        var all = {files: cur.pages.map(function(p){ return new File([p.blob], p.name, {type:'image/png'}); }), title: data.title, text: text};
+        if(navigator.canShare && navigator.canShare(all)) data = all;
+      }
       if(navigator.canShare && navigator.canShare(data)) navigator.share(data).catch(function(){});
       else if(navigator.share) navigator.share({title:data.title, text:text, url:cur.link}).catch(function(){});
       else if(navigator.clipboard){ navigator.clipboard.writeText(text).then(function(){ msg('Link copied. Save the image, then paste the link with your post.'); }); }
@@ -384,16 +417,31 @@
     inp.onkeydown = function(e){ if(e.key === 'Enter') inp.blur(); };
     un.onclick = function(){ inp.value = orig; inp.oninput(); };
   }
+  // Show page i of a card with several pages
+  function page(i){
+    if(!cur || !cur.pages || i < 0 || i >= cur.pages.length) return;
+    var p = cur.pages[i], im = box.querySelector('.shr-in>img'), a = box.querySelector('.shr-dl'), nav = box.querySelector('.shr-pg'), n = cur.pages.length;
+    cur.pi = i; cur.blob = cur.img = p.blob; cur.url = p.url; cur.name = p.name;
+    im.src = p.url; im.alt = 'Share card: ' + cur.d.title + ', page ' + (i + 1) + ' of ' + n + '. ' + p.items.map(function(x){ return x.t; }).join('; ');
+    a.href = p.url; a.download = p.name;
+    nav.querySelector('span').textContent = 'Page ' + (i + 1) + ' of ' + n;
+    nav.querySelector('.shr-prev').disabled = i === 0; nav.querySelector('.shr-next').disabled = i === n - 1;
+  }
+  function blobOf(d, img){ return new Promise(function(ok, no){ draw(d, img).toBlob(function(b){ b ? ok(b) : no('no image'); }, 'image/png'); }); }
   function msg(t){ box.querySelector('.shr-msg').textContent = t || ''; }
+  var opens = 0;
   function open(d){
-    viewer(); msg('Making your card…'); box.hidden = false; document.documentElement.classList.add('shr-open');
+    var my = ++opens, pgs = null;
+    viewer(); free(cur); cur = null; box.querySelector('.shr-pg').hidden = true; box.classList.remove('shr-multi'); box.querySelector('.shr-go').textContent = 'Share';
+    msg('Making your card…'); box.hidden = false; document.documentElement.classList.add('shr-open');
     var im = box.querySelector('img'); im.removeAttribute('src'); clearTimeout(edT); edN++; busy(false); box.querySelector('.shr-edit').hidden = true; box.classList.remove('shr-ed');
     box.querySelector('.shr-go').hidden = !navigator.share && !navigator.clipboard;
     assets().then(function(img){ return cardBg(d, img); }).then(function(img){
-      draw(d, img).toBlob(function(blob){
-        if(!blob){ msg('Sorry, the card could not be made on this device.'); return; }
+      pgs = d.items && d.items.length ? listPages(d) : [d];
+      return pgs.reduce(function(P, o){ return P.then(function(out){ return blobOf(o, img).then(function(b){ out.push(b); return out; }); }); }, Promise.resolve([])).then(function(blobs){
+        if(my !== opens || box.hidden) return; // closed, or another card was opened meanwhile
+        var blob = blobs[0];
         var name = 'josh-allen-' + String(d.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) + '.png';
-        if(cur && cur.url) URL.revokeObjectURL(cur.url);
         cur = {d:d, blob:blob, img:blob, name:name, url:URL.createObjectURL(blob), link:SITE + '/' + (d.url || '')};
         var md = box.querySelector('.shr-mode'); md.hidden = !(d.wp && (vidType() || window.VideoEncoder)); vbtn('Video');
         if(d.wp && window.VideoEncoder && window.JPAMp4) setTimeout(startVideo, 300);
@@ -401,8 +449,17 @@
         var vv = box.querySelector('video'); vv.hidden = true; vv.pause(); im.hidden = false; box.querySelector('.shr-dl').textContent = 'Save image';
         im.src = cur.url; im.alt = 'Share card: ' + d.title;
         var a = box.querySelector('.shr-dl'); a.href = cur.url; a.download = name; editor(d, img);
+        if(blobs.length > 1){
+          URL.revokeObjectURL(cur.url);
+          cur.pages = blobs.map(function(b, i){ return {blob: b, url: URL.createObjectURL(b), items: pgs[i].items, name: name.replace(/\.png$/, '-' + (i + 1) + '-of-' + blobs.length + '.png')}; });
+          box.querySelector('.shr-pg').hidden = false; box.classList.add('shr-multi'); a.textContent = 'Save this page';
+          var one = new File([blob], 'a.png', {type:'image/png'}), many = false;
+          try { many = !!(navigator.canShare && navigator.canShare({files: blobs.map(function(){ return one; })})); } catch(e){}
+          if(many) box.querySelector('.shr-go').textContent = 'Share all ' + blobs.length;
+          page(0);
+        }
         msg(''); box.querySelector('.shr-x').focus();
-      }, 'image/png');
+      });
     }).catch(function(){ msg('Sorry, the card could not be made. Check your connection and try again.'); });
   }
   // One listener for every Share button on the page (records, tiles, NFL firsts, records watch)
