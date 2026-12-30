@@ -4,11 +4,37 @@
   {
    "title": "Bills record: career wins as a starter",
    "k": "win",
-   "target": 101,
-   "goal": "ties Hall of Famer Jim Kelly (101) for the most regular-season wins in Bills history",
-   "done": "Win! That's his 101st regular-season win, tying Hall of Famer Jim Kelly for the most in Bills history.",
-   "detail": "He has {have} regular-season wins as the Bills' starter. A win ties Hall of Famer Jim Kelly for the franchise record.",
-   "ctx": "Kelly won 101 from 1986 to 1996."
+   "target": 102,
+   "goal": "is his 102nd regular-season win, passing Hall of Famer Jim Kelly (101) for the most in Bills history",
+   "done": "Win! That's his 102nd regular-season win, passing Hall of Famer Jim Kelly (101) for the most in Bills history.",
+   "detail": "He's tied with Hall of Famer Jim Kelly at {have} regular-season wins. A win gives him the Bills record outright.",
+   "ctx": "Counting playoffs, a win makes 110 and ties Kelly's total."
+  },
+  {
+   "title": "Bills franchise back to .500 all time",
+   "k": "win",
+   "target": 102,
+   "goal": "gets the Bills back to .500 all time (512-512-8, regular season) for the first time since Oct. 19, 1969",
+   "done": "Win! The Bills are back to .500 all time (512-512-8, regular season) for the first time since Oct. 19, 1969.",
+   "detail": "The Bills are 511-512-8 all time in the regular season. A win gets them back to .500 for the first time since Oct. 19, 1969.",
+   "ctx": "They were 59 games under .500 when Allen made his first start in 2018."
+  },
+  {
+   "title": "All-time series vs. the Dolphins: even",
+   "k": "win",
+   "target": 102,
+   "goal": "evens the all-time series with the Dolphins at 63-63-1 (playoffs included) for the first time since December 1970",
+   "done": "Win! The all-time series with the Dolphins is even at 63-63-1 (playoffs included) for the first time since December 1970.",
+   "detail": "The Dolphins lead the all-time series 63-62-1, playoffs included. A win evens it for the first time since December 1970.",
+   "ctx": "The Bills trailed it 47-60-1 before Allen was drafted. He's 15-3 against Miami, playoffs included."
+  },
+  {
+   "title": "Bills record: 14 wins in a season",
+   "k": "win",
+   "target": 102,
+   "goal": "is the Bills' 14th this season, the most in franchise history",
+   "done": "Win! That's 14 this season, the most regular-season wins in Bills history.",
+   "detail": "The Bills have won 13 regular-season games six times, this season included, but never 14. A win sets the franchise record."
   },
   {
    "title": "NFL record: most seasons with 40+ total TDs",
@@ -16,40 +42,63 @@
    "target": 341,
    "goal": "for 40 this season, tying Aaron Rodgers (6) for the most 40-TD seasons in NFL history",
    "done": "40 total TDs this season! That's his 6th 40-TD season, tying Aaron Rodgers for the most in NFL history.",
-   "detail": "Needs {need} total TDs (passing, rushing or receiving) to reach 40 this season. A 6th 40-TD season ties Aaron Rodgers for the most in NFL history; Allen's first five came in a row (2020-24)."
+   "detail": "Needs {need} more TD (passing, rushing or receiving) to reach 40 this season. A 6th 40-TD season ties Aaron Rodgers for the most in NFL history; Allen's first five came in a row (2020-24)."
   },
   {
-   "title": "Bills record: career pass completions",
-   "k": "cmp",
-   "target": 2875,
-   "goal": "to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history",
-   "done": "He passed Hall of Famer Jim Kelly (2,874) for the most completions in Bills history.",
-   "detail": "Needs {need} completions to pass Hall of Famer Jim Kelly (2,874) for the most in Bills history. He has {have}."
-  },
-  {
-   "title": "NFL record: youngest QB to 100 regular-season wins",
-   "k": "win",
-   "target": 100,
-   "goal": "is his 100th regular-season win, making him the youngest QB ever to get there (Patrick Mahomes was 31 years, 31 days old)",
-   "done": "Win! That's his 100th regular-season win, and at 30 he's the youngest QB in NFL history to get there. Patrick Mahomes held the mark at 31 years, 31 days old, set this October.",
-   "detail": "He has {have} regular-season wins. A win makes 100, and at 30 he'd be the youngest QB in NFL history to get there. Patrick Mahomes is the youngest now: 31 years, 31 days old when he won his 100th this October.",
-   "ctx": "It would also leave him 1 behind Jim Kelly's Bills record of 101."
-  },
-  {
-   "title": "NFL record: most total TDs in a player's first 10 seasons",
-   "k": "totalTD",
-   "target": 323,
-   "goal": "to pass Peyton Manning (322) for the most total TDs in a player's first 10 seasons",
-   "done": "He passed Peyton Manning (322) for the most total TDs in a player's first 10 seasons, and he did it in his 9th.",
-   "detail": "Needs {need} total TD (passing, rushing or receiving). He has {have} in his 9th season; Peyton Manning had 322 through his first 10, the most by anyone."
-  },
-  {
-   "title": "NFL first: 12+ rushing TDs in 4 straight seasons by a QB",
+   "title": "NFL career rushing touchdowns: No. 12 alone",
    "k": "rushTD",
-   "target": 91,
-   "goal": "for his 12th rushing TD this season, making him the first QB with 12+ in 4 straight seasons",
-   "done": "12th rushing TD of the season! He's the first QB ever with 12+ rushing TDs in 4 straight seasons (15, 12, 14 and 12), passing Jalen Hurts' 3 straight (2022-24).",
-   "detail": "Needs {need} rushing TD for his 12th this season. He'd be the first QB with 12+ in 4 straight seasons (15 in 2023, 12 in 2024, 14 in 2025), passing Jalen Hurts, who had 3 straight (13, 15 and 14 in 2022-24)."
+   "target": 92,
+   "goal": "to pass Hall of Famers Franco Harris and Jerome Bettis (91) for No. 12 alone, any position",
+   "done": "92 career rushing TDs! He passed Hall of Famers Franco Harris and Jerome Bettis (91) and is alone at No. 12 all time, any position.",
+   "detail": "Needs {need} rushing TD to pass Hall of Famers Franco Harris and Jerome Bettis (91) for No. 12 alone at any position. Next up: Barry Sanders (99)."
+  },
+  {
+   "title": "250 career passing touchdowns",
+   "k": "passTD",
+   "target": 250,
+   "goal": "for 250 in the regular season, the first Bills QB to get there",
+   "done": "250 career passing TDs (regular season)! He's the first Bills QB to get there.",
+   "detail": "Needs {need} passing TDs to become the first Bills QB with 250 in the regular season. He has {have}."
+  },
+  {
+   "title": "NFL first: 30 passing TDs and 12 rushing TDs in a season",
+   "k": "passTD",
+   "target": 250,
+   "goal": "for 30 this season, making him the first player with 30 passing and 12 rushing TDs in a season",
+   "done": "30 passing TDs this season! He's the first player ever with 30 passing and 12 rushing TDs in a season.",
+   "detail": "Needs {need} passing TDs to reach 30 this season. With 12 rushing TDs already, he'd be the first ever with 30 and 12. Cam Newton (35 and 10 in 2015) is the only other player with 30 and 10."
+  },
+  {
+   "title": "Bills record: straight starts with 3+ passing TDs",
+   "k": "passTD",
+   "target": 250,
+   "goal": "to extend his Bills record to 4 straight starts with 3+ passing TDs",
+   "done": "3+ passing TDs in 4 straight starts, extending his own Bills record.",
+   "detail": "Needs {need} passing TDs to make it 4 straight starts with 3 or more. He's the only Bills QB to do it in even 3 straight."
+  },
+  {
+   "title": "QB rushing yards, playoffs included: No. 3 all time",
+   "k": "rushYds",
+   "target": 5335,
+   "goal": "to pass Russell Wilson (6,101) for the 3rd-most rushing yards by a QB, playoffs included",
+   "done": "He passed Russell Wilson (6,101) for the 3rd-most rushing yards by a QB, playoffs included.",
+   "detail": "Needs {need} rushing yards to pass Russell Wilson (6,101) for 3rd among QBs, playoffs included. He has 6,012, one of four QBs ever over 6,000."
+  },
+  {
+   "title": "NFL record: seasons with 4,000 passing and 500 rushing yards",
+   "k": "passYds",
+   "target": 34102,
+   "goal": "for 4,000 this season, extending his record to 4 seasons with 4,000 passing and 500 rushing yards",
+   "done": "4,000 passing yards this season! He extends his record to 4 seasons with 4,000 passing and 500 rushing yards.",
+   "detail": "Needs {need} passing yards to reach 4,000 this season. He already has the most seasons with 4,000 passing and 500 rushing yards (3); Russell Wilson is next with 2."
+  },
+  {
+   "title": "NFL record: rushing TDs by a QB in a season",
+   "k": "rushTD",
+   "target": 94,
+   "goal": "for 15 this season, tying the QB record he shares with Jalen Hurts",
+   "done": "15 rushing TDs this season! He ties the QB record he already shares with Jalen Hurts (both in 2023).",
+   "detail": "Needs {need} rushing TDs to reach 15 this season and tie the QB record he shares with Jalen Hurts (both in 2023). A 4th breaks it."
   }
  ]
 }
