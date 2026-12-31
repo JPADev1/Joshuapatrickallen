@@ -2012,12 +2012,12 @@
  },
  "lines": {
   "gameId": "2026_17_BUF_MIA",
-  "book": "DraftKings",
+  "book": "Draft Kings",
   "cur": {
-   "spread": -15.5,
+   "spread": -16.5,
    "total": 43.5,
-   "ml": -1500.0,
-   "oppMl": 870.0
+   "ml": -1700.0,
+   "oppMl": 940.0
   },
   "open": {
    "spread": -7.5,
@@ -2134,6 +2134,12 @@
     "spread": -15.5,
     "total": 43.5,
     "ml": -1500.0
+   },
+   {
+    "t": "2026-12-31T20:57Z",
+    "spread": -16.5,
+    "total": 43.5,
+    "ml": -1700.0
    }
   ]
  },
@@ -2150,22 +2156,22 @@
     "loss": 100.0
    },
    "seed1": {
-    "now": 99.2,
+    "now": 99.3,
     "win": 100.0,
-    "loss": 91.4
+    "loss": 91.7
    },
    "conf": {
-    "now": 40.0,
-    "win": 40.0,
-    "loss": 39.5
+    "now": 39.6,
+    "win": 39.7,
+    "loss": 38.2
    },
    "sb": {
-    "now": 21.7,
-    "win": 21.7,
-    "loss": 22.3
+    "now": 21.9,
+    "win": 21.9,
+    "loss": 21.7
    }
   },
-  "winProb": 90.1,
+  "winProb": 90.8,
   "sims": 10000,
   "asOf": "through the games of Dec. 28, 2026"
  },
@@ -2179,6 +2185,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 91% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 92% with a loss."
  }
 }
