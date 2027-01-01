@@ -263,7 +263,7 @@
     var sub = document.getElementById('sub'), lab = document.getElementById('sliderLabel'), h1 = document.querySelector('h1');
     var u = location.pathname.split('/').pop() + location.hash;
     return {chip: h1 ? h1.textContent.trim() : 'Stat Mountain', kicker: sub ? sub.textContent.trim() : '', title: title, mtn: {rows: rows},
-      line: line, foot: (lab ? lab.textContent.trim() + '  ·  ' : '') + 'Regular season', url: u, share: 'Josh Allen, ' + title};
+      line: line, foot: (lab ? lab.textContent.trim() + '  ·  ' : '') + ((document.getElementById('mtnCard') || {dataset:{}}).dataset.season || 'Regular season'), url: u, share: 'Josh Allen, ' + title};
   }
   function addMtnButton(){
     var box = document.getElementById('mtn'); if(!box || document.getElementById('mtnShare')) return;

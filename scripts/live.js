@@ -36,7 +36,7 @@
     var y = ymd.slice(0,4)+'-'+ymd.slice(4,6)+'-'+ymd.slice(6,8);
     var opp = j.home === 'BUF' ? j.away : j.home;
     var fin = /final|completed/i.test(st);
-    return { date: y, week: weekOf(ymd), opp: opp, final: fin, status: st, clock: j.clock || '',
+    return { date: y, week: weekOf(ymd), post: weekOf(ymd) > 18, opp: opp, // after Week 18: a playoff game final: fin, status: st, clock: j.clock || '',
       period: String(j.period || j.currentPeriod || j.quarter || ''), wp: j.wp && j.wp.pts ? j.wp : null,
       home: j.home === 'BUF', bills: j.home === 'BUF' ? j.homePts : j.awayPts, them: j.home === 'BUF' ? j.awayPts : j.homePts, s: line(j.allen) };
   }
@@ -56,7 +56,7 @@
 
   // Is this game already in the official (nflverse) files? Then the live numbers must not be added again.
   var official = {};
-  function noteOfficial(d){ (d && d.games || []).forEach(function(g){ official[g.date] = true; }); }
+  function noteOfficial(d){ (d && d.games || []).forEach(function(g){ official[g.date] = true; }); (d && d.postDates || []).forEach(function(x){ official[x] = true; }); }
   function use(){ return state && !official[state.date] ? state : null; }
   function find(list){ for(var i=0;i<(list||[]).length;i++){ if(list[i].id === ALLEN) return list[i]; } return null; }
   function dropBye(d, wk){ if(d && d.billsBye) d.billsBye = d.billsBye.filter(function(w){ return w !== wk; }); }
@@ -71,6 +71,18 @@
     var L = use(); if(!L) return d;
     d = JSON.parse(JSON.stringify(d));
     var s = L.s, me;
+    if(L.post){ // a playoff game never touches the regular-season numbers
+      if(name === 'allen-2026.json'){
+        var p = d.post; if(p){ p.games += 1; p.yds += s.yds; p.td += s.td; p.rushTD += s.rushTD; p.rushAtt = (p.rushAtt || 0) + s.rushAtt; p.rushYds = (p.rushYds || 0) + s.rushYds; }
+        var q = d.postNow = d.postNow || {g:0, gs:0, cmp:0, att:0, yds:0, td:0, int:0, sk:0, rushAtt:0, rushYds:0, rushTD:0, recTD:0, fum:0, fumLost:0};
+        q.g += 1; q.gs += 1; ['cmp','att','yds','td','int','sk','rushAtt','rushYds','rushTD','recTD','fum','fumLost'].forEach(function(k){ q[k] += s[k]; });
+        q.rate = rating(q.cmp, q.att, q.yds, q.td, q.int); d.live = L;
+      } else if(name === 'mtn-post-2026.json'){
+        me = find(d.players); if(!me) (d.players = d.players || []).push(me = {id:ALLEN, name:'Josh Allen', pos:'QB', first:2018, t:[0,0,0,0,0,0]});
+        me.t = [me.t[0] + s.td, me.t[1] + s.rushTD, me.t[2] + s.recTD, me.t[3] + s.yds, me.t[4] + s.rushYds, me.t[5] + 1];
+      }
+      return d;
+    }
     if(name === 'allen-2026.json' && d.now){
       var w = d.now;
       w.g += 1; w.gs += 1; w.cmp += s.cmp; w.att += s.att; w.yds += s.yds; w.td += s.td; w.int += s.int;

@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Josh Allen Stats &amp; Records Tracker">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/site.css?v=57">
+<link rel="stylesheet" href="css/site.css?v=58">
 </head>
 <body>
 <header class="hero slim"><div class="wrap">
@@ -34,6 +34,7 @@
   <div class="card mtn-card" id="mtnCard">
     <div class="mtn-ctl">
       <div class="tabs mtn-mode" id="modeBtns" role="group" aria-label="Time span"></div>
+      <div class="tabs" id="seasBtns" role="group" aria-label="Regular season or postseason"></div>
       <div class="tabs" id="posBtns" role="group" aria-label="Compare against"></div>
       <div class="tabs" id="kindBtns" role="group" aria-label="Touchdown type"></div>
       <div class="tabs" id="statBtns" role="group" aria-label="Pill details"></div>
@@ -67,9 +68,9 @@
 <footer>Unofficial fan site; not affiliated with the Buffalo Bills, the NFL or Josh Allen.</footer>
 <script>window.JPALIVE_RELOAD=true;</script>
 <script src="scripts/hof.js?v=2"></script>
-<script src="scripts/share.js?v=19"></script>
+<script src="scripts/share.js?v=20"></script>
 <script src="scripts/c9card.js?v=1"></script>
-<script src="scripts/live.js?v=20"></script>
+<script src="scripts/live.js?v=21"></script>
 <script>
 (function(){
 var ALLEN='00-0034857', K=20, KMAX=20;
@@ -80,7 +81,7 @@ var POS_WORD={ALL:'all players',QB:'quarterbacks',RB:'running backs'};
 // Quarterbacks + Receiving counts only catches by a QB who started the play lined up behind center.
 // These QBs scored their receiving TDs while playing receiver, so they are left out of that one view.
 var REC_AS_WR={'00-0015700':'Kordell Stewart’s 5 receiving touchdowns (1995–96 and 1999) came while he was playing wide receiver, so they are not counted here.'};
-function qbRec(){return S.pos==='QB'&&S.kind==='rec';}
+function qbRec(){return !S.post&&S.pos==='QB'&&S.kind==='rec';}
 var S={mode:'all',pos:'ALL',kind:'tot',n:0,w:0,st:true}; // st: games played and TDs per game on the pills
 try{ if(localStorage.getItem('mtnStats')==='off')S.st=false; }catch(e){} // mode: 'all' (career / through N seasons) or 'season' (this season, through week w); n = 0 means career
 var P=[], ME=null, MAXN=23, AN=9, CUR=2026, playing=null, SP=[], WK=0, WINFO={}; // SP: this season, week by week; WK: latest week played // MAXN: Tom Brady's 23 seasons; AN: Allen's seasons so far
@@ -100,6 +101,7 @@ var PARTS={tot:[1,2,3],pass:[1],rush:[2],rec:[3]}, KEYS={1:'pass',2:'rush',3:'re
 // career total (p.car), so only in the career view or a view that covers his whole career; otherwise null.
 function total(p,kind,n){
   var cap=n?p.first+n-1:9999, whole=!n||cap>=(p.last||9999), t=0, parts=PARTS[kind];
+  if(kind==='tot'&&p.miss&&whole&&p.car&&p.car.tot!=null)return p.car.tot;
   for(var j=0;j<parts.length;j++){var c=parts[j], k=KEYS[c];
     if(p.miss&&p.miss.indexOf(k)>=0){ if(!whole||!p.car||p.car[k]==null)return null; t+=p.car[k]; continue; }
     for(var i=0;i<p.seasons.length;i++){var s=p.seasons[i]; if(s[0]>cap)break; t+=s[c];}
@@ -141,6 +143,44 @@ function ranking(){
   });
   return ranked(rows);
 }
+
+// ---------- postseason ----------
+// data/mtn-post.json: [season, pass TD, rush TD, rec TD, pass yds, rush yds, games], every playoff game through last season;
+// mtn-post-2026.json adds this season's. Loaded the first time someone picks Postseason.
+var REG=null, POSTP=null, POSTQ=null;
+function loadPost(){
+  return POSTQ||(POSTQ=Promise.all([fetch('data/mtn-post.json').then(function(r){if(!r.ok)throw 0;return r.json();}),
+    load('mtn-post-2026.json').catch(function(){return null;})]).then(function(a){
+    var by={}, active={}; a[0].players.forEach(function(p){by[p.id]=p;}); (REG||P).forEach(function(p){if(p.last===CUR)active[p.id]=1;});
+    if(a[1]&&a[1].season===CUR)(a[1].players||[]).forEach(function(q){var p=by[q.id];
+      if(!p){p=by[q.id]={id:q.id,name:q.name,pos:q.pos,first:q.first,last:CUR,s:[]}; a[0].players.push(p);}
+      p.last=CUR; p.s=p.s.filter(function(s){return s[0]!==CUR;}).concat([[CUR].concat(q.t)]);});
+    a[0].players.forEach(function(p){if(active[p.id])p.last=CUR;});
+    return a[0].players.map(CONV);
+  }).catch(function(e){POSTQ=null;throw e;}));
+}
+// Older leaders known only by their career playoff total can't be placed in a "through N seasons" view:
+// name the ones who could rank ahead of Allen there, so his rank is never overstated.
+function unplaced(me){
+  if(!S.post||!me)return '';
+  var low=me.rank>20?' Ranks below the top 20 are approximate: before 1999 only leaders and notable players are included.':'';
+  if(!S.n)return low;
+  var out=P.filter(function(p){return p.id!==ALLEN&&posFit(p)&&total(p,S.kind,S.n)===null&&carMax(p)>me.v;}).sort(function(a,b){return carMax(b)-carMax(a);});
+  if(!out.length)return low;
+  return low+' Not placed here (only a career playoff total is available): '+out.slice(0,8).map(function(p){return esc(p.name)+' ('+carMax(p).toLocaleString('en-US')+')';}).join(', ')+(out.length>8?' and '+(out.length-8)+' more':'')+'.';
+}
+function setPost(on){
+  if(!!S.post===on)return; stop(); S.post=on; if(on)S.mode='all';
+  if(!on){P=REG; ME=REGME; render(); return;}
+  el('headline').textContent='Loading\u2026';
+  loadPost().then(function(list){ if(!S.post)return; if(!REG){REG=P;REGME=ME;} P=list; ME=P.filter(function(p){return p.id===ALLEN;})[0]; render(); })
+    .catch(function(){ S.post=false; buttons(); el('headline').textContent='The postseason data could not be loaded. Please try again.'; });
+}
+var REGME=null;
+function CONV(p){var m=(p.miss||[]).filter(function(k){return k==='pass'||k==='rush'||k==='rec';});
+  return {id:p.id,name:p.name,pos:p.pos,first:p.first,last:p.last,seasons:p.s.map(function(s){return [s[0],s[1],s[2],s[3],s[6]];}),miss:m.length?m:null,car:p.car||{}};}
+function posFit(p){return S.pos==='ALL'||p.pos===S.pos;}
+function carMax(p){var c=p.car||{}; return S.kind==='tot'?Math.max(c.tot||0,(c.pass||0)+(c.rush||0)+(c.rec||0)):c[S.kind]||0;}
 
 // ---------- the mountain ----------
 var G={};
@@ -265,8 +305,8 @@ function headline(rows){
     el('sub').textContent='Josh Allen vs '+(S.pos==='ALL'?'everyone':POS_WORD[S.pos])+': '+KIND_WORD[S.kind]+', '+CUR+' season through Week '+S.w+'.';
     return;
   }
-  var when=!S.n?'in his career':S.n<=AN?'through his first '+(S.n===1?'season':S.n+' seasons'):'in his '+AN+' seasons so far, against everyone else’s first '+S.n;
-  var among=S.pos==='ALL'?'all-time':'among '+POS_WORD[S.pos]+' all-time';
+  var when=!S.n?(S.post?'in his playoff career':'in his career'):S.n<=AN?'through his first '+(S.n===1?'season':S.n+' seasons'):'in his '+AN+' seasons so far, against everyone else’s first '+S.n;
+  var among=S.post?(S.pos==='ALL'?'in postseason history':'among '+POS_WORD[S.pos]+' in postseason history'):S.pos==='ALL'?'all-time':'among '+POS_WORD[S.pos]+' all-time';
   var txt='<b>'+(me.tie?'Tied for ':'')+ord(me.rank)+' '+among+'</b>: Allen’s '+me.v+' '+(me.v===1?KIND_WORD[S.kind].replace(/s$/,''):KIND_WORD[S.kind])+' '+when+'. ';
   if(qbRec())txt='<b>Josh Allen is '+(me.tie?'tied for ':'')+ord(me.rank)+' in receiving TDs by a quarterback lined up behind center at the start of the play</b>, with '+me.v+' '+when+'. ';
   var above=rows.filter(function(x){return x.v>me.v;});
@@ -275,8 +315,9 @@ function headline(rows){
   if(S.n)txt+=' <span class="mtn-sm">Compared with each player’s first '+(S.n===1?'season':S.n+' seasons')+'; numbers in parentheses are careers shorter than that.'+(S.st?' GP = games played in those seasons; the last number is touchdowns per game.':'')+'</span>';
   else txt+=' <span class="mtn-sm">Numbers in parentheses are seasons played.'+(S.st?' GP = games played; the last number is touchdowns per game.':'')+'</span>';
   if(qbRec())txt+=' <span class="mtn-sm">'+Object.keys(REC_AS_WR).map(function(k){return REC_AS_WR[k];}).join(' ')+'</span>';
+  if(S.post&&unplaced(me))txt+=' <span class="mtn-sm">'+unplaced(me)+'</span>';
   el('headline').innerHTML=txt;
-  el('sub').textContent=S.pos==='ALL'&&S.kind==='tot'&&!S.n?'Where Josh Allen stands among the NFL’s all-time touchdown leaders.':'Josh Allen vs '+(S.pos==='ALL'?'everyone':'all-time '+POS_WORD[S.pos])+': '+KIND_WORD[S.kind]+', '+(S.n?'first '+(S.n===1?'season':S.n+' seasons'):'career')+'.';
+  el('sub').textContent=!S.post&&S.pos==='ALL'&&S.kind==='tot'&&!S.n?'Where Josh Allen stands among the NFL’s all-time touchdown leaders.':'Josh Allen vs '+(S.pos==='ALL'?'everyone':'all-time '+POS_WORD[S.pos])+': '+KIND_WORD[S.kind]+', '+(S.n?'first '+(S.n===1?'season':S.n+' seasons'):'career')+(S.post?', postseason':'')+'.';
 }
 function list(rows){
   // The table lists everyone ahead of Allen (and anyone tied with him), at least the top 20; the mountain stays at 20.
@@ -290,7 +331,7 @@ function list(rows){
     }).join('')+'</tbody>';
     return;
   }
-  el('listHead').textContent=TOP+': '+KIND_WORD[S.kind]+', '+(S.n?'first '+(S.n===1?'season':S.n+' seasons'):'career')+(S.pos==='ALL'?'':' ('+POS_WORD[S.pos]+')');
+  el('listHead').textContent=TOP+': '+KIND_WORD[S.kind]+', '+(S.n?'first '+(S.n===1?'season':S.n+' seasons'):'career')+(S.post?', postseason':'')+(S.pos==='ALL'?'':' ('+POS_WORD[S.pos]+')');
   el('list').innerHTML='<thead><tr><th>Rank</th><th>Player</th><th>TDs</th><th>Pos</th><th>Seasons</th><th>GP</th><th>TD/G</th></tr></thead><tbody>'+show.map(function(x){
     var p=x.p, endY=S.n?Math.min(p.first+S.n-1,p.last||CUR):(p.last||CUR);
     return '<tr'+rowCls(p)+'><td>'+(x.tie?'T-':'')+x.rank+'</td><td>'+esc(p.name)+(x.paren!=null?' ('+x.paren+')':'')+hofJ(p)+'</td><td><b>'+x.v+'</b></td><td>'+esc(p.pos)+'</td><td>'+p.first+'–'+endY+'</td><td>'+(x.gp||'–')+'</td><td>'+rate(x.v,x.gp)+'</td></tr>';
@@ -298,9 +339,13 @@ function list(rows){
 }
 
 // ---------- controls ----------
+var REGSRC='', POSTSRC='Postseason only: every NFL and AFL playoff game, Super Bowls included. 1999 to the present: nflverse (free, open NFL data, CC BY 4.0). Before 1999: Wikipedia player pages (CC BY-SA 4.0) and Pro-Football-Reference, for leaders and notable players. Total touchdowns are passing + rushing + receiving. Every career total that appears on Pro-Football-Reference’s playoff leader lists was checked against them. A few older leaders are known only by their career playoff totals, so they appear only in views covering their whole career. “Through N seasons” counts each player’s first N seasons in the league, including years his team missed the playoffs. AAFC (1946–49) playoffs are not NFL playoffs and are left out.';
 function buttons(){
   el('modeBtns').innerHTML='<button type="button" data-mode="all" aria-pressed="'+(S.mode==='all')+'">All-time</button>'
-    +'<button type="button" data-mode="season" aria-pressed="'+(S.mode==='season')+'"'+(WK?'':' disabled')+'>This season</button>';
+    +'<button type="button" data-mode="season" aria-pressed="'+(S.mode==='season')+'"'+(WK&&!S.post?'':' disabled')+'>This season</button>';
+  el('seasBtns').innerHTML='<button type="button" data-seas="reg" aria-pressed="'+(!S.post)+'">Regular season</button><button type="button" data-seas="post" aria-pressed="'+!!S.post+'">Postseason</button>';
+  el('mtnCard').dataset.season=S.post?'Postseason':'Regular season';
+  if(!REGSRC)REGSRC=el('srcnote').innerHTML; el('srcnote').innerHTML=S.post?POSTSRC:REGSRC;
   var sl=el('slider'), seas=S.mode==='season';
   if(seas){
     sl.min=1; sl.max=Math.max(1,WK); sl.value=S.w; sl.disabled=WK<2;
@@ -327,7 +372,7 @@ function buttons(){
 function render(){
   buttons(); var rows=ranking(); placeAll(rows); headline(rows); list(rows); hash();
 }
-function hash(){var p=[]; if(S.mode==='season')p.push('m=season'+(S.w!==WK?'&w='+S.w:'')); if(S.pos!=='ALL')p.push('pos='+S.pos); if(S.kind!=='tot')p.push('td='+S.kind); if(S.n&&S.mode!=='season')p.push('n='+S.n); if(!S.st)p.push('stats=off');
+function hash(){var p=[]; if(S.post)p.push('g=post'); if(S.mode==='season')p.push('m=season'+(S.w!==WK?'&w='+S.w:'')); if(S.pos!=='ALL')p.push('pos='+S.pos); if(S.kind!=='tot')p.push('td='+S.kind); if(S.n&&S.mode!=='season')p.push('n='+S.n); if(!S.st)p.push('stats=off');
   var h=p.length?'#'+p.join('&'):''; if(location.hash!==h)history.replaceState(null,'',h||location.pathname);}
 function readHash(){location.hash.slice(1).split('&').forEach(function(kv){var a=kv.split('=');
   if(a[0]==='pos'&&/^(ALL|QB|RB)$/.test(a[1]))S.pos=a[1]; if(a[0]==='td'&&/^(tot|pass|rush|rec)$/.test(a[1]))S.kind=a[1];
@@ -349,7 +394,8 @@ function play(){
 }
 document.addEventListener('click',function(e){
   var b=e.target.closest('button'); if(!b||b.disabled)return;
-  if(b.dataset.mode){ if(S.mode!==b.dataset.mode){stop(); S.mode=b.dataset.mode; if(S.mode==='season'&&!S.w)S.w=WK; render(); stop();} }
+  if(b.dataset.seas)setPost(b.dataset.seas==='post');
+  else if(b.dataset.mode){ if(S.mode!==b.dataset.mode){stop(); S.mode=b.dataset.mode; if(S.mode==='season'&&!S.w)S.w=WK; render(); stop();} }
   else if(b.dataset.pos){S.pos=b.dataset.pos; if(S.pos==='RB'&&S.kind==='pass')S.kind='rush'; render();}
   else if(b.dataset.kind){S.kind=b.dataset.kind;render();}
   else if(b.dataset.st){S.st=b.dataset.st==='1'; try{localStorage.setItem('mtnStats',S.st?'on':'off');}catch(e){} render();}
@@ -403,7 +449,7 @@ Promise.all([fetch('data/td-mountain.json').then(function(r){if(!r.ok)throw 0;re
   AN=CUR-ME.first+1;
   var brady=P.filter(function(p){return p.name==='Tom Brady';})[0]; MAXN=brady?played(brady):23;
   if(wk&&wk.season===CUR&&wk.weeks>0){ SP=wk.players||[]; WK=wk.weeks; S.w=WK; WINFO={inProgress:wk.inProgress,bye:wk.billsBye||[]}; }
-  readHash(); geom(); drawMountain(); render(); stop();
+  readHash(); geom(); drawMountain(); if(/(^#|&)g=post\b/.test(location.hash))setPost(true); else render(); stop();
 }).catch(function(){el('headline').textContent='The touchdown data could not be loaded. Please refresh.';});
 })();
 </script>

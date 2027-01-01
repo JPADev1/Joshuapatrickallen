@@ -919,3 +919,5 @@ html.shr-open{overflow:hidden}
 .ptw.xmw .ptcap{display:none}
 /* the falling snow reaches past the billboard's edges; keep it from widening the page on phones */
 header.hero{overflow-x:clip}
+
+.mtn-ctl .tabs[hidden]{display:none}

@@ -41,6 +41,16 @@ Each has career vs through-N-seasons, a play button, full screen, and (yards, wi
   (Allen's one-snap starts in 2019, 2024 and 2025). Used for career wins everywhere.
 - Once a year after the Super Bowl: add the AFC East champion, then rerun build_stat_mountains.py (after build_mountain.py).
 
+## Postseason filter (both mountains) and playoff tables (stats page)
+Touchdown Mountain and Yardage Mountain have a Regular season / Postseason switch (`#g=post` in the link). Win Mountain has its own Playoffs button.
+- `data/mtn-post.json`: playoff TDs, yards and games by season. Built by `python scripts/build_post.py` from nflverse (1999 on),
+  `scripts/post_pre1999.json` (before 1999) and `scripts/post_official.json` (Pro-Football-Reference playoff leader lists, used to check
+  every total; the script prints any mismatch). Rerun it once a year after the Super Bowl, after refreshing post_official.json.
+- `mtn-post-2026.json` (stats-data branch): this season's playoffs, refreshed by update_data.py. Empty until they start.
+- Older leaders known only by a career playoff total are named under the headline when a "through N seasons" view can't place them.
+- Stats page: `POSTSEASONS` in index.html holds Allen's past playoff seasons (add one row a year); this season's comes from `postNow`.
+- `scripts/live.js`: a game after Week 18 counts only toward the postseason numbers, never the regular season.
+
 ## 90%+ props (Next game page)
 `update_data.py` adds `props` to matchup.json every hour: every Bills and opponent prop (common alternate lines) that hit in
 90%+ of the player's games this season, with game-log bars, a 1-5 star confidence rating and pros and cons. Games come

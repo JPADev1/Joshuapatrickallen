@@ -264,6 +264,17 @@ def build_allen(week_rows, sched):
          "rushAtt": POST_BASE["rushAtt"] + int(sum(num(r, "carries") for r in post)),
          "rushYds": POST_BASE["rushYds"] + int(sum(num(r, "rushing_yards") for r in post))}
 
+    # this season's playoff line and game dates (the dates tell live.js a playoff game is official, so it isn't counted twice)
+    pn = None
+    if post:
+        t = {k: int(sum(num(r, c) for r in post)) for k, c in (("cmp", "completions"), ("att", "attempts"), ("yds", "passing_yards"),
+             ("td", "passing_tds"), ("int", "passing_interceptions"), ("sk", "sacks_suffered"), ("rushAtt", "carries"),
+             ("rushYds", "rushing_yards"), ("rushTD", "rushing_tds"), ("recTD", "receiving_tds"))}
+        t["fum"] = int(sum(num(r, "fumbles_total") or num(r, "sack_fumbles") + num(r, "rushing_fumbles") + num(r, "receiving_fumbles") for r in post))
+        t["fumLost"] = int(sum(num(r, "fumbles_lost_total") or num(r, "sack_fumbles_lost") + num(r, "rushing_fumbles_lost") + num(r, "receiving_fumbles_lost") for r in post))
+        pn = {"g": len(post), "gs": len(post), **t, "rate": round(rating(t["cmp"], t["att"], t["yds"], t["td"], t["int"]), 1)}
+    pdates = [by_game[r["game_id"]]["gameday"] for r in post if r["game_id"] in by_game]
+
     old = load("allen-2026.json")
     if old and old.get("now"):
         o = old["now"]
@@ -272,7 +283,7 @@ def build_allen(week_rows, sched):
     last = games[-1]
     thru = f"Week {last['week']}" + (f" ({short_date(date.fromisoformat(last['date']))})" if last.get("date") else "")
     return {"updated": date.today().isoformat(), "source": "nflverse weekly player stats (play-by-play based)",
-            "thru": thru, "now": now, "post": p, "games": games}
+            "thru": thru, "now": now, "post": p, **({"postNow": pn} if pn else {}), "postDates": pdates, "games": games}
 
 
 # ---------- 2. Next game ----------
@@ -1552,6 +1563,37 @@ def build_stat_live(week26, sched):
                                      "inProgress": in_prog, "billsBye": bye, "players": weeks}, rows="players")
 
 
+def build_post_live(week26):
+    """This season's playoffs for the Postseason filter on the mountains (mtn-post-<season>.json): every player with a
+    playoff touchdown or yard. Empty until the playoffs start."""
+    try:
+        base = {p["id"]: p for p in json.load(open(os.path.join(REPO, "data", "mtn-post.json")))["players"]}
+    except FileNotFoundError:
+        return
+    tot, meta = defaultdict(lambda: [0] * 6), {}
+    for r in week26:
+        if r.get("season_type") != "POST":
+            continue
+        t = tot[r["player_id"]]
+        for i, k in enumerate(("passing_tds", "rushing_tds", "receiving_tds", "passing_yards", "rushing_yards")):
+            t[i] += int(num(r, k))
+        t[5] += 1
+        meta[r["player_id"]] = (r.get("player_display_name") or r["player_id"], {"FB": "RB", "HB": "RB"}.get(r.get("position", ""), r.get("position", "")))
+    name = f"mtn-post-{SEASON}.json"
+    first = dict((load(name) or {}).get("first", {}))
+    want = [pid for pid, t in tot.items() if pid in base or any(t[:5])]
+    new = [pid for pid in want if pid not in base and pid not in first]
+    if new:
+        for p in get("players/players.csv"):
+            if p["gsis_id"] in new:
+                first[p["gsis_id"]] = int(p.get("rookie_season") or SEASON)
+    # began before 1999 and not in the base file: his earlier playoffs are unknown, so he stays out
+    out = [{"id": pid, "name": base[pid]["name"] if pid in base else meta[pid][0], "pos": base[pid]["pos"] if pid in base else meta[pid][1],
+            "first": base[pid]["first"] if pid in base else first[pid], "t": tot[pid]}
+           for pid in sorted(want) if pid in base or first.get(pid, 0) >= 1999]
+    save(name, {"updated": date.today().isoformat(), "season": SEASON, "first": {k: v for k, v in first.items() if k in tot}, "players": out}, rows="players")
+
+
 def build_season_weeks(week26, sched):
     """This season, week by week, for the Touchdown Mountain "This season" view (td-week-<season>.json).
     Every player with a touchdown this season, with each week he played: [week, pass, rush, rec]."""
@@ -1620,6 +1662,10 @@ def main():
         build_stat_live(now26, sched)
     except Exception as e:
         print("stat mountains (this season) skipped:", e)
+    try:
+        build_post_live(now26)
+    except Exception as e:
+        print("postseason mountains (this season) skipped:", e)
     team_rows = get(f"stats_team/stats_team_week_{SEASON}.csv")
     try:
         inj = get(f"injuries/injuries_{SEASON}.csv")
