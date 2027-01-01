@@ -984,7 +984,7 @@
     "need": 1,
     "goal": "moves him to 15-3 against the Dolphins, extending his league-leading career win percentage against the Dolphins to 83.3% (min. 16 games)",
     "ctx": "Tom Brady is 2nd: 24-12 (66.7%).",
-    "bg": "mia-bottle-feed",
+    "bg": "mia-bottle-feed-road",
     "st": "Best career win percentage against the Dolphins by any QB (min. 16 games)",
     "sb": "83.3%",
     "sk": "15-3 career",
@@ -2114,17 +2114,17 @@
    "seed1": {
     "now": 99.3,
     "win": 100.0,
-    "loss": 92.6
+    "loss": 92.5
    },
    "conf": {
     "now": 40.6,
     "win": 40.7,
-    "loss": 39.4
+    "loss": 39.8
    },
    "sb": {
     "now": 21.9,
-    "win": 22.0,
-    "loss": 20.9
+    "win": 21.9,
+    "loss": 21.2
    }
   },
   "winProb": 91.1,
@@ -2141,6 +2141,6 @@
   },
   "seedWin": 1,
   "seedLoss": 1,
-  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 93% with a loss."
+  "odds": "In 10,000 simulations of the rest of the season, the Bills earn the No. 1 seed 100% of the time with a win and 92% with a loss."
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-01",
  "source": "nflverse weekly player stats (play-by-play based)",
  "thru": "Week 16 (Dec. 25, 2026)",
  "now": {
@@ -28,6 +28,7 @@
   "rushAtt": 135,
   "rushYds": 767
  },
+ "postDates": [],
  "games": [
   {
    "week": 1,
