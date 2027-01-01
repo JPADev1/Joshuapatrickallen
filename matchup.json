@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "gameId": "2026_17_BUF_MIA",
  "week": 17,
  "label": "Week 17",
@@ -625,7 +625,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Dec. 31, 2026",
+  "asOf": "Jan. 1, 2027",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -857,7 +857,7 @@
   }
  ],
  "watch": {
-  "asOf": "Dec. 31, 2026",
+  "asOf": "Jan. 1, 2027",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -1085,7 +1085,7 @@
   ]
  },
  "props": {
-  "asOf": "Dec. 31, 2026",
+  "asOf": "Jan. 1, 2027",
   "items": [
    {
     "team": "BUF",
@@ -2015,9 +2015,9 @@
   "book": "Draft Kings",
   "cur": {
    "spread": -16.5,
-   "total": 43.5,
-   "ml": -1700.0,
-   "oppMl": 940.0
+   "total": 44.5,
+   "ml": -1660.0,
+   "oppMl": 920.0
   },
   "open": {
    "spread": -7.5,
@@ -2140,6 +2140,12 @@
     "spread": -16.5,
     "total": 43.5,
     "ml": -1700.0
+   },
+   {
+    "t": "2027-01-01T01:52Z",
+    "spread": -16.5,
+    "total": 44.5,
+    "ml": -1660.0
    }
   ]
  },
@@ -2158,20 +2164,20 @@
    "seed1": {
     "now": 99.3,
     "win": 100.0,
-    "loss": 91.7
+    "loss": 91.8
    },
    "conf": {
     "now": 39.6,
     "win": 39.7,
-    "loss": 38.2
+    "loss": 38.0
    },
    "sb": {
     "now": 21.9,
-    "win": 21.9,
-    "loss": 21.7
+    "win": 22.0,
+    "loss": 21.5
    }
   },
-  "winProb": 90.8,
+  "winProb": 90.6,
   "sims": 10000,
   "asOf": "through the games of Dec. 28, 2026"
  },
