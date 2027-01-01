@@ -63,6 +63,13 @@
    "use": "Second picture choice on the Happy Holidays card (scripts/holiday.js pics)",
    "added": "2026-12-24",
    "notes": "Owner's own art. Horse and rider moved down to the bottom of the 1080x1350 card, garland kept in place, trophy crests removed. Original kept in originals/share-bg-christmas-horse-original.jpg."
+  },
+  "mia-bottle-feed-road": {
+   "team": "MIA",
+   "subject": "Allen bottle-feeding a baby dolphin, white road jersey and white helmet",
+   "use": "Every share card on 2027-01-03 at Miami (theme.json), and the Dolphins win % card",
+   "added": "2027-01-01",
+   "notes": "Recolored from mia-bottle-feed.webp; chest number re-centered behind the dolphin. No logos."
   }
  }
 }
