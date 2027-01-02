@@ -9,7 +9,7 @@
   // Columns: k key, s short heads for the last page, w weight, v value, show what's printed, how the math in words
   var COLS = [
     {k: 'without', s: ['Without', 'him'], w: 30, t: 'Take away his points', v: function(p){ return pct(p.rec) - pct(p.without); }, show: function(p){ return rec(p.rec) + ' \u2192 ' + rec(p.without); },
-      how: 'We took his touchdowns (6 each) and two-point conversions (2) out of every final score, then redid his team\u2019s record. The biggest drop in win percentage gets all 30.'},
+      how: 'A touchdown is 6 points and a two-point conversion is 2. We erased every one he threw, ran in or caught from the final scores, then redid his team\u2019s record. The biggest drop in win percentage gets 30.'},
     {k: 'points', s: ['Points'], w: 25, t: 'Points he\u2019s responsible for', v: function(p){ return p.td * 6 + p.two * 2; }, show: function(p){ return (p.td * 6 + p.two * 2) + ' points'; },
       how: 'Every touchdown he threw, ran in or caught is 6 points, and every two-point conversion is 2. The leader gets all 25 and everyone else gets a share of it.'},
     {k: 'record', s: ['Team', 'record'], w: 25, t: 'Team record', v: function(p){ return pct(p.rec); }, show: function(p){ return rec(p.rec); },
@@ -78,7 +78,7 @@
         text(r.p.name, X, y, F(0, 700, 31), col); text(q.show(r.p), 655, y + 1, F(0, 500, 28), me ? GOLD : SOFT, 'right');
         text(f1(r.pts[ix]), 800, y - 2, F(0, 700, 34), col, 'right'); text(f1(r.run[ix]), W - X, y, F(0, 500, 31), me ? GOLD : SOFT, 'right');
         bar(X, y + 42, 740, 6, 'rgba(160,175,215,.22)'); if(r.pts[ix]) bar(X, y + 42, 740 * Math.abs(r.pts[ix]) / big, 6, neg ? '#e5607a' : me ? GOLD : '#7f9be0'); y += 64; });
-      y += 8; text(neg ? 'About the weight' : 'What could change', X, y, F(0, 700, 28), GOLD); y = para(d.mvp.next[q.k] || '', y + 36, 28, 3, SOFT, 1);
+      y += 8; text(neg ? 'About the weight' : q.k === 'without' ? 'Why win percentage?' : 'What could change', X, y, F(0, 700, 28), GOLD); y = para(d.mvp.next[q.k] || '', y + 36, 28, 3, SOFT, 1);
     } else {
       y = 420; H.shadowed(c, function(){ text('All eight columns', X, y, F(1, 500, 38), SOFT); text('Putting it all together', X, y + 42, F(0, 700, 68), '#fff'); }); y += 138;
       rule(y, pgText); y += 24;
@@ -102,8 +102,8 @@
   get('https://raw.githubusercontent.com/JPADev1/Joshuapatrickallen/stats-data/mvp.json').catch(function(){ return get('data/mvp.json'); }).then(function(D){
     if(D.hide || !window.JPAShare) return;
     var e = function(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }, d = card(D);
-    el.innerHTML = '<div class="recap-top"><h2 class="sec" id="mvp-h">' + e(d.title) + '</h2>' + JPAShare.btn(d, d.title) + '</div>'
-      + '<p class="note recap-sub">Our own MVP formula: eight columns, ' + FULL + ' possible points. Share opens a ' + (COLS.length + 2) + '-page card that walks through the math. Stats through ' + e(D.asOf) + '.</p>'
+    el.innerHTML = '<div class="recap-top"><h2 class="sec" id="mvp-h">MVP race</h2>' + JPAShare.btn(d, d.title) + '</div>'
+      + '<p class="note recap-sub"><b>' + e(d.title) + '.</b> Our own MVP formula: eight columns, ' + FULL + ' possible points. Share opens a ' + (COLS.length + 2) + '-page card that walks through the math. Stats through ' + e(D.asOf) + '.</p>'
       + '<ol class="mvpl">' + score(D).map(function(r, i){ return '<li' + (r.p.name === 'Josh Allen' ? ' class="me"' : '') + '><span>' + (i + 1) + '. ' + e(r.p.name) + '</span><b>' + f1(r.total) + '</b><i style="width:' + (r.total / FULL * 100).toFixed(1) + '%"></i></li>'; }).join('') + '</ol>';
     el.hidden = false; if(location.hash === '#mvp') el.scrollIntoView();
   }).catch(function(){});

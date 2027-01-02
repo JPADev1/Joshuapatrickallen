@@ -72,6 +72,11 @@ Sits under the career tiles. Shows only the records and milestones Allen reached
 - Fields: `date`, `game`, `result`, `allen` (his line), `official`, `items` (`tag`, `scope` nfl/bills/blank, `title`, `text`, `line`).
 - It hides itself when `items` is empty, and as soon as a newer Bills game is live or in the official stats.
 
+## MVP race (stats page, `scripts/mvpcard.js`)
+Five-player order from our own MVP formula, plus a 10-page share card that explains each column.
+- Inputs are in `mvp.json`. Put a new copy on the **stats-data** branch to update it with no Netlify deploy
+  (`"hide": true` hides the section); `data/mvp.json` on main is the fallback.
+
 ## Win chance chart (Gameday live card)
 Bills chance to win, drawn from kickoff to the final whistle inside the Gameday live card on both pages.
 - Built by the **jpa-live Cloudflare Worker** (source kept in `worker/jpa-live.js`; deploy by pasting it into the Worker's
