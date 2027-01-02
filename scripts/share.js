@@ -64,6 +64,27 @@
     }
   }
   function shadowed(c, fn){ c.save(); c.shadowColor = 'rgba(0,0,0,.75)'; c.shadowBlur = 14; c.shadowOffsetY = 4; fn(); c.restore(); }
+  // Holiday ribbon: a card with d.banner (e.g. "Holiday Hero") gets a curved red satin ribbon with gold edges above its text.
+  function ribbon(c, text, top){
+    var rw = 860, rh = 92, pad = 30, f = document.createElement('canvas'); f.width = W; f.height = rh + pad * 2;
+    var b = f.getContext('2d'), x0 = (W - rw) / 2, x1 = x0 + rw, y0 = pad, y1 = pad + rh, drop = 20, tail = 64, fold = 62;
+    function poly(p, fill){ b.beginPath(); p.forEach(function(q, i){ i ? b.lineTo(q[0], q[1]) : b.moveTo(q[0], q[1]); }); b.closePath(); b.fillStyle = fill; b.fill(); }
+    var dark = b.createLinearGradient(0, y0, 0, y1 + drop); dark.addColorStop(0, '#8f0a22'); dark.addColorStop(1, '#5f0616');
+    [[x0, -1], [x1, 1]].forEach(function(e){ var x = e[0], k = e[1]; // swallowtail ends, then the folded corners
+      var p = [[x - k * fold, y0 + drop], [x + k * tail, y0 + drop], [x + k * (tail - 34), y0 + drop + rh / 2], [x + k * tail, y1 + drop], [x - k * fold, y1 + drop]];
+      poly(p, dark); b.strokeStyle = GOLD; b.lineWidth = 3; b.stroke();
+      poly([[x, y1], [x - k * fold, y1], [x - k * fold, y1 + drop]], '#3a030d'); });
+    var g = b.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, '#e3243f'); g.addColorStop(.45, RED); g.addColorStop(1, '#9d0a24');
+    b.fillStyle = g; b.fillRect(x0, y0, rw, rh);
+    b.fillStyle = GOLD; b.fillRect(x0, y0 + 7, rw, 4); b.fillRect(x0, y1 - 11, rw, 4);
+    var t = fit(b, text, 0, 700, 68, 40, rw - 90, 1), tg = b.createLinearGradient(0, y0 + 20, 0, y1 - 20);
+    tg.addColorStop(0, '#fffbe8'); tg.addColorStop(.55, '#ffe39a'); tg.addColorStop(1, '#eab94a');
+    b.textAlign = 'center'; b.textBaseline = 'middle'; b.font = F(0, 700, t.size);
+    b.shadowColor = 'rgba(40,0,8,.75)'; b.shadowBlur = 6; b.shadowOffsetY = 4; b.fillStyle = tg; b.fillText(t.lines[0], W / 2, (y0 + y1) / 2 + 4);
+    var o = document.createElement('canvas'); o.width = W; o.height = f.height + 40; var q = o.getContext('2d'); // bend it into a gentle arch
+    for(var x = 0; x < W; x += 2){ var u = (x - W / 2) / (W / 2); q.drawImage(f, x, 0, 2, f.height, x, 28 * u * u, 2, f.height); }
+    c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 22; c.shadowOffsetY = 10; c.drawImage(o, 0, top - pad); c.restore();
+  }
   function draw(d, img){
     var cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     var c = cv.getContext('2d');
@@ -102,11 +123,13 @@
     // Text block, stacked up from the bottom
     var cx = W / 2, wide = W - 120;
     var kick = d.kicker ? fit(c, d.kicker, 1, 500, 44, 30, wide, 1) : null;
-    var title = fit(c, d.title || '', 0, 700, d.big ? 54 : 66, 34, wide, d.big ? 2 : 3);
-    var big = d.big ? fit(c, d.big, 0, 700, 170, 70, wide, 1) : null;
+    var title = fit(c, d.title || '', 0, 700, d.banner ? 44 : d.big ? 54 : 66, 34, wide, d.banner ? 1 : d.big ? 2 : 3);
+    var big = d.big ? fit(c, d.big, 0, 700, d.banner ? 140 : 170, 70, wide, 1) : null;
     var line = d.line ? fit(c, d.line, 1, 500, 32, 22, wide, d.edit ? 3 : 2) : null;
-    var h = (kick ? kick.lh + 10 : 0) + title.lines.length * title.lh + (big ? big.size * 1.02 + 10 : 24) + 26 + (line ? line.lines.length * line.lh : 0);
+    var rib = d.banner ? 142 : 0; // room for the ribbon above the text
+    var h = rib + (kick ? kick.lh + 10 : 0) + title.lines.length * title.lh + (big ? big.size * 1.02 + 10 : 24) + 26 + (line ? line.lines.length * line.lh : 0);
     var y = Math.min(1268 - h, 1010);
+    if(rib){ ribbon(c, d.banner, y); y += rib; c.textBaseline = 'top'; }
     c.textAlign = 'center';
     if(kick){ glow(function(){ c.font = F(1, 500, kick.size); c.fillStyle = R ? ROY : SOFT; c.fillText(kick.lines[0], cx, y); }); y += kick.lh + 10; }
     glow(function(){ c.font = F(0, 700, title.size); c.fillStyle = R ? NAVY : '#fff';

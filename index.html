@@ -89,7 +89,7 @@
 <script src="scripts/hof.js?v=2"></script>
 <script src="scripts/wincard.js?v=6"></script>
 <script src="scripts/mp4.js?v=3"></script>
-<script src="scripts/share.js?v=20"></script>
+<script src="scripts/share.js?v=21"></script>
 <script src="scripts/reactions.js?v=2"></script>
 <script src="scripts/c9card.js?v=1"></script>
 <script src="scripts/live.js?v=21"></script>
@@ -132,7 +132,14 @@ var TILES = [
  ["87","Career rushing touchdowns","through Week 5 of 2026"],
  ["316","Career total touchdowns","passing + rushing + receiving"]
 ];
+var HOLIDAYS = "Thanksgiving, Christmas Eve, Christmas Day, New Year's Eve and New Year's Day games. Minimum 7 games.";
+// An entry's third value is the text shown instead of the number. Holiday records are updated by hand
+// (method and sources: claude/holiday-qb-records.md in the JPA project).
 var RECORDS = [
+ {cat:"Career", title:"Win percentage in holiday games", scope:"nfl", season:"all", status:"verified",
+  entries:[["Josh Allen",100,"7-0"],["Tom Brady",92.9,"13-1"],["Aaron Rodgers",88.9,"8-1"]],
+  note:"Holiday Hero: Allen has never lost one, the best win percentage of any quarterback (100%; Brady 92.9%, Rodgers 88.9%). Counts " + HOLIDAYS + " Allen's wins: Thanksgiving 2019 (Cowboys), 2021 (Saints), 2022 (Lions) and 2026 (Chiefs); Christmas Eve 2022 (Bears); New Year's Eve 2023 (Patriots); Christmas 2026 (Broncos). Games as the starting quarterback, from nflverse and FiveThirtyEight game files; quarterback starts have been tracked since 1950.",
+  share:{banner:"Holiday Hero", chip:"NFL Best", title:"Highest win percentage of any QB in holiday games*", big:"7-0", line:"*" + HOLIDAYS, foot:"Next best: Tom Brady, 13-1 (92.9%)", url:"#nfl", bg:"share-bg-holiday-hero"}},
  {cat:"Career", title:"Passing yards", status:"verified", entries:[["Jim Kelly",35467],["Josh Allen",31351]],
   note:"Allen: 30,102 through 2025 plus 1,249 in Weeks 1-5 of 2026."},
  {cat:"Career", title:"Passing touchdowns", status:"verified", entries:[["Jim Kelly",237],["Josh Allen",227]],
@@ -325,6 +332,7 @@ function inCat(r,c){ return c==="All" || (c==="Regular season" ? isRegSeason(r) 
 function shareFoot(){ return "Through " + THRU.split(" (")[0] + ", 2026"; }
 function shareBtn(d,label){ return window.JPAShare ? JPAShare.btn(d,label) : ''; }
 function recShare(r,me,best,others){
+  if(r.share) return r.share; // this record has its own card
   var nfl = scopeOf(r)==="nfl", held = me >= best;
   var KIND = {"Career":"career","Single season":"single-season","Postseason":"postseason","Honors":"honors","TD combos":"regular-season","Streaks":"streak"};
   var kick = (held ? (me===best && others.length ? "Tied for the " : "") : "Chasing the ") + (nfl ? "NFL " : "Bills ") + (KIND[r.cat]||"") + " record";
@@ -358,7 +366,7 @@ function render(){
     var chip = r.chip ? '<span class="chip hold">' + r.chip + '</span>' : me > best ? '<span class="chip hold">Allen holds the record</span>' : me === best ? '<span class="chip hold">Tied for the record</span><span class="chip">1 to break</span>' : '<span class="chip">' + fmt(best-me) + ' to tie, ' + fmt(best-me+1) + ' to break</span>';
     var st = r.status==="verified" ? '<span class="chip ok">Verified</span>' : '<span class="chip chk">Needs a second check</span>';
     // Highest value on top, so the record holder (Allen included) always leads; ties keep their listed order.
-    var rows = r.entries.slice().sort(function(a,b){return b[1]-a[1];}).map(function(e){return '<div class="row' + (isMe(e[0])?' me':'') + '"><span>' + (window.JPAHof ? JPAHof.mark(e[0]) : e[0]) + '</span><span class="bar"><u style="width:' + (e[1]/top*100) + '%"></u></span><b>' + fmt(e[1]) + '</b></div>';}).join('');
+    var rows = r.entries.slice().sort(function(a,b){return b[1]-a[1];}).map(function(e){return '<div class="row' + (isMe(e[0])?' me':'') + '"><span>' + (window.JPAHof ? JPAHof.mark(e[0]) : e[0]) + '</span><span class="bar"><u style="width:' + (e[1]/top*100) + '%"></u></span><b>' + (e[2] || fmt(e[1])) + '</b></div>';}).join('');
     var sc = scopeOf(r)==="nfl" ? '<span class="chip scope nfl">NFL</span>' : '<span class="chip scope bills">Bills</span>';
     return '<div class="card"><div class="head"><h2>' + r.cat + ': ' + r.title + '</h2><div class="chips">' + sc + chip + st + shareBtn(recShare(r,me,best,others), r.title) + '</div></div>' + rows + '<p class="note">' + r.note + '</p></div>';
   }).join('');
