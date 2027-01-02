@@ -70,6 +70,13 @@
    "use": "Every share card on 2027-01-03 at Miami (theme.json), and the Dolphins win % card",
    "added": "2027-01-01",
    "notes": "Recolored from mia-bottle-feed.webp; chest number re-centered behind the dolphin. No logos."
+  },
+  "share-bg-holiday-hero": {
+   "team": "BUF",
+   "subject": "Allen in a Santa hat and white road uniform with a moose mug of eggnog and a turkey leg, New Year's ball drop behind him",
+   "use": "Holiday Hero card: win percentage in holiday games (index.html RECORDS)",
+   "added": "2027-01-01",
+   "notes": "Owner's own art. Nike swoosh removed from the left shoulder; scaled to 1080x1440 and cropped to 1080x1350. Original kept in originals/share-bg-holiday-hero-original.jpg."
   }
  }
 }
