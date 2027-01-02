@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "gameId": "2026_17_BUF_MIA",
  "week": 17,
  "label": "Week 17",
@@ -569,7 +569,7 @@
  },
  "sources": "Schedule, results, team stats, player stats and injury reports: nflverse (free, open NFL data). Updated automatically.",
  "teamStats": {
-  "asOf": "Jan. 1, 2027",
+  "asOf": "Jan. 2, 2027",
   "note": "2026 regular season. Averages are per game, rounded to whole numbers; sacks and interceptions are season totals. Rank is out of 32 NFL teams (1 = best) and is based on the per-game rate, since some teams have played more games than others.",
   "cats": [
    {
@@ -801,7 +801,7 @@
   }
  ],
  "watch": {
-  "asOf": "Jan. 1, 2027",
+  "asOf": "Jan. 2, 2027",
   "highs": {
    "passYds": 424,
    "passTD": 5,
@@ -1029,7 +1029,7 @@
   ]
  },
  "props": {
-  "asOf": "Jan. 1, 2027",
+  "asOf": "Jan. 2, 2027",
   "items": [
    {
     "team": "BUF",
@@ -1837,15 +1837,15 @@
   ],
   "weather": {
    "indoor": false,
-   "temp": 73,
-   "wind": 10,
-   "gust": 11,
+   "temp": 74,
+   "wind": 5,
+   "gust": 10,
    "rain": 0,
    "snow": 0,
    "pop": 0
   },
   "conditions": [
-   "Game-day forecast at kickoff: 73°F, wind 10 mph (gusts 11), 0% chance of precipitation. Nothing in it changes the ratings.",
+   "Game-day forecast at kickoff: 74°F, wind 5 mph (gusts 10), 0% chance of precipitation. Nothing in it changes the ratings.",
    "Final injury report: not out yet (usually Friday); ratings will update with it."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
@@ -1958,10 +1958,10 @@
   "gameId": "2026_17_BUF_MIA",
   "book": "Draft Kings",
   "cur": {
-   "spread": -16.5,
+   "spread": -15.5,
    "total": 44.5,
-   "ml": -1760.0,
-   "oppMl": 960.0
+   "ml": -1740.0,
+   "oppMl": 950.0
   },
   "open": {
    "spread": -7.5,
@@ -2102,6 +2102,12 @@
     "spread": -16.5,
     "total": 44.5,
     "ml": -1760.0
+   },
+   {
+    "t": "2027-01-02T02:57Z",
+    "spread": -15.5,
+    "total": 44.5,
+    "ml": -1740.0
    }
   ]
  },
@@ -2120,17 +2126,17 @@
    "seed1": {
     "now": 99.3,
     "win": 100.0,
-    "loss": 92.5
+    "loss": 92.1
    },
    "conf": {
-    "now": 40.6,
-    "win": 40.7,
-    "loss": 39.6
+    "now": 41.3,
+    "win": 41.3,
+    "loss": 41.0
    },
    "sb": {
-    "now": 21.9,
-    "win": 22.0,
-    "loss": 21.2
+    "now": 22.3,
+    "win": 22.3,
+    "loss": 22.2
    }
   },
   "winProb": 90.9,
