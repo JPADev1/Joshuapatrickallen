@@ -22,8 +22,8 @@
       how: 'His record against teams in the playoff field right now, counting only games he played. The best win percentage gets all 10.'},
     {k: 'epa', s: ['EPA'], w: 20, t: 'Expected points added', v: function(p){ return p.epa; }, show: function(p){ return p.epa.toFixed(1) + ' EPA'; },
       how: 'EPA is how many points each play was worth compared with what\u2019s expected. We add up his passing, running and catching for the season. The leader gets all 20.'},
-    {k: 'to', s: ['Turn-', 'overs'], w: -.5, t: 'Turnovers', v: function(p){ return p.to; }, show: function(p){ return p.toText; },
-      how: 'This one only takes points away: half a point for every interception and every lost fumble.'}
+    {k: 'to', s: ['Turn-', 'overs'], w: -.25, t: 'Turnovers that hurt', v: function(p){ return p.toPts; }, show: function(p){ return p.toText; },
+      how: 'We followed every interception and lost fumble. If the other team scored on that play or its next drive, each point costs him a quarter point. No score, no penalty.'}
   ];
   function score(D){
     var P = D.players.map(function(p){ return {p: p, pts: [], run: [], total: 0}; });
@@ -69,7 +69,7 @@
     } else if(!last){
       var q = COLS[i - 1], ix = i - 1, neg = q.k === 'to', R = S.slice().sort(function(m, n){ return n.pts[ix] - m.pts[ix]; }), big = max(S.map(function(r){ return Math.abs(r.pts[ix]); })), rk = 0;
       y = 484; var tt = H.fit(c, q.t, 0, 700, 64, 44, IN, 1);
-      H.shadowed(c, function(){ text('Column ' + i + ' of ' + COLS.length + (neg ? '  \u00b7  \u2212\u00bd point each' : '  \u00b7  Worth ' + q.w + ' of ' + FULL + ' points'), X, y, F(1, 700, 34), GOLD); });
+      H.shadowed(c, function(){ text('Column ' + i + ' of ' + COLS.length + (neg ? '  \u00b7  \u2212\u00bc for each point given up' : '  \u00b7  Worth ' + q.w + ' of ' + FULL + ' points'), X, y, F(1, 700, 34), GOLD); });
       H.shadowed(c, function(){ text(tt.lines[0], X, y + 44, F(0, 700, tt.size), '#fff'); }); y += 134;
       rule(y, pgText); y += 22;
       y = para(q.how, y, 30, 4, SOFT, 0) + 20;
@@ -78,14 +78,14 @@
         text(r.p.name, X, y, F(0, 700, 31), col); text(q.show(r.p), 655, y + 1, F(0, 500, 28), me ? GOLD : SOFT, 'right');
         text(f1(r.pts[ix]), 800, y - 2, F(0, 700, 34), col, 'right'); text(f1(r.run[ix]), W - X, y, F(0, 500, 31), me ? GOLD : SOFT, 'right');
         bar(X, y + 42, 740, 6, 'rgba(160,175,215,.22)'); if(r.pts[ix]) bar(X, y + 42, 740 * Math.abs(r.pts[ix]) / big, 6, neg ? '#e5607a' : me ? GOLD : '#7f9be0'); y += 64; });
-      y += 8; text(neg ? 'About the weight' : q.k === 'without' ? 'Why win percentage?' : 'What could change', X, y, F(0, 700, 28), GOLD); y = para(d.mvp.next[q.k] || '', y + 36, 28, 3, SOFT, 1);
+      y += 8; text(neg ? 'How to read it' : q.k === 'without' ? 'Why win percentage?' : 'What could change', X, y, F(0, 700, 28), GOLD); y = para(d.mvp.next[q.k] || '', y + 36, 28, 3, SOFT, 1);
     } else {
       y = 420; H.shadowed(c, function(){ text('All eight columns', X, y, F(1, 500, 38), SOFT); text('Putting it all together', X, y + 42, F(0, 700, 68), '#fff'); }); y += 138;
       rule(y, pgText); y += 24;
       var cw = IN / COLS.length;
       c.textAlign = 'center'; COLS.forEach(function(q, k){ var x = X + cw * (k + .5), two = q.s.length > 1;
         q.s.forEach(function(s, m){ text(s, x, y + (two ? m * 25 : 25), F(0, 700, 22), SOFT, 'center'); });
-        text(q.k === 'to' ? '\u2212\u00bd each' : 'of ' + q.w, x, y + 54, F(1, 500, 22), MUTE, 'center'); }); y += 94;
+        text(q.k === 'to' ? '\u2212\u00bc a pt' : 'of ' + q.w, x, y + 54, F(1, 500, 22), MUTE, 'center'); }); y += 94;
       S.forEach(function(r, j){ var me = r.p.name === 'Josh Allen', col = me ? GOLD : '#fff';
         c.fillStyle = me ? 'rgba(233,196,106,.16)' : 'rgba(160,175,215,.1)'; c.beginPath(); if(c.roundRect) c.roundRect(X - 20, y, IN + 40, 96, 14); else c.rect(X - 20, y, IN + 40, 96); c.fill();
         text((j + 1) + '. ' + r.p.name, X, y + 8, F(0, 700, 34), col); text(f1(r.total), W - X, y + 4, F(0, 700, 42), col, 'right');

@@ -1,11 +1,11 @@
 {
  "asOf": "Jan. 1, 2027",
  "players": [
-  {"name": "Josh Allen", "rec": [13,2,0], "without": [5,10,0], "td": 39, "two": 2, "title": 2, "titleText": "No. 1 seed", "opp": 0.529, "vs": [5,2], "epa": 117.1, "to": 15, "toText": "14 INT, 1 fumble"},
-  {"name": "Brock Purdy", "rec": [13,2,0], "without": [6,8,1], "td": 34, "two": 2, "title": 2, "titleText": "No. 1 seed", "opp": 0.505, "vs": [4,1], "epa": 133.8, "to": 10, "toText": "8 INT, 2 fumbles"},
-  {"name": "Joe Burrow", "rec": [11,5,0], "without": [2,13,1], "td": 45, "two": 0, "title": 1, "titleText": "Won division", "opp": 0.435, "vs": [2,3], "epa": 111.1, "to": 10, "toText": "8 INT, 2 fumbles"},
-  {"name": "Jahmyr Gibbs", "rec": [12,3,0], "without": [6,9,0], "td": 23, "two": 0, "title": 0, "titleText": "2nd in division", "opp": 0.502, "vs": [4,3], "epa": 28.4, "to": 3, "toText": "3 fumbles"},
-  {"name": "Jaxon Smith-Njigba", "rec": [10,5,0], "without": [9,6,0], "td": 16, "two": 0, "title": 0, "titleText": "2nd in division", "opp": 0.534, "vs": [3,4], "epa": 93.0, "to": 0, "toText": "None"}
+  {"name": "Josh Allen", "rec": [13,2,0], "without": [5,10,0], "td": 39, "two": 2, "title": 2, "titleText": "No. 1 seed", "opp": 0.529, "vs": [5,2], "epa": 117.1, "toPts": 22, "toText": "5 of 15, 22 pts"},
+  {"name": "Brock Purdy", "rec": [13,2,0], "without": [6,8,1], "td": 34, "two": 2, "title": 2, "titleText": "No. 1 seed", "opp": 0.505, "vs": [4,1], "epa": 133.8, "toPts": 20, "toText": "4 of 10, 20 pts"},
+  {"name": "Joe Burrow", "rec": [11,5,0], "without": [2,13,1], "td": 45, "two": 0, "title": 1, "titleText": "Won division", "opp": 0.435, "vs": [2,3], "epa": 111.1, "toPts": 27, "toText": "5 of 10, 27 pts"},
+  {"name": "Jahmyr Gibbs", "rec": [12,3,0], "without": [6,9,0], "td": 23, "two": 0, "title": 0, "titleText": "2nd in division", "opp": 0.502, "vs": [4,3], "epa": 28.4, "toPts": 7, "toText": "1 of 3, 7 pts"},
+  {"name": "Jaxon Smith-Njigba", "rec": [10,5,0], "without": [9,6,0], "td": 16, "two": 0, "title": 0, "titleText": "2nd in division", "opp": 0.534, "vs": [3,4], "epa": 93.0, "toPts": 0, "toText": "None"}
  ],
  "next": {
   "without": "Allen and Burrow are nearly tied. Burrow loses more wins (8.5 to 8, ties count half), but he’s played one more game, so we use win percentage.",
@@ -15,7 +15,7 @@
   "opp": "It moves a little every week as opponents win and lose. It’s weighted lightly because the five are so close.",
   "vs": "The playoff field isn’t final. Both Allen losses are to New England, so if the Patriots miss out he’d be 5-0.",
   "epa": "One big game can swing it. At 20 points, it counts as much as winning the No. 1 seed.",
-  "to": "The weight is small because EPA already counts turnovers. At 1 point each, Allen and Purdy would be about tied."
+  "to": "“5 of 15, 22 pts” means 5 of his 15 turnovers led to 22 points. The other 10 still count against him in the EPA column."
  },
  "final": "We’ll run it again after Week 18, when the seeds and the playoff field are final."
 }
