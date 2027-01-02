@@ -93,14 +93,14 @@
     c.drawImage(img, (W - iw) / 2, (H - ih) / 2, iw, ih);
     // Shade: light at the top for the header, deep at the bottom for the text
     var g = c.createLinearGradient(0, 0, 0, H);
-    if(RIV && !d.mtn){ // icy white fade instead of navy
+    if(RIV && !d.mtn && !d.mvp){ // icy white fade instead of navy
       g.addColorStop(0, 'rgba(248,250,253,.35)'); g.addColorStop(.09, 'rgba(248,250,253,0)');
       g.addColorStop(.5, 'rgba(248,250,253,0)'); g.addColorStop(.7, 'rgba(248,250,253,.86)'); g.addColorStop(1, 'rgba(248,250,253,.97)');
     } else {
     g.addColorStop(0, 'rgba(4,14,48,.6)'); g.addColorStop(.1, 'rgba(4,14,48,0)');
     g.addColorStop(.5, 'rgba(4,14,48,0)'); g.addColorStop(.72, 'rgba(4,14,48,.82)'); g.addColorStop(1, 'rgba(4,14,48,.97)'); }
     c.fillStyle = g; c.fillRect(0, 0, W, H);
-    var R = RIV && !d.mtn, glow = function(fn){ if(R){ c.save(); c.shadowColor = 'rgba(255,255,255,.95)'; c.shadowBlur = 12; fn(); c.restore(); } else shadowed(c, fn); };
+    var R = RIV && !d.mtn && !d.mvp, glow = function(fn){ if(R){ c.save(); c.shadowColor = 'rgba(255,255,255,.95)'; c.shadowBlur = 12; fn(); c.restore(); } else shadowed(c, fn); };
     c.textBaseline = 'top';
     // Header: NJA logo + site address (left), chip (right)
     var tx = 56;
@@ -118,6 +118,7 @@
       c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle';
       c.fillText(d.chip, x1 - cw / 2, 67); c.textAlign = 'left'; c.textBaseline = 'top';
     }
+    if(d.mvp && window.JPAMvp){ JPAMvp.draw(c, d, {F: F, fit: fit, shadowed: shadowed}); return cv; } // MVP case, one page at a time (scripts/mvpcard.js)
     if(d.items && d.items.length){ list(c, d); return cv; }
     if(d.mtn){ mountain(c, d); return cv; }
     // Text block, stacked up from the bottom
@@ -460,7 +461,7 @@
     var im = box.querySelector('img'); im.removeAttribute('src'); clearTimeout(edT); edN++; busy(false); box.querySelector('.shr-edit').hidden = true; box.classList.remove('shr-ed');
     box.querySelector('.shr-go').hidden = !navigator.share && !navigator.clipboard;
     assets().then(function(img){ return cardBg(d, img); }).then(function(img){
-      pgs = d.items && d.items.length ? listPages(d) : [d];
+      pgs = d.mvp && window.JPAMvp ? JPAMvp.pages(d) : d.items && d.items.length ? listPages(d) : [d];
       return pgs.reduce(function(P, o){ return P.then(function(out){ return blobOf(o, img).then(function(b){ out.push(b); return out; }); }); }, Promise.resolve([])).then(function(blobs){
         if(my !== opens || box.hidden) return; // closed, or another card was opened meanwhile
         var blob = blobs[0];

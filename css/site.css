@@ -921,3 +921,12 @@ html.shr-open{overflow:hidden}
 header.hero{overflow-x:clip}
 
 .mtn-ctl .tabs[hidden]{display:none}
+
+/* MVP case section (scripts/mvpcard.js) */
+#mvp{margin:0 0 26px}
+#mvp .recap-top{margin-bottom:8px}
+.mvpl{list-style:none;margin:0;padding:6px 16px 14px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.mvpl li{position:relative;display:flex;justify-content:space-between;padding:10px 0 9px;font-weight:700}
+.mvpl li::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:4px;background:var(--line)}
+.mvpl i{position:absolute;left:0;bottom:0;height:4px;border-radius:4px;background:var(--blue);z-index:1}
+.mvpl .me{color:var(--gold)}.mvpl .me i{background:var(--gold)}
