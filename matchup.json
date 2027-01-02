@@ -31,36 +31,57 @@
     "name": "DJ Moore",
     "pos": "WR",
     "injury": "Knee",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
+   },
+   {
+    "name": "Dawson Knox",
+    "pos": "TE",
+    "injury": "Ankle/Knee",
+    "status": "Out",
+    "game": true
+   },
+   {
+    "name": "Keleki Latu",
+    "pos": "TE",
+    "injury": "Thumb",
+    "status": "Out",
+    "game": true
    },
    {
     "name": "Dalton Kincaid",
     "pos": "TE",
     "injury": "Hip",
-    "status": "DNP",
-    "game": false
-   },
-   {
-    "name": "Dawson Knox",
-    "pos": "TE",
-    "injury": "Ankle",
-    "status": "DNP",
-    "game": false
+    "status": "Questionable",
+    "game": true
    },
    {
     "name": "DeWayne Carter",
-    "pos": "DT",
+    "pos": "DL",
     "injury": "Calf",
-    "status": "DNP",
-    "game": false
+    "status": "Questionable",
+    "game": true
    },
    {
     "name": "Javon Solomon",
-    "pos": "LB",
+    "pos": "OLB",
     "injury": "Groin",
-    "status": "DNP",
-    "game": false
+    "status": "Questionable",
+    "game": true
+   },
+   {
+    "name": "Landon Jackson",
+    "pos": "DL",
+    "injury": "Concussion",
+    "status": "Questionable",
+    "game": true
+   },
+   {
+    "name": "Zane Durant",
+    "pos": "DL",
+    "injury": "Neck",
+    "status": "Questionable",
+    "game": true
    },
    {
     "name": "Greg Rousseau",
@@ -68,29 +89,22 @@
     "injury": "Knee",
     "status": "Limited",
     "game": false
-   },
-   {
-    "name": "Keleki Latu",
-    "pos": "TE",
-    "injury": "Thumb",
-    "status": "Limited",
-    "game": false
-   },
-   {
-    "name": "Landon Jackson",
-    "pos": "DE",
-    "injury": "Concussion",
-    "status": "Limited",
-    "game": false
    }
   ],
   "opp": [
    {
     "name": "Jarrett Kingston",
-    "pos": "T",
+    "pos": "G",
     "injury": "Knee",
-    "status": "DNP",
-    "game": false
+    "status": "Out",
+    "game": true
+   },
+   {
+    "name": "Michael Taaffe",
+    "pos": "S",
+    "injury": "Elbow",
+    "status": "Doubtful",
+    "game": true
    },
    {
     "name": "Jordyn Brooks",
@@ -98,19 +112,12 @@
     "injury": "Not injury related - resting player",
     "status": "DNP",
     "game": false
-   },
-   {
-    "name": "Michael Taaffe",
-    "pos": "S",
-    "injury": "Elbow",
-    "status": "DNP",
-    "game": false
    }
   ],
   "note": "Practice participation this week; game status (Out, Doubtful, Questionable) is added when the final report comes out, usually Friday. Full participants without a game status are not listed.",
-  "hash": "1f32d5cc1205",
-  "changed": "Fri. Jan. 1, 3:56 a.m. ET",
-  "changedIso": "2027-01-01T03:56-05:00"
+  "hash": "b699da893f5c",
+  "changed": "Fri. Jan. 1, 10:48 p.m. ET",
+  "changedIso": "2027-01-01T22:48-05:00"
  },
  "allenVs": {
   "wins": 14,
@@ -1034,6 +1041,125 @@
    {
     "team": "BUF",
     "nick": "Bills",
+    "player": "Khalil Shakir",
+    "pos": "WR",
+    "cat": "Receiving",
+    "market": "Receptions",
+    "key": "rec",
+    "games": [
+     {
+      "wk": 1,
+      "opp": "@HOU"
+     },
+     {
+      "wk": 2,
+      "opp": "DET"
+     },
+     {
+      "wk": 3,
+      "opp": "LAC"
+     },
+     {
+      "wk": 4,
+      "opp": "NE"
+     },
+     {
+      "wk": 5,
+      "opp": "@LA"
+     },
+     {
+      "wk": 6,
+      "opp": "@LV"
+     },
+     {
+      "wk": 8,
+      "opp": "BAL"
+     },
+     {
+      "wk": 9,
+      "opp": "@MIN"
+     },
+     {
+      "wk": 10,
+      "opp": "@NYJ"
+     },
+     {
+      "wk": 11,
+      "opp": "MIA"
+     },
+     {
+      "wk": 12,
+      "opp": "KC"
+     },
+     {
+      "wk": 13,
+      "opp": "@NE"
+     },
+     {
+      "wk": 14,
+      "opp": "@GB"
+     },
+     {
+      "wk": 15,
+      "opp": "CHI"
+     },
+     {
+      "wk": 16,
+      "opp": "@DEN"
+     }
+    ],
+    "vals": [
+     4,
+     3,
+     1,
+     7,
+     3,
+     4,
+     5,
+     4,
+     2,
+     5,
+     3,
+     5,
+     9,
+     5,
+     7
+    ],
+    "ladder": [
+     {
+      "line": 2,
+      "hit": 14,
+      "stars": 5.0
+     }
+    ],
+    "extra": [
+     {
+      "line": 3,
+      "hit": 13
+     }
+    ],
+    "next": {
+     "line": 4,
+     "hit": 10
+    },
+    "gameday": 1.0,
+    "pros": [
+     "Cleared 2+ in 14 of 15 games.",
+     "Averages 4.5 receptions a game (median 4).",
+     "Cleared it in each of his last 12 games.",
+     "Steady volume: 6.1 targets a game.",
+     "Teammates out: DJ Moore (WR), Dawson Knox (TE), freeing up targets."
+    ],
+    "cons": [
+     "Missed in Week 3 vs LAC (1).",
+     "The Dolphins rank 11th of 32 against the pass, allowing 228 passing yards a game.",
+     "Swingy: anywhere from 1 to 9 this season."
+    ],
+    "status": ""
+   },
+   {
+    "team": "BUF",
+    "nick": "Bills",
     "player": "James Cook",
     "pos": "RB",
     "cat": "Rushing",
@@ -1390,124 +1516,6 @@
     "status": ""
    },
    {
-    "team": "BUF",
-    "nick": "Bills",
-    "player": "Khalil Shakir",
-    "pos": "WR",
-    "cat": "Receiving",
-    "market": "Receptions",
-    "key": "rec",
-    "games": [
-     {
-      "wk": 1,
-      "opp": "@HOU"
-     },
-     {
-      "wk": 2,
-      "opp": "DET"
-     },
-     {
-      "wk": 3,
-      "opp": "LAC"
-     },
-     {
-      "wk": 4,
-      "opp": "NE"
-     },
-     {
-      "wk": 5,
-      "opp": "@LA"
-     },
-     {
-      "wk": 6,
-      "opp": "@LV"
-     },
-     {
-      "wk": 8,
-      "opp": "BAL"
-     },
-     {
-      "wk": 9,
-      "opp": "@MIN"
-     },
-     {
-      "wk": 10,
-      "opp": "@NYJ"
-     },
-     {
-      "wk": 11,
-      "opp": "MIA"
-     },
-     {
-      "wk": 12,
-      "opp": "KC"
-     },
-     {
-      "wk": 13,
-      "opp": "@NE"
-     },
-     {
-      "wk": 14,
-      "opp": "@GB"
-     },
-     {
-      "wk": 15,
-      "opp": "CHI"
-     },
-     {
-      "wk": 16,
-      "opp": "@DEN"
-     }
-    ],
-    "vals": [
-     4,
-     3,
-     1,
-     7,
-     3,
-     4,
-     5,
-     4,
-     2,
-     5,
-     3,
-     5,
-     9,
-     5,
-     7
-    ],
-    "ladder": [
-     {
-      "line": 2,
-      "hit": 14,
-      "stars": 4.0
-     }
-    ],
-    "extra": [
-     {
-      "line": 3,
-      "hit": 13
-     }
-    ],
-    "next": {
-     "line": 4,
-     "hit": 10
-    },
-    "gameday": 0.0,
-    "pros": [
-     "Cleared 2+ in 14 of 15 games.",
-     "Averages 4.5 receptions a game (median 4).",
-     "Cleared it in each of his last 12 games.",
-     "Steady volume: 6.1 targets a game."
-    ],
-    "cons": [
-     "Missed in Week 3 vs LAC (1).",
-     "The Dolphins rank 11th of 32 against the pass, allowing 228 passing yards a game.",
-     "Swingy: anywhere from 1 to 9 this season."
-    ],
-    "status": ""
-   },
-   {
     "team": "MIA",
     "nick": "Dolphins",
     "player": "Caleb Douglas",
@@ -1717,9 +1725,11 @@
     "pros": [
      "Cleared 175+ in 14 of 15 games.",
      "Averages 244.5 passing yards a game (median 253).",
-     "Cleared it in each of his last 4 games."
+     "Cleared it in each of his last 4 games.",
+     "Starting DB out for the defense: Michael Taaffe (S)."
     ],
     "cons": [
+     "Starting receivers out: DJ Moore (WR), Dawson Knox (TE).",
      "Missed in Week 12 vs KC (81).",
      "The Dolphins rank 11th of 32 against the pass, allowing 228 passing yards a game.",
      "Swingy: anywhere from 81 to 334 this season."
@@ -1812,7 +1822,7 @@
      {
       "line": 1,
       "hit": 13,
-      "stars": 2.5
+      "stars": 3.5
      }
     ],
     "extra": [],
@@ -1820,11 +1830,13 @@
      "line": 2,
      "hit": 6
     },
-    "gameday": 0.0,
+    "gameday": 1.0,
     "pros": [
      "Cleared 1+ in 13 of 14 games.",
      "Averages 2.2 receptions a game (median 1).",
-     "Cleared it in each of his last 3 games."
+     "Cleared it in each of his last 3 games.",
+     "Teammates out: DJ Moore (WR), Dawson Knox (TE), freeing up targets.",
+     "Starting DB out for the defense: Michael Taaffe (S)."
     ],
     "cons": [
      "Missed in Week 12 vs KC (0).",
@@ -1846,7 +1858,7 @@
   },
   "conditions": [
    "Game-day forecast at kickoff: 74°F, wind 5 mph (gusts 10), 0% chance of precipitation. Nothing in it changes the ratings.",
-   "Final injury report: not out yet (usually Friday); ratings will update with it."
+   "Final injury report: starters ruled Out or Doubtful are factored into the ratings."
   ],
   "note": "2026 regular season only. A game counts if the player was on the field for at least one offensive snap (from snap counts), so a game without a catch or carry counts as a zero. Lines shown are common alternate lines, not a sportsbook's posted line; check your book for the actual line and price. Players listed Out or Doubtful are left off. Confidence starts from the hit rate and moves with the cushion over the line, the opponent's defensive rank, recent games, the player's own injury status, and on game week the kickoff weather forecast (Open-Meteo) and starters ruled Out or Doubtful on either side (a starter played 60%+ of snaps)."
  },
@@ -1956,7 +1968,7 @@
  },
  "lines": {
   "gameId": "2026_17_BUF_MIA",
-  "book": "Draft Kings",
+  "book": "DraftKings",
   "cur": {
    "spread": -15.5,
    "total": 44.5,
@@ -2126,17 +2138,17 @@
    "seed1": {
     "now": 99.3,
     "win": 100.0,
-    "loss": 92.1
+    "loss": 92.4
    },
    "conf": {
-    "now": 41.3,
-    "win": 41.3,
-    "loss": 41.0
+    "now": 40.6,
+    "win": 40.7,
+    "loss": 39.5
    },
    "sb": {
-    "now": 22.3,
-    "win": 22.3,
-    "loss": 22.2
+    "now": 21.9,
+    "win": 22.0,
+    "loss": 21.3
    }
   },
   "winProb": 90.9,
