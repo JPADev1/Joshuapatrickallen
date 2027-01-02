@@ -1,25 +1,68 @@
 {
- "gameId": "2026_15_CHI_BUF",
- "_note": "2026-12-18: positions set to the Bills' official roster labels (feed had Rousseau LB, Oliver DE, Bernard DT).",
+ "gameId": "2026_17_BUF_MIA",
+ "_note": "2027-01-01: final injury report (buffalobills.com, miamidolphins.com, NFL.com); positions are the official roster labels.",
  "bills": [
   {
-   "name": "Greg Rousseau",
-   "pos": "OLB",
+   "name": "DJ Moore",
+   "pos": "WR",
    "injury": "Knee",
+   "status": "Out"
+  },
+  {
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "injury": "Ankle/Knee",
+   "status": "Out"
+  },
+  {
+   "name": "Keleki Latu",
+   "pos": "TE",
+   "injury": "Thumb",
+   "status": "Out"
+  },
+  {
+   "name": "DeWayne Carter",
+   "pos": "DL",
+   "injury": "Calf",
    "status": "Questionable"
   },
   {
-   "name": "Ed Oliver",
+   "name": "Zane Durant",
    "pos": "DL",
-   "injury": "Not injury related - resting player",
-   "status": "DNP"
+   "injury": "Neck",
+   "status": "Questionable"
   },
   {
-   "name": "Terrel Bernard",
-   "pos": "ILB",
-   "injury": "Not injury related - resting player",
-   "status": "DNP"
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "injury": "Hip",
+   "status": "Questionable"
+  },
+  {
+   "name": "Landon Jackson",
+   "pos": "DL",
+   "injury": "Concussion",
+   "status": "Questionable"
+  },
+  {
+   "name": "Javon Solomon",
+   "pos": "OLB",
+   "injury": "Groin",
+   "status": "Questionable"
   }
  ],
- "opp": []
+ "opp": [
+  {
+   "name": "Jarrett Kingston",
+   "pos": "G",
+   "injury": "Knee",
+   "status": "Out"
+  },
+  {
+   "name": "Michael Taaffe",
+   "pos": "S",
+   "injury": "Elbow",
+   "status": "Doubtful"
+  }
+ ]
 }
